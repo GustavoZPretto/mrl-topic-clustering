@@ -1,0 +1,52 @@
+{
+  "datasets": [
+    "recognasumm_train"
+  ],
+  "precisions": [
+    16,
+    32,
+    48,
+    64,
+    96,
+    128,
+    192,
+    256,
+    384,
+    512,
+    768
+  ],
+  "seeds": [
+    11,
+    23,
+    42,
+    77,
+    101,
+    7,
+    13,
+    29,
+    55,
+    88
+  ],
+  "max_docs": 300,
+  "sampling": "stratified",
+  "model_name": "nomic-ai/nomic-embed-text-v1",
+  "max_embedding_dim": 768,
+  "k_min": 2,
+  "k_max": 30,
+  "k_by_dataset": {
+    "recognasumm_train": 6
+  },
+  "fixed_k": null,
+  "renormalize": true,
+  "text_fields": {
+    "recognasumm_train": "Noticia"
+  },
+  "instruction": null,
+  "cache_model_name": "nomic-ai/nomic-embed-text-v1",
+  "kmeans_random_state": 42,
+  "kmeans_n_init": 10,
+  "k_search_seed": 999,
+  "analysis_max_chars": 3000,
+  "started_at": "2026-11-23T11:10:35.949429",
+  "duration_seconds": 208.09037909499966
+}

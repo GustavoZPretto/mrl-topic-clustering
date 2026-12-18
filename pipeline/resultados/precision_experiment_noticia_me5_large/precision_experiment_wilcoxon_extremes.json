@@ -1,0 +1,47 @@
+[
+  {
+    "dataset": "recognasumm_train",
+    "metric": "silhouette",
+    "low_precision": 16,
+    "high_precision": 1024,
+    "n_pairs": 10,
+    "p_value": 1.0,
+    "median_diff_high_minus_low": -0.06200047668455083
+  },
+  {
+    "dataset": "recognasumm_train",
+    "metric": "coherence_c_v",
+    "low_precision": 16,
+    "high_precision": 1024,
+    "n_pairs": 10,
+    "p_value": 0.0009765625,
+    "median_diff_high_minus_low": 0.14160838114579677
+  },
+  {
+    "dataset": "recognasumm_train",
+    "metric": "coherence_c_npmi",
+    "low_precision": 16,
+    "high_precision": 1024,
+    "n_pairs": 10,
+    "p_value": 0.0009765625,
+    "median_diff_high_minus_low": 0.19538194626793814
+  },
+  {
+    "dataset": "recognasumm_train",
+    "metric": "topic_diversity",
+    "low_precision": 16,
+    "high_precision": 1024,
+    "n_pairs": 10,
+    "p_value": 0.09375,
+    "median_diff_high_minus_low": 0.03125
+  },
+  {
+    "dataset": "recognasumm_train",
+    "metric": "homogeneity",
+    "low_precision": 16,
+    "high_precision": 1024,
+    "n_pairs": 10,
+    "p_value": 0.0009765625,
+    "median_diff_high_minus_low": 0.1812700055717521
+  }
+]

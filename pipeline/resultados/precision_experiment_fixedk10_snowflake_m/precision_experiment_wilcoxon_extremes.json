@@ -1,0 +1,92 @@
+[
+  {
+    "dataset": "multieurlex_pt",
+    "metric": "silhouette",
+    "low_precision": 16,
+    "high_precision": 768,
+    "n_pairs": 10,
+    "p_value": 0.9951171875,
+    "median_diff_high_minus_low": -0.045936410328716294
+  },
+  {
+    "dataset": "multieurlex_pt",
+    "metric": "coherence_c_v",
+    "low_precision": 16,
+    "high_precision": 768,
+    "n_pairs": 10,
+    "p_value": 0.0009765625,
+    "median_diff_high_minus_low": 0.042503698382375554
+  },
+  {
+    "dataset": "multieurlex_pt",
+    "metric": "coherence_c_npmi",
+    "low_precision": 16,
+    "high_precision": 768,
+    "n_pairs": 10,
+    "p_value": 0.0029296875,
+    "median_diff_high_minus_low": 0.04480842748814384
+  },
+  {
+    "dataset": "multieurlex_pt",
+    "metric": "topic_diversity",
+    "low_precision": 16,
+    "high_precision": 768,
+    "n_pairs": 10,
+    "p_value": 0.998046875,
+    "median_diff_high_minus_low": -0.10000000000000003
+  },
+  {
+    "dataset": "multieurlex_pt",
+    "metric": "homogeneity",
+    "low_precision": 16,
+    "high_precision": 768,
+    "n_pairs": 10,
+    "p_value": 0.009765625,
+    "median_diff_high_minus_low": 0.033853520163889456
+  },
+  {
+    "dataset": "reuters21578",
+    "metric": "silhouette",
+    "low_precision": 16,
+    "high_precision": 768,
+    "n_pairs": 10,
+    "p_value": 0.9970703125,
+    "median_diff_high_minus_low": -0.014351085083462035
+  },
+  {
+    "dataset": "reuters21578",
+    "metric": "coherence_c_v",
+    "low_precision": 16,
+    "high_precision": 768,
+    "n_pairs": 10,
+    "p_value": 0.0048828125,
+    "median_diff_high_minus_low": 0.10519549149968557
+  },
+  {
+    "dataset": "reuters21578",
+    "metric": "coherence_c_npmi",
+    "low_precision": 16,
+    "high_precision": 768,
+    "n_pairs": 10,
+    "p_value": 0.0048828125,
+    "median_diff_high_minus_low": 0.12188954541354344
+  },
+  {
+    "dataset": "reuters21578",
+    "metric": "topic_diversity",
+    "low_precision": 16,
+    "high_precision": 768,
+    "n_pairs": 10,
+    "p_value": 0.1005859375,
+    "median_diff_high_minus_low": 0.050000000000000044
+  },
+  {
+    "dataset": "reuters21578",
+    "metric": "homogeneity",
+    "low_precision": 16,
+    "high_precision": 768,
+    "n_pairs": 10,
+    "p_value": 0.0009765625,
+    "median_diff_high_minus_low": 0.26441766198256283
+  }
+]

@@ -1,0 +1,12 @@
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{3}{c}{$k$ por silhueta} & \multicolumn{3}{c}{$k$ fixo} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Par & $\Delta_{64}$ & \makecell{Conj.\\$> 0$} & \makecell{Signif.\\$+$ / $-$} & $k = 5$ & $k = 10$ & $k = 20$ \\
+\midrule
+\makecell[l]{Qwen3-Emb-0.6B $\times$\\Qwen3-0.6B (cru)} & +0,023 & 6 & 2 / 1 & +0,025 & +0,033 & +0,024 \\
+\makecell[l]{Qwen3-Emb-4B $\times$\\Qwen3-4B (cru)} & +0,043 & 7 & 3 / 0 & +0,052 & +0,060 & +0,083 \\
+\makecell[l]{nomic-v1.5 $\times$\\nomic-v1} & +0,023 & 6 & 3 / 0 & +0,018 & +0,024 & +0,031 \\
+\makecell[l]{snowflake-m-v1.5 $\times$\\snowflake-m-v1} & \textit{$-$0,029} & 1 & 0 / 4 & 0,000 & +0,008 & +0,008 \\
+\bottomrule
+\end{tabular}

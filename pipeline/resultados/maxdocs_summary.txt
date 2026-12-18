@@ -1,0 +1,99 @@
+               model           dataset    n  k  rho_homogeneity  homogeneity_16  homogeneity_128  homogeneity_nat  rho_coherence_c_npmi  rho_silhouette
+    Qwen3-0.6B (raw)            hatebr  300  2            0.295           0.004            0.006            0.009                 0.157          -0.337
+    Qwen3-0.6B (raw)            hatebr 1000  2            0.343           0.004            0.008            0.009                 0.002          -0.539
+    Qwen3-0.6B (raw)    multieurlex_pt  300  3            0.729           0.057            0.095            0.169                 0.113          -0.834
+    Qwen3-0.6B (raw)    multieurlex_pt 1000  3            0.767           0.039            0.082            0.147                 0.115          -0.881
+    Qwen3-0.6B (raw)         offcombr2  300  2           -0.110           0.013            0.007            0.008                 0.024          -0.439
+    Qwen3-0.6B (raw)         offcombr2 1000  2           -0.286           0.010            0.005            0.006                -0.060          -0.490
+    Qwen3-0.6B (raw)         offcombr3  300  2           -0.036           0.021            0.005            0.007                -0.067          -0.413
+    Qwen3-0.6B (raw)         offcombr3 1000  2           -0.055           0.004            0.002            0.003                -0.150          -0.513
+    Qwen3-0.6B (raw) recognasumm_train  300  9            0.804           0.161            0.263            0.308                 0.303          -0.929
+    Qwen3-0.6B (raw) recognasumm_train 1000  2            0.779           0.021            0.071            0.084                 0.403          -0.979
+    Qwen3-0.6B (raw)   reddit_toxicity  300  2            0.008           0.025            0.030            0.031                -0.053          -0.467
+    Qwen3-0.6B (raw)   reddit_toxicity 1000  2            0.113           0.020            0.028            0.027                 0.016          -0.654
+    Qwen3-0.6B (raw)      reuters21578  300  3            0.273           0.163            0.176            0.179                 0.199          -0.965
+    Qwen3-0.6B (raw)      reuters21578 1000  3            0.391           0.146            0.152            0.156                -0.361          -0.994
+      Qwen3-Emb-0.6B            hatebr  300  2           -0.034           0.026            0.036            0.014                 0.025          -0.948
+      Qwen3-Emb-0.6B            hatebr 1000  2            0.029           0.022            0.016            0.012                 0.085          -0.988
+      Qwen3-Emb-0.6B    multieurlex_pt  300 28            0.371           0.473            0.548            0.532                 0.363          -0.117
+      Qwen3-Emb-0.6B    multieurlex_pt 1000 28            0.451           0.402            0.482            0.475                 0.446          -0.108
+      Qwen3-Emb-0.6B         offcombr2  300  2           -0.059           0.020            0.056            0.046                 0.119          -0.949
+      Qwen3-Emb-0.6B         offcombr2 1000  2           -0.362           0.015            0.061            0.049                 0.067          -0.982
+      Qwen3-Emb-0.6B         offcombr3  300  2            0.230           0.024            0.090            0.081                 0.061          -0.951
+      Qwen3-Emb-0.6B         offcombr3 1000  2           -0.305           0.016            0.069            0.064                 0.391          -0.993
+      Qwen3-Emb-0.6B recognasumm_train  300  5            0.183           0.167            0.256            0.250                 0.242          -0.931
+      Qwen3-Emb-0.6B recognasumm_train 1000  5            0.646           0.140            0.226            0.242                 0.294          -0.971
+      Qwen3-Emb-0.6B   reddit_toxicity  300  2            0.013           0.024            0.034            0.030                 0.348          -0.933
+      Qwen3-Emb-0.6B   reddit_toxicity 1000  5            0.101           0.036            0.038            0.045                 0.170          -0.962
+      Qwen3-Emb-0.6B      reuters21578  300  2            0.799           0.150            0.217            0.253                 0.486          -0.860
+      Qwen3-Emb-0.6B      reuters21578 1000  2            0.925           0.128            0.214            0.247                 0.501          -0.913
+        Qwen3-Emb-4B            hatebr  300  2            0.031           0.006            0.022            0.008                -0.023          -0.955
+        Qwen3-Emb-4B            hatebr 1000  2            0.039           0.005            0.016            0.006                 0.049          -0.967
+        Qwen3-Emb-4B    multieurlex_pt  300 29            0.209           0.471            0.557            0.545                 0.421          -0.129
+        Qwen3-Emb-4B    multieurlex_pt 1000 28            0.411           0.392            0.491            0.488                 0.673          -0.256
+        Qwen3-Emb-4B         offcombr2  300  2           -0.208           0.033            0.077            0.056                -0.159          -0.927
+        Qwen3-Emb-4B         offcombr2 1000  2           -0.519           0.035            0.068            0.055                -0.259          -0.967
+        Qwen3-Emb-4B         offcombr3  300  6            0.107           0.096            0.164            0.144                 0.136          -0.816
+        Qwen3-Emb-4B         offcombr3 1000  2           -0.496           0.049            0.100            0.067                -0.080          -0.971
+        Qwen3-Emb-4B recognasumm_train  300  7            0.454           0.173            0.268            0.281                 0.486          -0.932
+        Qwen3-Emb-4B recognasumm_train 1000  6            0.715           0.112            0.250            0.268                 0.578          -0.945
+        Qwen3-Emb-4B   reddit_toxicity  300  2            0.011           0.020            0.027            0.024                 0.364          -0.920
+        Qwen3-Emb-4B   reddit_toxicity 1000  2            0.198           0.020            0.026            0.027                 0.469          -0.951
+        Qwen3-Emb-4B      reuters21578  300  4            0.387           0.194            0.441            0.401                 0.509          -0.737
+        Qwen3-Emb-4B      reuters21578 1000  6            0.926           0.208            0.476            0.534                 0.228          -0.543
+        granite-311m            hatebr  300  2            0.456           0.071            0.172            0.202                 0.135          -0.938
+        granite-311m            hatebr 1000  2            0.657           0.069            0.248            0.242                 0.071          -0.964
+        granite-311m    multieurlex_pt  300 29            0.419           0.473            0.530            0.527                 0.473           0.043
+        granite-311m    multieurlex_pt 1000 29            0.661           0.375            0.475            0.485                 0.254          -0.146
+        granite-311m         offcombr2  300  2           -0.253           0.092            0.081            0.077                -0.118          -0.774
+        granite-311m         offcombr2 1000  2           -0.649           0.090            0.072            0.069                 0.571          -0.782
+        granite-311m         offcombr3  300  3           -0.027           0.097            0.083            0.091                 0.235          -0.872
+        granite-311m         offcombr3 1000  2           -0.600           0.094            0.059            0.063                 0.869          -0.881
+        granite-311m recognasumm_train  300  4            0.810           0.100            0.230            0.231                 0.328          -0.773
+        granite-311m recognasumm_train 1000  6            0.814           0.106            0.267            0.266                 0.584          -0.723
+        granite-311m   reddit_toxicity  300  2            0.035           0.011            0.019            0.018                -0.044          -0.878
+        granite-311m   reddit_toxicity 1000  2            0.230           0.007            0.019            0.019                 0.033          -0.925
+        granite-311m      reuters21578  300  2            0.885           0.138            0.231            0.247                 0.188           0.262
+        granite-311m      reuters21578 1000  2            0.867           0.126            0.225            0.233                 0.148           0.261
+multilingual-e5-base            hatebr  300  3           -0.090           0.023            0.010            0.012                -0.031          -0.933
+multilingual-e5-base            hatebr 1000  3           -0.130           0.011            0.006            0.006                 0.171          -0.969
+multilingual-e5-base    multieurlex_pt  300 19            0.749           0.329            0.442            0.472                 0.542          -0.062
+multilingual-e5-base    multieurlex_pt 1000 30            0.802           0.331            0.477            0.512                 0.196           0.605
+multilingual-e5-base         offcombr2  300  2            0.377           0.022            0.047            0.059                -0.009          -0.940
+multilingual-e5-base         offcombr2 1000  2            0.551           0.019            0.047            0.059                -0.195          -0.971
+multilingual-e5-base         offcombr3  300  2            0.415           0.033            0.066            0.088                 0.126          -0.922
+multilingual-e5-base         offcombr3 1000  2            0.727           0.031            0.062            0.078                 0.403          -0.980
+multilingual-e5-base recognasumm_train  300  3            0.751           0.058            0.102            0.132                 0.487          -0.854
+multilingual-e5-base recognasumm_train 1000  2            0.704           0.012            0.026            0.033                 0.187          -0.944
+multilingual-e5-base   reddit_toxicity  300  3            0.146           0.015            0.034            0.033                 0.145          -0.936
+multilingual-e5-base   reddit_toxicity 1000  3            0.385           0.009            0.031            0.032                 0.277          -0.959
+multilingual-e5-base      reuters21578  300  4            0.809           0.200            0.338            0.371                 0.588          -0.655
+multilingual-e5-base      reuters21578 1000  3            0.944           0.133            0.278            0.318                 0.664          -0.768
+            nomic-v1            hatebr  300  2           -0.181           0.010            0.013            0.011                 0.431          -0.436
+            nomic-v1            hatebr 1000  2           -0.294           0.006            0.011            0.008                 0.460          -0.357
+            nomic-v1    multieurlex_pt  300 24            0.493           0.390            0.476            0.473                 0.431           0.078
+            nomic-v1    multieurlex_pt 1000 23            0.662           0.315            0.407            0.427                 0.564           0.426
+            nomic-v1         offcombr2  300  2            0.389           0.009            0.027            0.043                 0.154          -0.149
+            nomic-v1         offcombr2 1000  2            0.785           0.003            0.020            0.034                 0.447          -0.164
+            nomic-v1         offcombr3  300  2            0.373           0.013            0.042            0.039                 0.329          -0.045
+            nomic-v1         offcombr3 1000  2            0.851           0.009            0.031            0.044                -0.057          -0.196
+            nomic-v1 recognasumm_train  300  2            0.652           0.032            0.084            0.091                 0.387          -0.844
+            nomic-v1 recognasumm_train 1000  2            0.622           0.023            0.075            0.079                 0.240          -0.854
+            nomic-v1   reddit_toxicity  300  2            0.137           0.022            0.027            0.028                 0.413           0.108
+            nomic-v1   reddit_toxicity 1000  2            0.279           0.017            0.019            0.019                 0.381           0.309
+            nomic-v1      reuters21578  300  4            0.764           0.240            0.379            0.431                 0.512          -0.422
+            nomic-v1      reuters21578 1000  4            0.834           0.208            0.343            0.409                 0.443          -0.546
+          nomic-v1.5            hatebr  300  2           -0.114           0.008            0.009            0.009                 0.530           0.255
+          nomic-v1.5            hatebr 1000  2            0.026           0.004            0.005            0.007                 0.469           0.427
+          nomic-v1.5    multieurlex_pt  300  2           -0.219           0.095            0.106            0.096                -0.211           0.662
+          nomic-v1.5    multieurlex_pt 1000  2           -0.385           0.095            0.095            0.089                -0.135           0.725
+          nomic-v1.5         offcombr2  300  2           -0.121           0.026            0.040            0.030                 0.302           0.517
+          nomic-v1.5         offcombr2 1000  2           -0.347           0.030            0.035            0.031                 0.405           0.758
+          nomic-v1.5         offcombr3  300  2            0.159           0.031            0.057            0.050                 0.472           0.363
+          nomic-v1.5         offcombr3 1000  2           -0.280           0.035            0.046            0.039                 0.652           0.736
+          nomic-v1.5 recognasumm_train  300  5            0.570           0.141            0.231            0.229                 0.224          -0.880
+          nomic-v1.5 recognasumm_train 1000  2            0.383           0.029            0.083            0.082                 0.272          -0.854
+          nomic-v1.5   reddit_toxicity  300  2            0.052           0.022            0.026            0.025                 0.277           0.553
+          nomic-v1.5   reddit_toxicity 1000  2           -0.152           0.019            0.022            0.019                 0.419           0.627
+          nomic-v1.5      reuters21578  300  5            0.556           0.311            0.482            0.491                 0.391          -0.601
+          nomic-v1.5      reuters21578 1000  4            0.823           0.241            0.425            0.433                -0.041          -0.780

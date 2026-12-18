@@ -1,0 +1,17 @@
+mrl_model,baseline,precision,mean_advantage,datasets_positive,datasets,sig_positive_bh,sig_negative_bh
+Qwen3-Emb-0.6B,Qwen3-0.6B (raw),32,0.1038705872893596,1,1,1,0
+Qwen3-Emb-0.6B,Qwen3-0.6B (raw),64,0.05896648722356037,1,1,1,0
+Qwen3-Emb-0.6B,Qwen3-0.6B (raw),128,0.05379106283458408,1,1,1,0
+Qwen3-Emb-0.6B,Qwen3-0.6B (raw),256,0.03268196824815208,1,1,0,0
+Qwen3-Emb-4B,Qwen3-4B (raw),32,0.1372325603137407,1,1,1,0
+Qwen3-Emb-4B,Qwen3-4B (raw),64,0.1436441339887306,1,1,1,0
+Qwen3-Emb-4B,Qwen3-4B (raw),128,0.11640210561771894,1,1,1,0
+Qwen3-Emb-4B,Qwen3-4B (raw),256,0.09511762044591306,1,1,1,0
+nomic-v1.5,nomic-v1,32,0.09596615470119776,1,1,1,0
+nomic-v1.5,nomic-v1,64,0.06695934065372725,1,1,1,0
+nomic-v1.5,nomic-v1,128,0.03234180314169756,1,1,1,0
+nomic-v1.5,nomic-v1,256,0.02107885331707333,1,1,0,0
+snowflake-m-v1.5,snowflake-m-v1,32,0.013793630086010141,1,1,0,0
+snowflake-m-v1.5,snowflake-m-v1,64,0.005430597407612939,1,1,0,0
+snowflake-m-v1.5,snowflake-m-v1,128,0.012235560299817427,1,1,0,0
+snowflake-m-v1.5,snowflake-m-v1,256,0.01727876105580552,1,1,0,0

@@ -1,0 +1,52 @@
+{
+  "datasets": [
+    "recognasumm_train",
+    "hatebr",
+    "reddit_toxicity",
+    "offcombr2",
+    "offcombr3"
+  ],
+  "precisions": [
+    16,
+    32,
+    48,
+    64,
+    96,
+    128,
+    192,
+    256,
+    384,
+    512,
+    768
+  ],
+  "seeds": [
+    11,
+    23,
+    42,
+    77,
+    101,
+    7,
+    13,
+    29,
+    55,
+    88
+  ],
+  "max_docs": 300,
+  "sampling": "stratified",
+  "model_name": "ibm-granite/granite-embedding-311m-multilingual-r2",
+  "max_embedding_dim": 768,
+  "k_min": 2,
+  "k_max": 30,
+  "k_by_dataset": {
+    "recognasumm_train": 4,
+    "hatebr": 2,
+    "reddit_toxicity": 2,
+    "offcombr2": 2,
+    "offcombr3": 3
+  },
+  "kmeans_random_state": 42,
+  "kmeans_n_init": 10,
+  "k_search_seed": 999,
+  "started_at": "2026-08-31T05:06:09.486052",
+  "duration_seconds": 686.410438500001
+}

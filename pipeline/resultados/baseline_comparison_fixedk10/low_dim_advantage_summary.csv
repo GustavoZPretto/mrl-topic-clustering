@@ -1,0 +1,41 @@
+mrl_model,baseline,precision,mean_advantage,datasets_positive,datasets,sig_positive_bh,sig_negative_bh
+Qwen3-Emb-0.6B,Qwen3-0.6B (raw),32,0.005094784975337788,1,2,1,1
+Qwen3-Emb-0.6B,Qwen3-0.6B (raw),64,0.023554008641037464,1,2,1,0
+Qwen3-Emb-0.6B,Qwen3-0.6B (raw),128,0.03337833260704537,2,2,1,0
+Qwen3-Emb-0.6B,Qwen3-0.6B (raw),256,0.023213876301529685,2,2,0,0
+Qwen3-Emb-0.6B,bge-m3,32,0.05372232682181782,2,2,2,0
+Qwen3-Emb-0.6B,bge-m3,64,0.04553834239588731,2,2,1,0
+Qwen3-Emb-0.6B,bge-m3,128,0.013340806956179615,2,2,0,0
+Qwen3-Emb-0.6B,bge-m3,256,0.01646020786043874,2,2,0,0
+Qwen3-Emb-0.6B,multilingual-e5-large,32,0.04964085441248707,2,2,2,0
+Qwen3-Emb-0.6B,multilingual-e5-large,64,0.024649585820611396,2,2,0,0
+Qwen3-Emb-0.6B,multilingual-e5-large,128,0.027749001995104737,2,2,0,0
+Qwen3-Emb-0.6B,multilingual-e5-large,256,0.005089470374370589,1,2,0,0
+Qwen3-Emb-4B,Qwen3-4B (raw),32,0.03217424260820379,1,2,1,0
+Qwen3-Emb-4B,Qwen3-4B (raw),64,0.06223060144496208,2,2,1,0
+Qwen3-Emb-4B,Qwen3-4B (raw),128,0.08011323923234903,2,2,2,0
+Qwen3-Emb-4B,Qwen3-4B (raw),256,0.06327801137312031,2,2,2,0
+granite-311m,multilingual-e5-base,32,-0.0026504305759698712,1,2,0,0
+granite-311m,multilingual-e5-base,64,-0.0013694806824332481,1,2,0,0
+granite-311m,multilingual-e5-base,128,0.014824125776918471,2,2,0,0
+granite-311m,multilingual-e5-base,256,-0.0025403055800034104,0,2,0,0
+jina-v3,bge-m3,32,0.0915251759624824,2,2,2,0
+jina-v3,bge-m3,64,0.06083493614129069,2,2,1,0
+jina-v3,bge-m3,128,-0.0018258350709189795,1,2,0,0
+jina-v3,bge-m3,256,0.0069646280479498,1,2,0,0
+jina-v3,multilingual-e5-large,32,0.08744370355315165,2,2,2,0
+jina-v3,multilingual-e5-large,64,0.039946179566014775,2,2,0,0
+jina-v3,multilingual-e5-large,128,0.012582359968006144,2,2,0,0
+jina-v3,multilingual-e5-large,256,-0.00440610943811835,1,2,0,0
+mxbai-large,bge-large-en-v1.5,32,-0.0027477583396619855,1,2,0,1
+mxbai-large,bge-large-en-v1.5,64,0.008214491440406216,1,2,0,0
+mxbai-large,bge-large-en-v1.5,128,-0.0018493083487806843,1,2,0,0
+mxbai-large,bge-large-en-v1.5,256,-6.474496682144434e-07,1,2,0,0
+nomic-v1.5,nomic-v1,32,0.038466545236833447,2,2,1,0
+nomic-v1.5,nomic-v1,64,0.024884479501351902,2,2,0,0
+nomic-v1.5,nomic-v1,128,0.0052662019549301695,1,2,0,0
+nomic-v1.5,nomic-v1,256,-0.002179733624046737,1,2,0,0
+snowflake-m-v1.5,snowflake-m-v1,32,0.006384898727238936,2,2,0,0
+snowflake-m-v1.5,snowflake-m-v1,64,0.011753311910808991,2,2,0,0
+snowflake-m-v1.5,snowflake-m-v1,128,0.020879810990711917,2,2,0,0
+snowflake-m-v1.5,snowflake-m-v1,256,0.016868888889105045,1,2,0,0

@@ -1,0 +1,1261 @@
+model,kind,dataset,precision,silhouette,coherence_c_v,coherence_c_npmi,topic_diversity,homogeneity
+Qwen3-0.6B (raw),baseline,hatebr,16,0.5755,0.2525,-0.4735,1.0,0.0033
+Qwen3-0.6B (raw),baseline,hatebr,32,0.4856,0.2729,-0.4722,1.0,0.005
+Qwen3-0.6B (raw),baseline,hatebr,48,0.4696,0.2726,-0.5249,1.0,0.0066
+Qwen3-0.6B (raw),baseline,hatebr,64,0.593,0.2488,-0.4086,1.0,0.0067
+Qwen3-0.6B (raw),baseline,hatebr,96,0.5937,0.2753,-0.3637,1.0,0.0066
+Qwen3-0.6B (raw),baseline,hatebr,128,0.6076,0.3022,-0.3361,1.0,0.0072
+Qwen3-0.6B (raw),baseline,hatebr,192,0.5855,0.2694,-0.304,1.0,0.0079
+Qwen3-0.6B (raw),baseline,hatebr,256,0.5057,0.2563,-0.3922,1.0,0.0082
+Qwen3-0.6B (raw),baseline,hatebr,384,0.4732,0.2514,-0.4326,1.0,0.0107
+Qwen3-0.6B (raw),baseline,hatebr,512,0.4836,0.2584,-0.4039,1.0,0.0094
+Qwen3-0.6B (raw),baseline,hatebr,768,0.4568,0.2593,-0.4323,1.0,0.0091
+Qwen3-0.6B (raw),baseline,hatebr,1024,0.4362,0.2484,-0.4287,1.0,0.0094
+Qwen3-0.6B (raw),baseline,multieurlex_pt,16,0.3912,0.3319,-0.2889,0.9167,0.0944
+Qwen3-0.6B (raw),baseline,multieurlex_pt,32,0.3846,0.298,-0.2913,0.9167,0.1002
+Qwen3-0.6B (raw),baseline,multieurlex_pt,48,0.3685,0.3052,-0.3238,0.9,0.0955
+Qwen3-0.6B (raw),baseline,multieurlex_pt,64,0.3467,0.2652,-0.348,0.9,0.0948
+Qwen3-0.6B (raw),baseline,multieurlex_pt,96,0.3195,0.2783,-0.3452,0.8917,0.0924
+Qwen3-0.6B (raw),baseline,multieurlex_pt,128,0.3031,0.2774,-0.337,0.9167,0.0942
+Qwen3-0.6B (raw),baseline,multieurlex_pt,192,0.2935,0.2698,-0.3267,0.9333,0.1032
+Qwen3-0.6B (raw),baseline,multieurlex_pt,256,0.2927,0.2558,-0.3179,0.9167,0.1096
+Qwen3-0.6B (raw),baseline,multieurlex_pt,384,0.2867,0.3181,-0.2829,0.925,0.1221
+Qwen3-0.6B (raw),baseline,multieurlex_pt,512,0.2867,0.3393,-0.1942,0.9667,0.1548
+Qwen3-0.6B (raw),baseline,multieurlex_pt,768,0.2792,0.3136,-0.2055,0.9667,0.1594
+Qwen3-0.6B (raw),baseline,multieurlex_pt,1024,0.2733,0.2803,-0.2365,0.9833,0.1693
+Qwen3-0.6B (raw),baseline,offcombr2,16,0.76,0.2888,-0.3515,1.0,0.0211
+Qwen3-0.6B (raw),baseline,offcombr2,32,0.7375,0.2943,-0.3605,1.0,0.0138
+Qwen3-0.6B (raw),baseline,offcombr2,48,0.7604,0.2995,-0.363,1.0,0.0106
+Qwen3-0.6B (raw),baseline,offcombr2,64,0.8438,0.3102,-0.3361,1.0,0.0072
+Qwen3-0.6B (raw),baseline,offcombr2,96,0.8331,0.3058,-0.3388,1.0,0.0074
+Qwen3-0.6B (raw),baseline,offcombr2,128,0.8308,0.2983,-0.3029,1.0,0.0074
+Qwen3-0.6B (raw),baseline,offcombr2,192,0.8158,0.2983,-0.3029,1.0,0.0074
+Qwen3-0.6B (raw),baseline,offcombr2,256,0.7955,0.3032,-0.3311,1.0,0.0073
+Qwen3-0.6B (raw),baseline,offcombr2,384,0.7559,0.307,-0.3227,1.0,0.0078
+Qwen3-0.6B (raw),baseline,offcombr2,512,0.7585,0.3106,-0.3374,1.0,0.0075
+Qwen3-0.6B (raw),baseline,offcombr2,768,0.7298,0.3106,-0.3374,1.0,0.0078
+Qwen3-0.6B (raw),baseline,offcombr2,1024,0.7073,0.3106,-0.3374,1.0,0.0078
+Qwen3-0.6B (raw),baseline,offcombr3,16,0.7161,0.245,-0.3538,1.0,0.0345
+Qwen3-0.6B (raw),baseline,offcombr3,32,0.6892,0.2372,-0.3947,1.0,0.0248
+Qwen3-0.6B (raw),baseline,offcombr3,48,0.7658,0.2609,-0.3477,1.0,0.0072
+Qwen3-0.6B (raw),baseline,offcombr3,64,0.8434,0.2328,-0.3659,1.0,0.0055
+Qwen3-0.6B (raw),baseline,offcombr3,96,0.8324,0.2328,-0.3659,1.0,0.005
+Qwen3-0.6B (raw),baseline,offcombr3,128,0.8308,0.2252,-0.3779,1.0,0.005
+Qwen3-0.6B (raw),baseline,offcombr3,192,0.8156,0.2252,-0.3779,1.0,0.005
+Qwen3-0.6B (raw),baseline,offcombr3,256,0.7987,0.236,-0.3729,1.0,0.0051
+Qwen3-0.6B (raw),baseline,offcombr3,384,0.7583,0.2402,-0.3346,1.0,0.0065
+Qwen3-0.6B (raw),baseline,offcombr3,512,0.7621,0.2403,-0.3459,1.0,0.0076
+Qwen3-0.6B (raw),baseline,offcombr3,768,0.7333,0.2389,-0.3504,1.0,0.0074
+Qwen3-0.6B (raw),baseline,offcombr3,1024,0.7099,0.2403,-0.3459,1.0,0.0075
+Qwen3-0.6B (raw),baseline,recognasumm_train,16,0.1695,0.4278,-0.1269,0.7694,0.1657
+Qwen3-0.6B (raw),baseline,recognasumm_train,32,0.2065,0.4443,-0.1005,0.7611,0.2081
+Qwen3-0.6B (raw),baseline,recognasumm_train,48,0.1808,0.439,-0.1229,0.7861,0.2262
+Qwen3-0.6B (raw),baseline,recognasumm_train,64,0.1912,0.4667,-0.0798,0.7778,0.247
+Qwen3-0.6B (raw),baseline,recognasumm_train,96,0.1683,0.4705,-0.0773,0.7778,0.2622
+Qwen3-0.6B (raw),baseline,recognasumm_train,128,0.1585,0.4356,-0.1126,0.7722,0.2564
+Qwen3-0.6B (raw),baseline,recognasumm_train,192,0.1448,0.4698,-0.0735,0.7972,0.2652
+Qwen3-0.6B (raw),baseline,recognasumm_train,256,0.1425,0.4735,-0.0782,0.8083,0.2794
+Qwen3-0.6B (raw),baseline,recognasumm_train,384,0.1276,0.4416,-0.0921,0.8167,0.2822
+Qwen3-0.6B (raw),baseline,recognasumm_train,512,0.1193,0.4551,-0.0988,0.8222,0.2844
+Qwen3-0.6B (raw),baseline,recognasumm_train,768,0.1185,0.4838,-0.0597,0.8389,0.2901
+Qwen3-0.6B (raw),baseline,recognasumm_train,1024,0.1173,0.479,-0.0692,0.8639,0.3084
+Qwen3-0.6B (raw),baseline,reddit_toxicity,16,0.727,0.5334,0.0806,1.0,0.0259
+Qwen3-0.6B (raw),baseline,reddit_toxicity,32,0.6493,0.519,0.0257,1.0,0.0297
+Qwen3-0.6B (raw),baseline,reddit_toxicity,48,0.6242,0.5286,0.0415,1.0,0.0301
+Qwen3-0.6B (raw),baseline,reddit_toxicity,64,0.6144,0.5094,0.0376,1.0,0.0295
+Qwen3-0.6B (raw),baseline,reddit_toxicity,96,0.5834,0.5049,0.0077,1.0,0.0305
+Qwen3-0.6B (raw),baseline,reddit_toxicity,128,0.5698,0.5133,0.02,1.0,0.0303
+Qwen3-0.6B (raw),baseline,reddit_toxicity,192,0.5455,0.49,0.0018,1.0,0.0299
+Qwen3-0.6B (raw),baseline,reddit_toxicity,256,0.5934,0.5522,0.098,1.0,0.0271
+Qwen3-0.6B (raw),baseline,reddit_toxicity,384,0.5874,0.5039,0.0236,1.0,0.0302
+Qwen3-0.6B (raw),baseline,reddit_toxicity,512,0.5923,0.4907,0.0319,1.0,0.0305
+Qwen3-0.6B (raw),baseline,reddit_toxicity,768,0.5756,0.5009,0.0448,1.0,0.0315
+Qwen3-0.6B (raw),baseline,reddit_toxicity,1024,0.5556,0.4501,-0.0349,1.0,0.0312
+Qwen3-0.6B (raw),baseline,reuters21578,16,0.493,0.5742,0.0728,0.8667,0.1661
+Qwen3-0.6B (raw),baseline,reuters21578,32,0.6748,0.5074,0.003,0.8417,0.1678
+Qwen3-0.6B (raw),baseline,reuters21578,48,0.668,0.5094,0.0177,0.8583,0.1695
+Qwen3-0.6B (raw),baseline,reuters21578,64,0.6889,0.495,0.0023,0.8417,0.1711
+Qwen3-0.6B (raw),baseline,reuters21578,96,0.6672,0.4959,0.0072,0.8417,0.1727
+Qwen3-0.6B (raw),baseline,reuters21578,128,0.6561,0.5026,0.0112,0.8417,0.1747
+Qwen3-0.6B (raw),baseline,reuters21578,192,0.6372,0.4949,0.0159,0.8333,0.1743
+Qwen3-0.6B (raw),baseline,reuters21578,256,0.6195,0.4921,0.0093,0.8417,0.1751
+Qwen3-0.6B (raw),baseline,reuters21578,384,0.5998,0.53,0.0231,0.8333,0.1751
+Qwen3-0.6B (raw),baseline,reuters21578,512,0.5766,0.5085,0.0181,0.8333,0.1775
+Qwen3-0.6B (raw),baseline,reuters21578,768,0.5517,0.5106,0.0244,0.8333,0.1786
+Qwen3-0.6B (raw),baseline,reuters21578,1024,0.5333,0.5282,0.0246,0.85,0.1785
+Qwen3-4B (raw),baseline,hatebr,16,0.7125,0.3024,-0.3553,1.0,0.0042
+Qwen3-4B (raw),baseline,hatebr,32,0.6917,0.2914,-0.3129,1.0,0.0036
+Qwen3-4B (raw),baseline,hatebr,48,0.7121,0.3006,-0.2737,1.0,0.0049
+Qwen3-4B (raw),baseline,hatebr,64,0.6682,0.2955,-0.3091,1.0,0.0038
+Qwen3-4B (raw),baseline,hatebr,96,0.6496,0.2642,-0.3534,1.0,0.004
+Qwen3-4B (raw),baseline,hatebr,128,0.6405,0.2851,-0.3522,1.0,0.0039
+Qwen3-4B (raw),baseline,hatebr,192,0.6325,0.2764,-0.3451,1.0,0.0039
+Qwen3-4B (raw),baseline,hatebr,256,0.6284,0.2606,-0.3414,1.0,0.0038
+Qwen3-4B (raw),baseline,hatebr,384,0.6515,0.2792,-0.3391,1.0,0.0044
+Qwen3-4B (raw),baseline,hatebr,512,0.6409,0.2815,-0.345,1.0,0.0043
+Qwen3-4B (raw),baseline,hatebr,768,0.5929,0.2914,-0.333,1.0,0.0042
+Qwen3-4B (raw),baseline,hatebr,1024,0.5449,0.2851,-0.3492,1.0,0.0043
+Qwen3-4B (raw),baseline,hatebr,1536,0.5494,0.3004,-0.3019,1.0,0.0046
+Qwen3-4B (raw),baseline,hatebr,2048,0.5205,0.3089,-0.2992,1.0,0.0069
+Qwen3-4B (raw),baseline,hatebr,2560,0.5028,0.301,-0.3033,1.0,0.0071
+Qwen3-4B (raw),baseline,multieurlex_pt,16,0.1982,0.5252,0.0495,0.6518,0.3566
+Qwen3-4B (raw),baseline,multieurlex_pt,32,0.2459,0.5882,0.1124,0.5982,0.4018
+Qwen3-4B (raw),baseline,multieurlex_pt,48,0.3017,0.6207,0.1448,0.5884,0.4169
+Qwen3-4B (raw),baseline,multieurlex_pt,64,0.2894,0.6012,0.1197,0.583,0.4151
+Qwen3-4B (raw),baseline,multieurlex_pt,96,0.279,0.604,0.1195,0.5643,0.4258
+Qwen3-4B (raw),baseline,multieurlex_pt,128,0.2811,0.6192,0.1382,0.6062,0.4446
+Qwen3-4B (raw),baseline,multieurlex_pt,192,0.2759,0.625,0.1449,0.6071,0.4529
+Qwen3-4B (raw),baseline,multieurlex_pt,256,0.2766,0.6229,0.1444,0.5768,0.4582
+Qwen3-4B (raw),baseline,multieurlex_pt,384,0.2709,0.6542,0.1768,0.6089,0.4786
+Qwen3-4B (raw),baseline,multieurlex_pt,512,0.2739,0.6592,0.1819,0.5973,0.4968
+Qwen3-4B (raw),baseline,multieurlex_pt,768,0.2663,0.6519,0.1737,0.5795,0.4992
+Qwen3-4B (raw),baseline,multieurlex_pt,1024,0.2689,0.6582,0.1855,0.6143,0.5019
+Qwen3-4B (raw),baseline,multieurlex_pt,1536,0.2632,0.6707,0.1992,0.6027,0.5046
+Qwen3-4B (raw),baseline,multieurlex_pt,2048,0.2555,0.6732,0.1961,0.6,0.514
+Qwen3-4B (raw),baseline,multieurlex_pt,2560,0.2567,0.6734,0.1974,0.6241,0.517
+Qwen3-4B (raw),baseline,offcombr2,16,0.8951,0.2887,-0.332,1.0,0.0087
+Qwen3-4B (raw),baseline,offcombr2,32,0.8691,0.2971,-0.3633,1.0,0.0079
+Qwen3-4B (raw),baseline,offcombr2,48,0.8616,0.3244,-0.3065,1.0,0.007
+Qwen3-4B (raw),baseline,offcombr2,64,0.8529,0.2982,-0.3459,1.0,0.0071
+Qwen3-4B (raw),baseline,offcombr2,96,0.843,0.3013,-0.3503,1.0,0.0071
+Qwen3-4B (raw),baseline,offcombr2,128,0.8371,0.3013,-0.3503,1.0,0.0071
+Qwen3-4B (raw),baseline,offcombr2,192,0.83,0.3013,-0.3503,1.0,0.0074
+Qwen3-4B (raw),baseline,offcombr2,256,0.8308,0.2985,-0.3601,1.0,0.0072
+Qwen3-4B (raw),baseline,offcombr2,384,0.8298,0.3026,-0.3517,1.0,0.0077
+Qwen3-4B (raw),baseline,offcombr2,512,0.8206,0.2909,-0.359,1.0,0.0079
+Qwen3-4B (raw),baseline,offcombr2,768,0.803,0.2865,-0.3532,1.0,0.0077
+Qwen3-4B (raw),baseline,offcombr2,1024,0.7926,0.2865,-0.3532,1.0,0.0077
+Qwen3-4B (raw),baseline,offcombr2,1536,0.7658,0.2865,-0.3532,1.0,0.0076
+Qwen3-4B (raw),baseline,offcombr2,2048,0.7451,0.2865,-0.3532,1.0,0.0078
+Qwen3-4B (raw),baseline,offcombr2,2560,0.7266,0.2865,-0.3532,1.0,0.0078
+Qwen3-4B (raw),baseline,offcombr3,16,0.8969,0.2482,-0.3117,1.0,0.0067
+Qwen3-4B (raw),baseline,offcombr3,32,0.8693,0.2375,-0.3371,1.0,0.0068
+Qwen3-4B (raw),baseline,offcombr3,48,0.8655,0.243,-0.3548,1.0,0.0042
+Qwen3-4B (raw),baseline,offcombr3,64,0.8566,0.2368,-0.3523,1.0,0.0049
+Qwen3-4B (raw),baseline,offcombr3,96,0.8472,0.2346,-0.3862,1.0,0.0047
+Qwen3-4B (raw),baseline,offcombr3,128,0.8414,0.2346,-0.3862,1.0,0.0049
+Qwen3-4B (raw),baseline,offcombr3,192,0.8356,0.2346,-0.3862,1.0,0.0051
+Qwen3-4B (raw),baseline,offcombr3,256,0.8365,0.2414,-0.3988,1.0,0.0051
+Qwen3-4B (raw),baseline,offcombr3,384,0.8353,0.262,-0.3807,1.0,0.0048
+Qwen3-4B (raw),baseline,offcombr3,512,0.826,0.262,-0.3807,1.0,0.0048
+Qwen3-4B (raw),baseline,offcombr3,768,0.8072,0.262,-0.3807,1.0,0.0054
+Qwen3-4B (raw),baseline,offcombr3,1024,0.7972,0.262,-0.3807,1.0,0.0053
+Qwen3-4B (raw),baseline,offcombr3,1536,0.7713,0.262,-0.3807,1.0,0.0053
+Qwen3-4B (raw),baseline,offcombr3,2048,0.7513,0.262,-0.3807,1.0,0.0053
+Qwen3-4B (raw),baseline,offcombr3,2560,0.7326,0.262,-0.3807,1.0,0.0053
+Qwen3-4B (raw),baseline,recognasumm_train,16,0.1452,0.3968,-0.1833,0.8031,0.1407
+Qwen3-4B (raw),baseline,recognasumm_train,32,0.1729,0.4195,-0.1396,0.8031,0.1778
+Qwen3-4B (raw),baseline,recognasumm_train,48,0.2128,0.3969,-0.1752,0.8062,0.1804
+Qwen3-4B (raw),baseline,recognasumm_train,64,0.2091,0.4431,-0.151,0.7812,0.1895
+Qwen3-4B (raw),baseline,recognasumm_train,96,0.1932,0.4312,-0.1478,0.8125,0.1985
+Qwen3-4B (raw),baseline,recognasumm_train,128,0.1802,0.4462,-0.1176,0.8094,0.2241
+Qwen3-4B (raw),baseline,recognasumm_train,192,0.1773,0.46,-0.0965,0.8156,0.2389
+Qwen3-4B (raw),baseline,recognasumm_train,256,0.1651,0.4551,-0.1066,0.8125,0.2396
+Qwen3-4B (raw),baseline,recognasumm_train,384,0.1428,0.4739,-0.0855,0.8562,0.2693
+Qwen3-4B (raw),baseline,recognasumm_train,512,0.1403,0.4536,-0.1004,0.8375,0.288
+Qwen3-4B (raw),baseline,recognasumm_train,768,0.1262,0.4623,-0.0923,0.8469,0.2884
+Qwen3-4B (raw),baseline,recognasumm_train,1024,0.1229,0.4925,-0.0669,0.8656,0.3077
+Qwen3-4B (raw),baseline,recognasumm_train,1536,0.1121,0.5065,-0.0349,0.875,0.3071
+Qwen3-4B (raw),baseline,recognasumm_train,2048,0.1081,0.4782,-0.061,0.8688,0.3218
+Qwen3-4B (raw),baseline,recognasumm_train,2560,0.1076,0.4845,-0.0489,0.8656,0.3299
+Qwen3-4B (raw),baseline,reddit_toxicity,16,0.7999,0.4995,0.0551,1.0,0.0157
+Qwen3-4B (raw),baseline,reddit_toxicity,32,0.8119,0.5241,0.0789,1.0,0.0165
+Qwen3-4B (raw),baseline,reddit_toxicity,48,0.6569,0.4882,0.0088,1.0,0.0255
+Qwen3-4B (raw),baseline,reddit_toxicity,64,0.6052,0.4657,-0.0133,1.0,0.0325
+Qwen3-4B (raw),baseline,reddit_toxicity,96,0.6009,0.4835,0.0194,1.0,0.0317
+Qwen3-4B (raw),baseline,reddit_toxicity,128,0.5856,0.4306,-0.0427,1.0,0.033
+Qwen3-4B (raw),baseline,reddit_toxicity,192,0.573,0.4673,-0.0019,1.0,0.0322
+Qwen3-4B (raw),baseline,reddit_toxicity,256,0.5653,0.4673,-0.0019,1.0,0.0324
+Qwen3-4B (raw),baseline,reddit_toxicity,384,0.5493,0.4702,0.0037,1.0,0.0323
+Qwen3-4B (raw),baseline,reddit_toxicity,512,0.5388,0.415,-0.0702,1.0,0.0337
+Qwen3-4B (raw),baseline,reddit_toxicity,768,0.5431,0.4291,-0.0421,1.0,0.0295
+Qwen3-4B (raw),baseline,reddit_toxicity,1024,0.5229,0.4327,-0.0464,1.0,0.027
+Qwen3-4B (raw),baseline,reddit_toxicity,1536,0.506,0.4221,-0.0505,1.0,0.0276
+Qwen3-4B (raw),baseline,reddit_toxicity,2048,0.4845,0.4498,-0.0157,1.0,0.0288
+Qwen3-4B (raw),baseline,reddit_toxicity,2560,0.471,0.4196,-0.0514,1.0,0.0285
+Qwen3-4B (raw),baseline,reuters21578,16,0.5803,0.4561,-0.0608,0.9167,0.1443
+Qwen3-4B (raw),baseline,reuters21578,32,0.6323,0.4843,-0.0374,0.85,0.1502
+Qwen3-4B (raw),baseline,reuters21578,48,0.6104,0.4857,-0.014,0.8667,0.1567
+Qwen3-4B (raw),baseline,reuters21578,64,0.6533,0.4874,-0.0053,0.8333,0.1646
+Qwen3-4B (raw),baseline,reuters21578,96,0.6439,0.4982,-0.0101,0.8333,0.167
+Qwen3-4B (raw),baseline,reuters21578,128,0.6408,0.4909,-0.0104,0.8333,0.1706
+Qwen3-4B (raw),baseline,reuters21578,192,0.6269,0.4946,-0.0137,0.8333,0.1721
+Qwen3-4B (raw),baseline,reuters21578,256,0.6171,0.4866,-0.0214,0.8333,0.1729
+Qwen3-4B (raw),baseline,reuters21578,384,0.5888,0.4848,-0.016,0.8417,0.173
+Qwen3-4B (raw),baseline,reuters21578,512,0.5689,0.4843,-0.0192,0.85,0.1745
+Qwen3-4B (raw),baseline,reuters21578,768,0.5431,0.485,-0.0204,0.85,0.178
+Qwen3-4B (raw),baseline,reuters21578,1024,0.5266,0.4876,-0.0163,0.85,0.1796
+Qwen3-4B (raw),baseline,reuters21578,1536,0.5032,0.498,-0.0144,0.85,0.1819
+Qwen3-4B (raw),baseline,reuters21578,2048,0.4867,0.5058,-0.0065,0.85,0.183
+Qwen3-4B (raw),baseline,reuters21578,2560,0.4722,0.5023,-0.0124,0.8417,0.1849
+Qwen3-Emb-0.6B,mrl,hatebr,16,0.2003,0.2632,-0.4818,1.0,0.0272
+Qwen3-Emb-0.6B,mrl,hatebr,32,0.1537,0.2876,-0.4131,1.0,0.0107
+Qwen3-Emb-0.6B,mrl,hatebr,48,0.1301,0.2809,-0.4261,1.0,0.0117
+Qwen3-Emb-0.6B,mrl,hatebr,64,0.1177,0.2814,-0.4491,1.0,0.0249
+Qwen3-Emb-0.6B,mrl,hatebr,96,0.1109,0.2868,-0.4052,1.0,0.0237
+Qwen3-Emb-0.6B,mrl,hatebr,128,0.1029,0.2889,-0.3788,1.0,0.0429
+Qwen3-Emb-0.6B,mrl,hatebr,192,0.1018,0.2889,-0.4024,1.0,0.0366
+Qwen3-Emb-0.6B,mrl,hatebr,256,0.0973,0.2841,-0.3949,1.0,0.023
+Qwen3-Emb-0.6B,mrl,hatebr,384,0.0882,0.2704,-0.4411,1.0,0.0217
+Qwen3-Emb-0.6B,mrl,hatebr,512,0.0861,0.262,-0.4107,1.0,0.0244
+Qwen3-Emb-0.6B,mrl,hatebr,768,0.076,0.2707,-0.4167,1.0,0.0199
+Qwen3-Emb-0.6B,mrl,hatebr,1024,0.0728,0.2697,-0.4285,1.0,0.0139
+Qwen3-Emb-0.6B,mrl,multieurlex_pt,16,0.2416,0.5961,0.1208,0.7223,0.477
+Qwen3-Emb-0.6B,mrl,multieurlex_pt,32,0.2573,0.661,0.1917,0.7036,0.5215
+Qwen3-Emb-0.6B,mrl,multieurlex_pt,48,0.2384,0.6728,0.2096,0.7152,0.5158
+Qwen3-Emb-0.6B,mrl,multieurlex_pt,64,0.2445,0.6801,0.2085,0.6955,0.5352
+Qwen3-Emb-0.6B,mrl,multieurlex_pt,96,0.2469,0.698,0.2281,0.6973,0.5347
+Qwen3-Emb-0.6B,mrl,multieurlex_pt,128,0.2441,0.6991,0.2281,0.6768,0.5394
+Qwen3-Emb-0.6B,mrl,multieurlex_pt,192,0.2502,0.7065,0.2411,0.6991,0.5418
+Qwen3-Emb-0.6B,mrl,multieurlex_pt,256,0.2489,0.6996,0.2281,0.6786,0.5461
+Qwen3-Emb-0.6B,mrl,multieurlex_pt,384,0.2479,0.6991,0.2278,0.683,0.5317
+Qwen3-Emb-0.6B,mrl,multieurlex_pt,512,0.2581,0.7083,0.2381,0.6929,0.5475
+Qwen3-Emb-0.6B,mrl,multieurlex_pt,768,0.2594,0.7058,0.2358,0.6777,0.5443
+Qwen3-Emb-0.6B,mrl,multieurlex_pt,1024,0.2519,0.7012,0.2258,0.6857,0.5324
+Qwen3-Emb-0.6B,mrl,offcombr2,16,0.1898,0.3341,-0.3734,1.0,0.0185
+Qwen3-Emb-0.6B,mrl,offcombr2,32,0.1563,0.2935,-0.4226,1.0,0.069
+Qwen3-Emb-0.6B,mrl,offcombr2,48,0.13,0.2934,-0.4754,1.0,0.08
+Qwen3-Emb-0.6B,mrl,offcombr2,64,0.1247,0.2647,-0.4428,1.0,0.0615
+Qwen3-Emb-0.6B,mrl,offcombr2,96,0.1092,0.2972,-0.4651,1.0,0.0481
+Qwen3-Emb-0.6B,mrl,offcombr2,128,0.104,0.3031,-0.4204,1.0,0.0457
+Qwen3-Emb-0.6B,mrl,offcombr2,192,0.0982,0.3157,-0.3888,1.0,0.0551
+Qwen3-Emb-0.6B,mrl,offcombr2,256,0.0987,0.2882,-0.4173,1.0,0.0473
+Qwen3-Emb-0.6B,mrl,offcombr2,384,0.0847,0.3146,-0.3607,1.0,0.0448
+Qwen3-Emb-0.6B,mrl,offcombr2,512,0.0881,0.2973,-0.3615,1.0,0.0455
+Qwen3-Emb-0.6B,mrl,offcombr2,768,0.083,0.335,-0.361,1.0,0.0498
+Qwen3-Emb-0.6B,mrl,offcombr2,1024,0.0741,0.2959,-0.4455,1.0,0.0464
+Qwen3-Emb-0.6B,mrl,offcombr3,16,0.1837,0.3215,-0.3543,1.0,0.0185
+Qwen3-Emb-0.6B,mrl,offcombr3,32,0.1523,0.3043,-0.3953,1.0,0.0812
+Qwen3-Emb-0.6B,mrl,offcombr3,48,0.129,0.3102,-0.4222,1.0,0.0881
+Qwen3-Emb-0.6B,mrl,offcombr3,64,0.1177,0.2933,-0.4084,1.0,0.082
+Qwen3-Emb-0.6B,mrl,offcombr3,96,0.1068,0.2951,-0.3958,1.0,0.0828
+Qwen3-Emb-0.6B,mrl,offcombr3,128,0.0981,0.317,-0.3289,1.0,0.0847
+Qwen3-Emb-0.6B,mrl,offcombr3,192,0.0945,0.3052,-0.3652,1.0,0.0813
+Qwen3-Emb-0.6B,mrl,offcombr3,256,0.092,0.3049,-0.3816,1.0,0.0848
+Qwen3-Emb-0.6B,mrl,offcombr3,384,0.0843,0.3215,-0.3409,1.0,0.0862
+Qwen3-Emb-0.6B,mrl,offcombr3,512,0.083,0.3321,-0.3522,1.0,0.0872
+Qwen3-Emb-0.6B,mrl,offcombr3,768,0.0791,0.3185,-0.3941,1.0,0.0782
+Qwen3-Emb-0.6B,mrl,offcombr3,1024,0.0755,0.311,-0.3841,1.0,0.0807
+Qwen3-Emb-0.6B,mrl,recognasumm_train,16,0.1405,0.4714,-0.0892,0.865,0.1595
+Qwen3-Emb-0.6B,mrl,recognasumm_train,32,0.1048,0.5102,-0.0381,0.91,0.2309
+Qwen3-Emb-0.6B,mrl,recognasumm_train,48,0.1023,0.5005,-0.0327,0.945,0.2516
+Qwen3-Emb-0.6B,mrl,recognasumm_train,64,0.0891,0.4799,-0.0672,0.94,0.2487
+Qwen3-Emb-0.6B,mrl,recognasumm_train,96,0.0814,0.5301,-0.0226,0.93,0.2512
+Qwen3-Emb-0.6B,mrl,recognasumm_train,128,0.0742,0.5194,0.0025,0.94,0.2393
+Qwen3-Emb-0.6B,mrl,recognasumm_train,192,0.0711,0.5312,0.004,0.935,0.2459
+Qwen3-Emb-0.6B,mrl,recognasumm_train,256,0.0636,0.5369,-0.0105,0.935,0.2326
+Qwen3-Emb-0.6B,mrl,recognasumm_train,384,0.0601,0.5029,-0.055,0.96,0.245
+Qwen3-Emb-0.6B,mrl,recognasumm_train,512,0.0511,0.5625,0.0184,0.935,0.2451
+Qwen3-Emb-0.6B,mrl,recognasumm_train,768,0.0528,0.532,-0.0104,0.955,0.246
+Qwen3-Emb-0.6B,mrl,recognasumm_train,1024,0.0493,0.5347,0.0087,0.935,0.2498
+Qwen3-Emb-0.6B,mrl,reddit_toxicity,16,0.1835,0.3604,-0.3013,1.0,0.0247
+Qwen3-Emb-0.6B,mrl,reddit_toxicity,32,0.1182,0.3868,-0.2045,1.0,0.0262
+Qwen3-Emb-0.6B,mrl,reddit_toxicity,48,0.1068,0.3955,-0.1761,1.0,0.0281
+Qwen3-Emb-0.6B,mrl,reddit_toxicity,64,0.0867,0.4088,-0.1053,1.0,0.0363
+Qwen3-Emb-0.6B,mrl,reddit_toxicity,96,0.0805,0.3767,-0.1496,1.0,0.0331
+Qwen3-Emb-0.6B,mrl,reddit_toxicity,128,0.0713,0.4414,-0.0649,1.0,0.0352
+Qwen3-Emb-0.6B,mrl,reddit_toxicity,192,0.0667,0.3913,-0.1464,1.0,0.0334
+Qwen3-Emb-0.6B,mrl,reddit_toxicity,256,0.0661,0.4208,-0.0985,1.0,0.031
+Qwen3-Emb-0.6B,mrl,reddit_toxicity,384,0.0576,0.4765,-0.0148,1.0,0.0309
+Qwen3-Emb-0.6B,mrl,reddit_toxicity,512,0.0569,0.5127,0.0098,1.0,0.0286
+Qwen3-Emb-0.6B,mrl,reddit_toxicity,768,0.0502,0.4833,-0.0306,1.0,0.0321
+Qwen3-Emb-0.6B,mrl,reddit_toxicity,1024,0.0476,0.463,-0.0238,1.0,0.0314
+Qwen3-Emb-0.6B,mrl,reuters21578,16,0.2076,0.3173,-0.3597,1.0,0.1528
+Qwen3-Emb-0.6B,mrl,reuters21578,32,0.1333,0.3956,-0.1771,1.0,0.1969
+Qwen3-Emb-0.6B,mrl,reuters21578,48,0.143,0.5085,-0.0615,1.0,0.2215
+Qwen3-Emb-0.6B,mrl,reuters21578,64,0.1283,0.5625,0.0082,1.0,0.2164
+Qwen3-Emb-0.6B,mrl,reuters21578,96,0.1135,0.5948,0.0581,1.0,0.2194
+Qwen3-Emb-0.6B,mrl,reuters21578,128,0.1146,0.5986,0.0831,1.0,0.2217
+Qwen3-Emb-0.6B,mrl,reuters21578,192,0.1109,0.6006,0.0928,1.0,0.2362
+Qwen3-Emb-0.6B,mrl,reuters21578,256,0.1106,0.5864,0.0743,1.0,0.2461
+Qwen3-Emb-0.6B,mrl,reuters21578,384,0.1176,0.5721,0.0563,1.0,0.253
+Qwen3-Emb-0.6B,mrl,reuters21578,512,0.1081,0.594,0.0777,1.0,0.2523
+Qwen3-Emb-0.6B,mrl,reuters21578,768,0.0957,0.6084,0.1002,1.0,0.2529
+Qwen3-Emb-0.6B,mrl,reuters21578,1024,0.0867,0.6105,0.1069,1.0,0.2528
+Qwen3-Emb-4B,mrl,hatebr,16,0.1763,0.2699,-0.5147,1.0,0.0288
+Qwen3-Emb-4B,mrl,hatebr,32,0.1564,0.2628,-0.5122,1.0,0.0061
+Qwen3-Emb-4B,mrl,hatebr,48,0.1621,0.2596,-0.4451,1.0,0.008
+Qwen3-Emb-4B,mrl,hatebr,64,0.1606,0.2498,-0.4892,1.0,0.01
+Qwen3-Emb-4B,mrl,hatebr,96,0.1489,0.2729,-0.4591,1.0,0.0204
+Qwen3-Emb-4B,mrl,hatebr,128,0.1366,0.2512,-0.4689,1.0,0.0213
+Qwen3-Emb-4B,mrl,hatebr,192,0.1304,0.2645,-0.4777,1.0,0.0174
+Qwen3-Emb-4B,mrl,hatebr,256,0.129,0.2578,-0.4831,1.0,0.0181
+Qwen3-Emb-4B,mrl,hatebr,384,0.1126,0.2679,-0.4552,1.0,0.013
+Qwen3-Emb-4B,mrl,hatebr,512,0.1027,0.2668,-0.4714,1.0,0.0106
+Qwen3-Emb-4B,mrl,hatebr,768,0.1018,0.2746,-0.4556,1.0,0.0143
+Qwen3-Emb-4B,mrl,hatebr,1024,0.0941,0.2806,-0.483,1.0,0.014
+Qwen3-Emb-4B,mrl,hatebr,1536,0.093,0.2566,-0.4777,1.0,0.0106
+Qwen3-Emb-4B,mrl,hatebr,2048,0.0925,0.2597,-0.4369,1.0,0.0092
+Qwen3-Emb-4B,mrl,hatebr,2560,0.0904,0.2732,-0.4659,1.0,0.0079
+Qwen3-Emb-4B,mrl,multieurlex_pt,16,0.2656,0.611,0.1395,0.6672,0.4653
+Qwen3-Emb-4B,mrl,multieurlex_pt,32,0.2746,0.6508,0.1777,0.6922,0.5334
+Qwen3-Emb-4B,mrl,multieurlex_pt,48,0.2701,0.6574,0.1856,0.6759,0.543
+Qwen3-Emb-4B,mrl,multieurlex_pt,64,0.2628,0.6827,0.2078,0.7043,0.5525
+Qwen3-Emb-4B,mrl,multieurlex_pt,96,0.2696,0.6985,0.2282,0.6569,0.5466
+Qwen3-Emb-4B,mrl,multieurlex_pt,128,0.2751,0.7072,0.2336,0.7052,0.552
+Qwen3-Emb-4B,mrl,multieurlex_pt,192,0.2719,0.6918,0.2176,0.6759,0.5551
+Qwen3-Emb-4B,mrl,multieurlex_pt,256,0.2715,0.6948,0.2233,0.694,0.5411
+Qwen3-Emb-4B,mrl,multieurlex_pt,384,0.2705,0.6862,0.2099,0.656,0.5619
+Qwen3-Emb-4B,mrl,multieurlex_pt,512,0.268,0.7036,0.2272,0.6922,0.5509
+Qwen3-Emb-4B,mrl,multieurlex_pt,768,0.2704,0.6924,0.2167,0.675,0.5535
+Qwen3-Emb-4B,mrl,multieurlex_pt,1024,0.2695,0.705,0.2299,0.6879,0.5579
+Qwen3-Emb-4B,mrl,multieurlex_pt,1536,0.2675,0.7092,0.2344,0.6914,0.5478
+Qwen3-Emb-4B,mrl,multieurlex_pt,2048,0.266,0.7176,0.248,0.6905,0.5501
+Qwen3-Emb-4B,mrl,multieurlex_pt,2560,0.2719,0.7033,0.2283,0.6897,0.5445
+Qwen3-Emb-4B,mrl,offcombr2,16,0.2374,0.2985,-0.4529,1.0,0.0303
+Qwen3-Emb-4B,mrl,offcombr2,32,0.1901,0.3065,-0.4701,1.0,0.1073
+Qwen3-Emb-4B,mrl,offcombr2,48,0.1703,0.2467,-0.448,1.0,0.0867
+Qwen3-Emb-4B,mrl,offcombr2,64,0.1555,0.2838,-0.4285,1.0,0.086
+Qwen3-Emb-4B,mrl,offcombr2,96,0.1352,0.2783,-0.4475,1.0,0.0724
+Qwen3-Emb-4B,mrl,offcombr2,128,0.1289,0.2613,-0.4419,1.0,0.0695
+Qwen3-Emb-4B,mrl,offcombr2,192,0.1197,0.2802,-0.4419,1.0,0.0641
+Qwen3-Emb-4B,mrl,offcombr2,256,0.1127,0.2874,-0.4309,1.0,0.0605
+Qwen3-Emb-4B,mrl,offcombr2,384,0.1026,0.2869,-0.4751,1.0,0.0556
+Qwen3-Emb-4B,mrl,offcombr2,512,0.0953,0.2632,-0.4378,1.0,0.0536
+Qwen3-Emb-4B,mrl,offcombr2,768,0.097,0.2732,-0.4544,1.0,0.0586
+Qwen3-Emb-4B,mrl,offcombr2,1024,0.0931,0.2722,-0.454,1.0,0.0543
+Qwen3-Emb-4B,mrl,offcombr2,1536,0.0909,0.2752,-0.4666,1.0,0.0528
+Qwen3-Emb-4B,mrl,offcombr2,2048,0.0922,0.26,-0.4629,1.0,0.0541
+Qwen3-Emb-4B,mrl,offcombr2,2560,0.0903,0.2881,-0.4657,1.0,0.0556
+Qwen3-Emb-4B,mrl,offcombr3,16,0.1109,0.3329,-0.3315,0.925,0.0885
+Qwen3-Emb-4B,mrl,offcombr3,32,0.106,0.3188,-0.35,0.925,0.1676
+Qwen3-Emb-4B,mrl,offcombr3,48,0.1044,0.3378,-0.3559,0.9333,0.1562
+Qwen3-Emb-4B,mrl,offcombr3,64,0.0965,0.3425,-0.3497,0.9208,0.1592
+Qwen3-Emb-4B,mrl,offcombr3,96,0.0709,0.3338,-0.3413,0.9292,0.1692
+Qwen3-Emb-4B,mrl,offcombr3,128,0.0587,0.3215,-0.3411,0.9,0.1615
+Qwen3-Emb-4B,mrl,offcombr3,192,0.0597,0.3551,-0.2644,0.8958,0.1451
+Qwen3-Emb-4B,mrl,offcombr3,256,0.0486,0.3554,-0.3173,0.9375,0.1506
+Qwen3-Emb-4B,mrl,offcombr3,384,0.0471,0.3459,-0.3373,0.9083,0.139
+Qwen3-Emb-4B,mrl,offcombr3,512,0.0422,0.3672,-0.307,0.9417,0.1514
+Qwen3-Emb-4B,mrl,offcombr3,768,0.0414,0.3598,-0.2939,0.9042,0.1247
+Qwen3-Emb-4B,mrl,offcombr3,1024,0.0362,0.3601,-0.2691,0.8958,0.1493
+Qwen3-Emb-4B,mrl,offcombr3,1536,0.0401,0.3475,-0.3097,0.9083,0.1456
+Qwen3-Emb-4B,mrl,offcombr3,2048,0.0272,0.332,-0.3526,0.9083,0.1438
+Qwen3-Emb-4B,mrl,offcombr3,2560,0.0394,0.3534,-0.2744,0.9042,0.1442
+Qwen3-Emb-4B,mrl,recognasumm_train,16,0.1461,0.4064,-0.2121,0.8893,0.1627
+Qwen3-Emb-4B,mrl,recognasumm_train,32,0.119,0.4653,-0.09,0.9036,0.2626
+Qwen3-Emb-4B,mrl,recognasumm_train,48,0.1,0.4582,-0.1093,0.8893,0.2716
+Qwen3-Emb-4B,mrl,recognasumm_train,64,0.085,0.4885,-0.0571,0.9,0.2626
+Qwen3-Emb-4B,mrl,recognasumm_train,96,0.0734,0.4779,-0.0817,0.9179,0.2725
+Qwen3-Emb-4B,mrl,recognasumm_train,128,0.0704,0.4739,-0.0784,0.9,0.2688
+Qwen3-Emb-4B,mrl,recognasumm_train,192,0.0593,0.5222,-0.0069,0.8929,0.2708
+Qwen3-Emb-4B,mrl,recognasumm_train,256,0.0596,0.4916,-0.0605,0.8964,0.2772
+Qwen3-Emb-4B,mrl,recognasumm_train,384,0.0491,0.4739,-0.0565,0.8857,0.2685
+Qwen3-Emb-4B,mrl,recognasumm_train,512,0.0468,0.5103,-0.0392,0.8857,0.277
+Qwen3-Emb-4B,mrl,recognasumm_train,768,0.0416,0.5459,0.0128,0.9036,0.2642
+Qwen3-Emb-4B,mrl,recognasumm_train,1024,0.0406,0.5139,-0.0276,0.8929,0.2799
+Qwen3-Emb-4B,mrl,recognasumm_train,1536,0.0423,0.5214,-0.014,0.9071,0.289
+Qwen3-Emb-4B,mrl,recognasumm_train,2048,0.0388,0.5001,-0.0253,0.9036,0.2857
+Qwen3-Emb-4B,mrl,recognasumm_train,2560,0.0325,0.5215,-0.015,0.875,0.2777
+Qwen3-Emb-4B,mrl,reddit_toxicity,16,0.1711,0.3106,-0.4602,1.0,0.0207
+Qwen3-Emb-4B,mrl,reddit_toxicity,32,0.1251,0.3098,-0.3759,1.0,0.0226
+Qwen3-Emb-4B,mrl,reddit_toxicity,48,0.1278,0.3737,-0.1428,1.0,0.0227
+Qwen3-Emb-4B,mrl,reddit_toxicity,64,0.1296,0.3656,-0.1786,1.0,0.023
+Qwen3-Emb-4B,mrl,reddit_toxicity,96,0.1199,0.3384,-0.1775,1.0,0.0256
+Qwen3-Emb-4B,mrl,reddit_toxicity,128,0.1125,0.362,-0.1352,1.0,0.0252
+Qwen3-Emb-4B,mrl,reddit_toxicity,192,0.1111,0.3545,-0.1568,1.0,0.026
+Qwen3-Emb-4B,mrl,reddit_toxicity,256,0.1105,0.4164,-0.0945,1.0,0.0237
+Qwen3-Emb-4B,mrl,reddit_toxicity,384,0.0924,0.4592,-0.0213,1.0,0.0227
+Qwen3-Emb-4B,mrl,reddit_toxicity,512,0.0832,0.4804,0.022,1.0,0.0232
+Qwen3-Emb-4B,mrl,reddit_toxicity,768,0.0869,0.4061,-0.0713,1.0,0.0253
+Qwen3-Emb-4B,mrl,reddit_toxicity,1024,0.0789,0.4492,-0.0094,1.0,0.0263
+Qwen3-Emb-4B,mrl,reddit_toxicity,1536,0.0767,0.4245,-0.0282,1.0,0.0227
+Qwen3-Emb-4B,mrl,reddit_toxicity,2048,0.0777,0.4037,-0.0797,1.0,0.0229
+Qwen3-Emb-4B,mrl,reddit_toxicity,2560,0.0764,0.3972,-0.074,1.0,0.0235
+Qwen3-Emb-4B,mrl,reuters21578,16,0.1556,0.3451,-0.2342,0.9188,0.2005
+Qwen3-Emb-4B,mrl,reuters21578,32,0.127,0.5561,0.0472,0.9,0.3294
+Qwen3-Emb-4B,mrl,reuters21578,48,0.1236,0.5898,0.0956,0.9375,0.3728
+Qwen3-Emb-4B,mrl,reuters21578,64,0.1185,0.6031,0.1111,0.9438,0.4135
+Qwen3-Emb-4B,mrl,reuters21578,96,0.1036,0.6052,0.1158,0.9812,0.4313
+Qwen3-Emb-4B,mrl,reuters21578,128,0.1036,0.6083,0.1196,0.95,0.452
+Qwen3-Emb-4B,mrl,reuters21578,192,0.0949,0.6187,0.1388,0.9438,0.4247
+Qwen3-Emb-4B,mrl,reuters21578,256,0.098,0.6135,0.12,0.9625,0.4376
+Qwen3-Emb-4B,mrl,reuters21578,384,0.0996,0.6224,0.1416,0.9062,0.4166
+Qwen3-Emb-4B,mrl,reuters21578,512,0.0997,0.6304,0.1567,0.9688,0.4473
+Qwen3-Emb-4B,mrl,reuters21578,768,0.1007,0.6106,0.1327,0.925,0.4449
+Qwen3-Emb-4B,mrl,reuters21578,1024,0.0993,0.6453,0.1712,0.95,0.4474
+Qwen3-Emb-4B,mrl,reuters21578,1536,0.0959,0.6285,0.1546,0.9,0.4158
+Qwen3-Emb-4B,mrl,reuters21578,2048,0.0944,0.6277,0.1641,0.8688,0.4034
+Qwen3-Emb-4B,mrl,reuters21578,2560,0.0925,0.6525,0.1808,0.8625,0.4056
+bge-large-en-v1.5,baseline,hatebr,16,0.0822,0.3313,-0.2526,0.7304,0.0965
+bge-large-en-v1.5,baseline,hatebr,32,0.0477,0.3384,-0.2497,0.7804,0.1283
+bge-large-en-v1.5,baseline,hatebr,48,0.0429,0.342,-0.2398,0.787,0.1302
+bge-large-en-v1.5,baseline,hatebr,64,0.0461,0.347,-0.2266,0.8043,0.1418
+bge-large-en-v1.5,baseline,hatebr,96,0.0429,0.3716,-0.2094,0.7967,0.1516
+bge-large-en-v1.5,baseline,hatebr,128,0.0318,0.3483,-0.2216,0.8022,0.1516
+bge-large-en-v1.5,baseline,hatebr,192,0.0329,0.369,-0.211,0.8196,0.1637
+bge-large-en-v1.5,baseline,hatebr,256,0.0281,0.3484,-0.2146,0.8196,0.1762
+bge-large-en-v1.5,baseline,hatebr,384,0.0319,0.3351,-0.2406,0.8239,0.1574
+bge-large-en-v1.5,baseline,hatebr,512,0.0317,0.3587,-0.2121,0.8076,0.1797
+bge-large-en-v1.5,baseline,hatebr,768,0.0377,0.3817,-0.1746,0.812,0.1843
+bge-large-en-v1.5,baseline,hatebr,1024,0.0366,0.3543,-0.21,0.8043,0.1615
+bge-large-en-v1.5,baseline,multieurlex_pt,16,0.2565,0.2939,-0.3375,1.0,0.1055
+bge-large-en-v1.5,baseline,multieurlex_pt,32,0.1981,0.2698,-0.366,1.0,0.1334
+bge-large-en-v1.5,baseline,multieurlex_pt,48,0.1982,0.2785,-0.313,1.0,0.1393
+bge-large-en-v1.5,baseline,multieurlex_pt,64,0.1759,0.2791,-0.3145,1.0,0.142
+bge-large-en-v1.5,baseline,multieurlex_pt,96,0.1728,0.3143,-0.2698,1.0,0.1288
+bge-large-en-v1.5,baseline,multieurlex_pt,128,0.1811,0.2508,-0.3529,1.0,0.1258
+bge-large-en-v1.5,baseline,multieurlex_pt,192,0.1696,0.222,-0.3496,1.0,0.1276
+bge-large-en-v1.5,baseline,multieurlex_pt,256,0.1943,0.242,-0.3618,1.0,0.1132
+bge-large-en-v1.5,baseline,multieurlex_pt,384,0.1887,0.2622,-0.3281,1.0,0.1142
+bge-large-en-v1.5,baseline,multieurlex_pt,512,0.1914,0.2769,-0.3155,1.0,0.1084
+bge-large-en-v1.5,baseline,multieurlex_pt,768,0.211,0.2858,-0.3897,1.0,0.0964
+bge-large-en-v1.5,baseline,multieurlex_pt,1024,0.2084,0.2895,-0.4026,1.0,0.0963
+bge-large-en-v1.5,baseline,offcombr2,16,0.1396,0.3049,-0.4253,1.0,0.013
+bge-large-en-v1.5,baseline,offcombr2,32,0.107,0.3022,-0.4846,1.0,0.0252
+bge-large-en-v1.5,baseline,offcombr2,48,0.0897,0.3067,-0.4964,1.0,0.0341
+bge-large-en-v1.5,baseline,offcombr2,64,0.0782,0.3199,-0.405,1.0,0.0403
+bge-large-en-v1.5,baseline,offcombr2,96,0.0679,0.3526,-0.4048,1.0,0.0419
+bge-large-en-v1.5,baseline,offcombr2,128,0.0657,0.3077,-0.3604,1.0,0.0456
+bge-large-en-v1.5,baseline,offcombr2,192,0.074,0.3237,-0.4261,1.0,0.0317
+bge-large-en-v1.5,baseline,offcombr2,256,0.0701,0.3311,-0.4017,1.0,0.0258
+bge-large-en-v1.5,baseline,offcombr2,384,0.0545,0.3369,-0.3671,1.0,0.0495
+bge-large-en-v1.5,baseline,offcombr2,512,0.053,0.3391,-0.424,1.0,0.051
+bge-large-en-v1.5,baseline,offcombr2,768,0.0713,0.3486,-0.4234,1.0,0.0291
+bge-large-en-v1.5,baseline,offcombr2,1024,0.0634,0.3749,-0.3584,1.0,0.0315
+bge-large-en-v1.5,baseline,offcombr3,16,0.142,0.2896,-0.5059,1.0,0.0173
+bge-large-en-v1.5,baseline,offcombr3,32,0.1142,0.3181,-0.5111,1.0,0.0284
+bge-large-en-v1.5,baseline,offcombr3,48,0.0909,0.2888,-0.4466,1.0,0.0373
+bge-large-en-v1.5,baseline,offcombr3,64,0.0787,0.3068,-0.4457,1.0,0.0531
+bge-large-en-v1.5,baseline,offcombr3,96,0.0692,0.3029,-0.3543,1.0,0.0449
+bge-large-en-v1.5,baseline,offcombr3,128,0.0667,0.295,-0.4091,1.0,0.0684
+bge-large-en-v1.5,baseline,offcombr3,192,0.0571,0.3128,-0.3693,1.0,0.0461
+bge-large-en-v1.5,baseline,offcombr3,256,0.0552,0.2806,-0.4092,1.0,0.0453
+bge-large-en-v1.5,baseline,offcombr3,384,0.0552,0.272,-0.3933,1.0,0.0569
+bge-large-en-v1.5,baseline,offcombr3,512,0.0499,0.2832,-0.402,1.0,0.0448
+bge-large-en-v1.5,baseline,offcombr3,768,0.0528,0.278,-0.3932,1.0,0.041
+bge-large-en-v1.5,baseline,offcombr3,1024,0.0513,0.2661,-0.3925,1.0,0.0506
+bge-large-en-v1.5,baseline,recognasumm_train,16,0.152,0.289,-0.4551,1.0,0.0464
+bge-large-en-v1.5,baseline,recognasumm_train,32,0.105,0.375,-0.3463,1.0,0.0623
+bge-large-en-v1.5,baseline,recognasumm_train,48,0.0935,0.3221,-0.3666,1.0,0.0693
+bge-large-en-v1.5,baseline,recognasumm_train,64,0.0996,0.3661,-0.2592,1.0,0.0764
+bge-large-en-v1.5,baseline,recognasumm_train,96,0.0921,0.3765,-0.2024,1.0,0.0765
+bge-large-en-v1.5,baseline,recognasumm_train,128,0.1212,0.4026,-0.132,1.0,0.0738
+bge-large-en-v1.5,baseline,recognasumm_train,192,0.1161,0.3615,-0.1997,1.0,0.076
+bge-large-en-v1.5,baseline,recognasumm_train,256,0.1274,0.3411,-0.1743,1.0,0.0752
+bge-large-en-v1.5,baseline,recognasumm_train,384,0.1169,0.3639,-0.1682,1.0,0.0758
+bge-large-en-v1.5,baseline,recognasumm_train,512,0.1151,0.3579,-0.2011,1.0,0.0759
+bge-large-en-v1.5,baseline,recognasumm_train,768,0.1082,0.3766,-0.2181,1.0,0.0773
+bge-large-en-v1.5,baseline,recognasumm_train,1024,0.1095,0.3647,-0.2127,1.0,0.0811
+bge-large-en-v1.5,baseline,reddit_toxicity,16,0.141,0.3709,-0.3129,1.0,0.011
+bge-large-en-v1.5,baseline,reddit_toxicity,32,0.0885,0.3034,-0.4098,1.0,0.007
+bge-large-en-v1.5,baseline,reddit_toxicity,48,0.0875,0.3169,-0.2968,1.0,0.0111
+bge-large-en-v1.5,baseline,reddit_toxicity,64,0.0831,0.3118,-0.3272,1.0,0.0143
+bge-large-en-v1.5,baseline,reddit_toxicity,96,0.0809,0.3187,-0.2734,1.0,0.0224
+bge-large-en-v1.5,baseline,reddit_toxicity,128,0.0892,0.3156,-0.3184,1.0,0.02
+bge-large-en-v1.5,baseline,reddit_toxicity,192,0.1522,0.4044,-0.1298,1.0,0.0142
+bge-large-en-v1.5,baseline,reddit_toxicity,256,0.1764,0.3993,-0.1243,1.0,0.0201
+bge-large-en-v1.5,baseline,reddit_toxicity,384,0.1579,0.3756,-0.1976,1.0,0.0202
+bge-large-en-v1.5,baseline,reddit_toxicity,512,0.1591,0.372,-0.1881,1.0,0.0198
+bge-large-en-v1.5,baseline,reddit_toxicity,768,0.1381,0.3312,-0.2358,1.0,0.0221
+bge-large-en-v1.5,baseline,reddit_toxicity,1024,0.1422,0.3715,-0.1655,1.0,0.0204
+bge-large-en-v1.5,baseline,reuters21578,16,0.1321,0.5474,0.0159,0.8688,0.2335
+bge-large-en-v1.5,baseline,reuters21578,32,0.1092,0.4881,-0.019,0.8812,0.2824
+bge-large-en-v1.5,baseline,reuters21578,48,0.0899,0.5464,0.0411,0.9188,0.3288
+bge-large-en-v1.5,baseline,reuters21578,64,0.0978,0.5727,0.0688,0.9062,0.3589
+bge-large-en-v1.5,baseline,reuters21578,96,0.0984,0.5944,0.1067,0.9438,0.3883
+bge-large-en-v1.5,baseline,reuters21578,128,0.0844,0.5862,0.1084,0.9312,0.3913
+bge-large-en-v1.5,baseline,reuters21578,192,0.0951,0.6056,0.1227,0.9312,0.4237
+bge-large-en-v1.5,baseline,reuters21578,256,0.0959,0.5865,0.1165,0.9375,0.4191
+bge-large-en-v1.5,baseline,reuters21578,384,0.105,0.6076,0.1289,0.95,0.4531
+bge-large-en-v1.5,baseline,reuters21578,512,0.1047,0.6115,0.1187,0.9438,0.4344
+bge-large-en-v1.5,baseline,reuters21578,768,0.1063,0.6218,0.1468,0.9188,0.4349
+bge-large-en-v1.5,baseline,reuters21578,1024,0.1074,0.6424,0.1608,0.9438,0.4488
+bge-m3,baseline,hatebr,16,0.1604,0.2974,-0.5156,1.0,0.0608
+bge-m3,baseline,hatebr,32,0.1049,0.2956,-0.4713,1.0,0.1326
+bge-m3,baseline,hatebr,48,0.0942,0.282,-0.5017,1.0,0.1695
+bge-m3,baseline,hatebr,64,0.0917,0.283,-0.4716,1.0,0.1918
+bge-m3,baseline,hatebr,96,0.0817,0.2739,-0.4949,1.0,0.258
+bge-m3,baseline,hatebr,128,0.0806,0.3054,-0.423,1.0,0.2676
+bge-m3,baseline,hatebr,192,0.0781,0.2881,-0.4631,1.0,0.2824
+bge-m3,baseline,hatebr,256,0.0758,0.307,-0.3954,1.0,0.2639
+bge-m3,baseline,hatebr,384,0.0742,0.3015,-0.3815,1.0,0.2865
+bge-m3,baseline,hatebr,512,0.0718,0.2998,-0.4185,1.0,0.3055
+bge-m3,baseline,hatebr,768,0.0731,0.2882,-0.3862,1.0,0.2906
+bge-m3,baseline,hatebr,1024,0.0721,0.281,-0.3587,1.0,0.2903
+bge-m3,baseline,multieurlex_pt,16,0.1557,0.5995,0.1247,0.7308,0.4031
+bge-m3,baseline,multieurlex_pt,32,0.1533,0.6665,0.2008,0.6913,0.4552
+bge-m3,baseline,multieurlex_pt,48,0.161,0.6832,0.2133,0.6962,0.4751
+bge-m3,baseline,multieurlex_pt,64,0.1606,0.6949,0.2221,0.6529,0.4724
+bge-m3,baseline,multieurlex_pt,96,0.181,0.6969,0.2321,0.6577,0.4917
+bge-m3,baseline,multieurlex_pt,128,0.1925,0.7088,0.2406,0.6692,0.5007
+bge-m3,baseline,multieurlex_pt,192,0.1996,0.7036,0.2342,0.6721,0.5122
+bge-m3,baseline,multieurlex_pt,256,0.2125,0.7154,0.2454,0.6654,0.5012
+bge-m3,baseline,multieurlex_pt,384,0.2072,0.7228,0.2538,0.675,0.5039
+bge-m3,baseline,multieurlex_pt,512,0.2075,0.7095,0.2408,0.6865,0.5122
+bge-m3,baseline,multieurlex_pt,768,0.2127,0.7104,0.2402,0.674,0.5124
+bge-m3,baseline,multieurlex_pt,1024,0.2091,0.7097,0.2362,0.6577,0.5145
+bge-m3,baseline,offcombr2,16,0.1378,0.3159,-0.524,1.0,0.0042
+bge-m3,baseline,offcombr2,32,0.0866,0.34,-0.5075,1.0,0.0079
+bge-m3,baseline,offcombr2,48,0.0735,0.3051,-0.4083,1.0,0.0224
+bge-m3,baseline,offcombr2,64,0.0629,0.3174,-0.4573,1.0,0.0303
+bge-m3,baseline,offcombr2,96,0.059,0.3187,-0.4191,1.0,0.0664
+bge-m3,baseline,offcombr2,128,0.0544,0.2854,-0.4282,1.0,0.0714
+bge-m3,baseline,offcombr2,192,0.0495,0.2548,-0.4826,1.0,0.0635
+bge-m3,baseline,offcombr2,256,0.0483,0.3096,-0.4125,1.0,0.0716
+bge-m3,baseline,offcombr2,384,0.051,0.3179,-0.4398,1.0,0.0873
+bge-m3,baseline,offcombr2,512,0.0479,0.3175,-0.4504,1.0,0.0865
+bge-m3,baseline,offcombr2,768,0.0463,0.3128,-0.3991,1.0,0.0614
+bge-m3,baseline,offcombr2,1024,0.0459,0.2952,-0.417,1.0,0.0727
+bge-m3,baseline,offcombr3,16,0.1235,0.312,-0.4461,0.8938,0.0163
+bge-m3,baseline,offcombr3,32,0.0746,0.3367,-0.3429,0.9125,0.0189
+bge-m3,baseline,offcombr3,48,0.06,0.3027,-0.4208,0.9188,0.0383
+bge-m3,baseline,offcombr3,64,0.0472,0.3558,-0.3245,0.925,0.0356
+bge-m3,baseline,offcombr3,96,0.0457,0.3316,-0.34,0.9125,0.084
+bge-m3,baseline,offcombr3,128,0.0415,0.34,-0.3346,0.9438,0.1044
+bge-m3,baseline,offcombr3,192,0.0459,0.3447,-0.3297,0.9375,0.1167
+bge-m3,baseline,offcombr3,256,0.0444,0.3075,-0.3281,0.8875,0.1428
+bge-m3,baseline,offcombr3,384,0.0423,0.34,-0.3448,0.9625,0.1166
+bge-m3,baseline,offcombr3,512,0.0424,0.3467,-0.3438,0.9375,0.1323
+bge-m3,baseline,offcombr3,768,0.0407,0.3573,-0.3276,0.9562,0.1187
+bge-m3,baseline,offcombr3,1024,0.0415,0.3245,-0.2914,0.9625,0.1391
+bge-m3,baseline,recognasumm_train,16,0.1074,0.3078,-0.3053,0.9125,0.0753
+bge-m3,baseline,recognasumm_train,32,0.0791,0.436,-0.1622,0.8938,0.1062
+bge-m3,baseline,recognasumm_train,48,0.0722,0.4127,-0.1818,0.9438,0.1362
+bge-m3,baseline,recognasumm_train,64,0.0623,0.4803,-0.0684,0.9125,0.1593
+bge-m3,baseline,recognasumm_train,96,0.0597,0.4601,-0.0982,0.9625,0.1688
+bge-m3,baseline,recognasumm_train,128,0.0565,0.4731,-0.0752,0.9625,0.1916
+bge-m3,baseline,recognasumm_train,192,0.0497,0.4702,-0.0667,0.9562,0.2087
+bge-m3,baseline,recognasumm_train,256,0.0476,0.4957,-0.0689,0.9625,0.2141
+bge-m3,baseline,recognasumm_train,384,0.0456,0.5488,-0.0003,0.9625,0.2179
+bge-m3,baseline,recognasumm_train,512,0.0434,0.4976,-0.0645,0.9688,0.2249
+bge-m3,baseline,recognasumm_train,768,0.0473,0.4943,-0.0234,0.9562,0.2301
+bge-m3,baseline,recognasumm_train,1024,0.0463,0.5586,-0.0107,0.9625,0.2307
+bge-m3,baseline,reddit_toxicity,16,0.1518,0.299,-0.3784,1.0,0.0042
+bge-m3,baseline,reddit_toxicity,32,0.0988,0.2924,-0.4625,1.0,0.0063
+bge-m3,baseline,reddit_toxicity,48,0.0805,0.2841,-0.4248,1.0,0.0127
+bge-m3,baseline,reddit_toxicity,64,0.0716,0.2711,-0.438,1.0,0.0168
+bge-m3,baseline,reddit_toxicity,96,0.0772,0.2718,-0.4405,1.0,0.0133
+bge-m3,baseline,reddit_toxicity,128,0.07,0.257,-0.3983,1.0,0.0155
+bge-m3,baseline,reddit_toxicity,192,0.0631,0.2639,-0.3797,1.0,0.0151
+bge-m3,baseline,reddit_toxicity,256,0.062,0.2651,-0.3862,1.0,0.0174
+bge-m3,baseline,reddit_toxicity,384,0.0646,0.2873,-0.3378,1.0,0.0155
+bge-m3,baseline,reddit_toxicity,512,0.0618,0.2626,-0.3399,1.0,0.0151
+bge-m3,baseline,reddit_toxicity,768,0.0578,0.2889,-0.3759,1.0,0.0159
+bge-m3,baseline,reddit_toxicity,1024,0.0562,0.3351,-0.3032,1.0,0.0178
+bge-m3,baseline,reuters21578,16,0.1312,0.468,-0.0799,0.9125,0.2069
+bge-m3,baseline,reuters21578,32,0.096,0.5592,0.045,0.9375,0.2627
+bge-m3,baseline,reuters21578,48,0.0984,0.5559,0.0538,0.9312,0.3231
+bge-m3,baseline,reuters21578,64,0.1028,0.5944,0.0976,0.9625,0.3481
+bge-m3,baseline,reuters21578,96,0.0964,0.6151,0.124,0.9375,0.3679
+bge-m3,baseline,reuters21578,128,0.0942,0.6193,0.1483,0.925,0.3725
+bge-m3,baseline,reuters21578,192,0.0911,0.642,0.161,0.9,0.3853
+bge-m3,baseline,reuters21578,256,0.1026,0.6422,0.1696,0.9562,0.4252
+bge-m3,baseline,reuters21578,384,0.0967,0.6636,0.203,0.9,0.4011
+bge-m3,baseline,reuters21578,512,0.1104,0.6441,0.1721,0.9312,0.4477
+bge-m3,baseline,reuters21578,768,0.1131,0.646,0.1725,0.9562,0.451
+bge-m3,baseline,reuters21578,1024,0.114,0.6615,0.1899,0.925,0.4432
+granite-311m,mrl,hatebr,16,0.1604,0.2628,-0.4987,1.0,0.0646
+granite-311m,mrl,hatebr,32,0.1097,0.2685,-0.4907,1.0,0.0998
+granite-311m,mrl,hatebr,48,0.092,0.2832,-0.4876,1.0,0.1243
+granite-311m,mrl,hatebr,64,0.088,0.2773,-0.4273,1.0,0.1669
+granite-311m,mrl,hatebr,96,0.0759,0.2804,-0.5209,1.0,0.1396
+granite-311m,mrl,hatebr,128,0.0713,0.2995,-0.3984,1.0,0.1712
+granite-311m,mrl,hatebr,192,0.0697,0.2712,-0.4928,1.0,0.1527
+granite-311m,mrl,hatebr,256,0.0639,0.2905,-0.4339,1.0,0.1942
+granite-311m,mrl,hatebr,384,0.0606,0.2694,-0.4193,1.0,0.2219
+granite-311m,mrl,hatebr,512,0.0609,0.269,-0.4092,1.0,0.1877
+granite-311m,mrl,hatebr,768,0.0583,0.2702,-0.4623,1.0,0.2019
+granite-311m,mrl,multieurlex_pt,16,0.2576,0.6084,0.1384,0.6414,0.463
+granite-311m,mrl,multieurlex_pt,32,0.2444,0.6522,0.181,0.6353,0.5122
+granite-311m,mrl,multieurlex_pt,48,0.2319,0.6629,0.19,0.631,0.5164
+granite-311m,mrl,multieurlex_pt,64,0.2332,0.6831,0.2142,0.6603,0.5219
+granite-311m,mrl,multieurlex_pt,96,0.2412,0.6919,0.2185,0.6534,0.5395
+granite-311m,mrl,multieurlex_pt,128,0.2388,0.7021,0.2332,0.6638,0.5349
+granite-311m,mrl,multieurlex_pt,192,0.2464,0.6861,0.2111,0.6621,0.522
+granite-311m,mrl,multieurlex_pt,256,0.2428,0.7032,0.2313,0.6491,0.5263
+granite-311m,mrl,multieurlex_pt,384,0.2394,0.7027,0.2266,0.6491,0.5315
+granite-311m,mrl,multieurlex_pt,512,0.2402,0.7029,0.2296,0.6457,0.536
+granite-311m,mrl,multieurlex_pt,768,0.2491,0.706,0.2355,0.6647,0.5271
+granite-311m,mrl,offcombr2,16,0.1651,0.2843,-0.4354,1.0,0.0923
+granite-311m,mrl,offcombr2,32,0.1095,0.2785,-0.3713,1.0,0.0863
+granite-311m,mrl,offcombr2,48,0.092,0.2798,-0.4496,1.0,0.0783
+granite-311m,mrl,offcombr2,64,0.0801,0.301,-0.5025,1.0,0.1191
+granite-311m,mrl,offcombr2,96,0.0746,0.3133,-0.4543,1.0,0.0785
+granite-311m,mrl,offcombr2,128,0.069,0.3169,-0.4851,1.0,0.0735
+granite-311m,mrl,offcombr2,192,0.0679,0.2909,-0.4604,1.0,0.0788
+granite-311m,mrl,offcombr2,256,0.0642,0.3148,-0.4534,1.0,0.0837
+granite-311m,mrl,offcombr2,384,0.0672,0.3136,-0.4678,1.0,0.0731
+granite-311m,mrl,offcombr2,512,0.0667,0.3215,-0.4052,1.0,0.0743
+granite-311m,mrl,offcombr2,768,0.0666,0.334,-0.431,1.0,0.0765
+granite-311m,mrl,offcombr3,16,0.1349,0.3297,-0.4519,0.975,0.0871
+granite-311m,mrl,offcombr3,32,0.093,0.3447,-0.3647,0.95,0.0692
+granite-311m,mrl,offcombr3,48,0.0808,0.2824,-0.3939,0.9583,0.084
+granite-311m,mrl,offcombr3,64,0.0731,0.3357,-0.3437,0.9583,0.1122
+granite-311m,mrl,offcombr3,96,0.073,0.3632,-0.3047,0.9667,0.1067
+granite-311m,mrl,offcombr3,128,0.0686,0.3129,-0.3329,0.9583,0.0881
+granite-311m,mrl,offcombr3,192,0.0661,0.3254,-0.3101,0.95,0.0921
+granite-311m,mrl,offcombr3,256,0.0619,0.3623,-0.2831,0.975,0.092
+granite-311m,mrl,offcombr3,384,0.0637,0.3182,-0.2841,0.95,0.0963
+granite-311m,mrl,offcombr3,512,0.0623,0.3392,-0.32,0.95,0.0862
+granite-311m,mrl,offcombr3,768,0.0625,0.3546,-0.3182,0.9417,0.0908
+granite-311m,mrl,recognasumm_train,16,0.1402,0.3666,-0.2107,0.8875,0.1023
+granite-311m,mrl,recognasumm_train,32,0.0945,0.3882,-0.2144,0.95,0.1456
+granite-311m,mrl,recognasumm_train,48,0.0802,0.4417,-0.1284,0.9188,0.157
+granite-311m,mrl,recognasumm_train,64,0.0719,0.4335,-0.118,0.9062,0.1847
+granite-311m,mrl,recognasumm_train,96,0.0736,0.5251,-0.0004,0.9562,0.1985
+granite-311m,mrl,recognasumm_train,128,0.0722,0.5115,-0.0403,0.975,0.2256
+granite-311m,mrl,recognasumm_train,192,0.0681,0.5101,-0.0539,0.975,0.2275
+granite-311m,mrl,recognasumm_train,256,0.0667,0.51,-0.0267,0.9562,0.2251
+granite-311m,mrl,recognasumm_train,384,0.066,0.5102,-0.0364,0.9625,0.2242
+granite-311m,mrl,recognasumm_train,512,0.0646,0.5094,-0.0429,0.9625,0.2226
+granite-311m,mrl,recognasumm_train,768,0.0664,0.4906,-0.057,0.9688,0.2315
+granite-311m,mrl,reddit_toxicity,16,0.1483,0.3943,-0.2243,1.0,0.0107
+granite-311m,mrl,reddit_toxicity,32,0.1051,0.3024,-0.3931,1.0,0.0151
+granite-311m,mrl,reddit_toxicity,48,0.0869,0.2765,-0.4172,1.0,0.0142
+granite-311m,mrl,reddit_toxicity,64,0.0774,0.3573,-0.3188,1.0,0.0118
+granite-311m,mrl,reddit_toxicity,96,0.0656,0.3687,-0.3705,1.0,0.0195
+granite-311m,mrl,reddit_toxicity,128,0.0603,0.2803,-0.4317,1.0,0.017
+granite-311m,mrl,reddit_toxicity,192,0.0587,0.3851,-0.3158,1.0,0.0134
+granite-311m,mrl,reddit_toxicity,256,0.0508,0.3247,-0.3026,1.0,0.0169
+granite-311m,mrl,reddit_toxicity,384,0.0527,0.4286,-0.2845,1.0,0.0119
+granite-311m,mrl,reddit_toxicity,512,0.0469,0.3849,-0.3278,1.0,0.0158
+granite-311m,mrl,reddit_toxicity,768,0.0492,0.3055,-0.4291,1.0,0.0175
+granite-311m,mrl,reuters21578,16,0.2114,0.5621,-0.0205,1.0,0.1386
+granite-311m,mrl,reuters21578,32,0.1444,0.4822,-0.0617,1.0,0.158
+granite-311m,mrl,reuters21578,48,0.1107,0.5216,0.0064,1.0,0.1794
+granite-311m,mrl,reuters21578,64,0.1231,0.5994,0.087,1.0,0.1973
+granite-311m,mrl,reuters21578,96,0.1248,0.6109,0.1295,1.0,0.2094
+granite-311m,mrl,reuters21578,128,0.1599,0.5668,0.0614,1.0,0.2329
+granite-311m,mrl,reuters21578,192,0.1565,0.566,0.0536,1.0,0.2411
+granite-311m,mrl,reuters21578,256,0.1602,0.5799,0.0655,1.0,0.2438
+granite-311m,mrl,reuters21578,384,0.16,0.5739,0.0548,1.0,0.2415
+granite-311m,mrl,reuters21578,512,0.1607,0.5575,0.0432,1.0,0.2449
+granite-311m,mrl,reuters21578,768,0.1564,0.5568,0.0423,1.0,0.2474
+jina-v3,mrl,hatebr,16,0.2223,0.3111,-0.4304,1.0,0.0052
+jina-v3,mrl,hatebr,32,0.1712,0.3119,-0.3923,1.0,0.0761
+jina-v3,mrl,hatebr,48,0.1466,0.3233,-0.3663,1.0,0.2173
+jina-v3,mrl,hatebr,64,0.131,0.3194,-0.3757,1.0,0.2118
+jina-v3,mrl,hatebr,96,0.1241,0.3233,-0.3507,1.0,0.2518
+jina-v3,mrl,hatebr,128,0.11,0.3715,-0.2741,1.0,0.1893
+jina-v3,mrl,hatebr,192,0.1077,0.3324,-0.3078,1.0,0.2166
+jina-v3,mrl,hatebr,256,0.1043,0.3078,-0.3699,1.0,0.2108
+jina-v3,mrl,hatebr,384,0.1034,0.3202,-0.326,1.0,0.2287
+jina-v3,mrl,hatebr,512,0.1023,0.3366,-0.3072,1.0,0.2531
+jina-v3,mrl,hatebr,768,0.0999,0.3057,-0.3593,1.0,0.2413
+jina-v3,mrl,hatebr,1024,0.099,0.3031,-0.339,1.0,0.2409
+jina-v3,mrl,multieurlex_pt,16,0.1617,0.4501,-0.0875,0.975,0.148
+jina-v3,mrl,multieurlex_pt,32,0.1319,0.5065,-0.0164,0.9667,0.185
+jina-v3,mrl,multieurlex_pt,48,0.1066,0.3975,-0.1736,0.925,0.1852
+jina-v3,mrl,multieurlex_pt,64,0.0977,0.3236,-0.2668,0.9083,0.1859
+jina-v3,mrl,multieurlex_pt,96,0.1019,0.3667,-0.2231,0.8667,0.146
+jina-v3,mrl,multieurlex_pt,128,0.1007,0.3539,-0.2521,0.8333,0.1331
+jina-v3,mrl,multieurlex_pt,192,0.1109,0.2715,-0.4272,0.8833,0.0553
+jina-v3,mrl,multieurlex_pt,256,0.1167,0.265,-0.4323,0.875,0.0505
+jina-v3,mrl,multieurlex_pt,384,0.1142,0.2684,-0.4189,0.8917,0.0427
+jina-v3,mrl,multieurlex_pt,512,0.1161,0.2689,-0.4502,0.8667,0.0412
+jina-v3,mrl,multieurlex_pt,768,0.1116,0.2811,-0.4063,0.8667,0.05
+jina-v3,mrl,multieurlex_pt,1024,0.1121,0.2741,-0.4095,0.8667,0.0495
+jina-v3,mrl,offcombr2,16,0.2173,0.3081,-0.3491,1.0,0.0171
+jina-v3,mrl,offcombr2,32,0.1834,0.3162,-0.409,1.0,0.0457
+jina-v3,mrl,offcombr2,48,0.1543,0.2914,-0.4177,1.0,0.0496
+jina-v3,mrl,offcombr2,64,0.135,0.2801,-0.422,1.0,0.0458
+jina-v3,mrl,offcombr2,96,0.1192,0.302,-0.3973,1.0,0.0488
+jina-v3,mrl,offcombr2,128,0.1135,0.3077,-0.4019,1.0,0.0467
+jina-v3,mrl,offcombr2,192,0.1079,0.33,-0.4358,1.0,0.0426
+jina-v3,mrl,offcombr2,256,0.1055,0.3472,-0.3744,1.0,0.0427
+jina-v3,mrl,offcombr2,384,0.1016,0.3334,-0.4258,1.0,0.0451
+jina-v3,mrl,offcombr2,512,0.1013,0.313,-0.4047,1.0,0.0442
+jina-v3,mrl,offcombr2,768,0.1012,0.3113,-0.3832,1.0,0.0458
+jina-v3,mrl,offcombr2,1024,0.0999,0.3423,-0.4062,1.0,0.0453
+jina-v3,mrl,offcombr3,16,0.2287,0.3331,-0.294,0.9417,0.089
+jina-v3,mrl,offcombr3,32,0.1909,0.3281,-0.2802,0.9417,0.1271
+jina-v3,mrl,offcombr3,48,0.1603,0.3097,-0.3291,0.9333,0.1294
+jina-v3,mrl,offcombr3,64,0.1404,0.3128,-0.2968,0.95,0.1237
+jina-v3,mrl,offcombr3,96,0.1221,0.28,-0.3273,0.95,0.1229
+jina-v3,mrl,offcombr3,128,0.1129,0.3259,-0.3163,0.9417,0.119
+jina-v3,mrl,offcombr3,192,0.1095,0.3264,-0.3584,0.9583,0.1063
+jina-v3,mrl,offcombr3,256,0.1046,0.3051,-0.376,0.95,0.1057
+jina-v3,mrl,offcombr3,384,0.1007,0.2797,-0.3477,0.9333,0.1061
+jina-v3,mrl,offcombr3,512,0.1015,0.3077,-0.2983,0.95,0.106
+jina-v3,mrl,offcombr3,768,0.1008,0.31,-0.3207,0.9417,0.1081
+jina-v3,mrl,offcombr3,1024,0.0987,0.2881,-0.3561,0.9417,0.1111
+jina-v3,mrl,recognasumm_train,16,0.1628,0.3851,-0.2134,0.95,0.1479
+jina-v3,mrl,recognasumm_train,32,0.1254,0.4616,-0.0932,1.0,0.2085
+jina-v3,mrl,recognasumm_train,48,0.1082,0.4745,-0.0926,0.9917,0.21
+jina-v3,mrl,recognasumm_train,64,0.0956,0.4907,-0.0567,0.9833,0.2155
+jina-v3,mrl,recognasumm_train,96,0.0826,0.4974,-0.0585,0.9917,0.209
+jina-v3,mrl,recognasumm_train,128,0.0759,0.5317,-0.0272,0.9667,0.2219
+jina-v3,mrl,recognasumm_train,192,0.0717,0.4763,-0.0731,0.9917,0.2144
+jina-v3,mrl,recognasumm_train,256,0.0688,0.5066,-0.0456,0.9917,0.2251
+jina-v3,mrl,recognasumm_train,384,0.0663,0.4842,-0.0791,0.9917,0.2242
+jina-v3,mrl,recognasumm_train,512,0.0662,0.5427,-0.007,1.0,0.223
+jina-v3,mrl,recognasumm_train,768,0.0648,0.5192,-0.0459,0.9917,0.2219
+jina-v3,mrl,recognasumm_train,1024,0.0635,0.4817,-0.068,0.9917,0.2221
+jina-v3,mrl,reddit_toxicity,16,0.1896,0.2908,-0.3217,1.0,0.0157
+jina-v3,mrl,reddit_toxicity,32,0.1423,0.3566,-0.3302,1.0,0.0191
+jina-v3,mrl,reddit_toxicity,48,0.1203,0.3417,-0.337,1.0,0.0132
+jina-v3,mrl,reddit_toxicity,64,0.1033,0.3658,-0.3329,1.0,0.0176
+jina-v3,mrl,reddit_toxicity,96,0.0908,0.3474,-0.317,1.0,0.0187
+jina-v3,mrl,reddit_toxicity,128,0.0866,0.3571,-0.3015,1.0,0.0196
+jina-v3,mrl,reddit_toxicity,192,0.0804,0.3888,-0.2325,1.0,0.0224
+jina-v3,mrl,reddit_toxicity,256,0.0818,0.3438,-0.2366,1.0,0.0205
+jina-v3,mrl,reddit_toxicity,384,0.0784,0.3576,-0.2675,1.0,0.0203
+jina-v3,mrl,reddit_toxicity,512,0.0767,0.263,-0.3171,1.0,0.0196
+jina-v3,mrl,reddit_toxicity,768,0.0762,0.3364,-0.3675,1.0,0.0172
+jina-v3,mrl,reddit_toxicity,1024,0.0755,0.3339,-0.3655,1.0,0.0201
+jina-v3,mrl,reuters21578,16,0.2539,0.4688,-0.0989,1.0,0.2164
+jina-v3,mrl,reuters21578,32,0.2665,0.5515,0.0185,1.0,0.2369
+jina-v3,mrl,reuters21578,48,0.2271,0.6211,0.1034,1.0,0.2442
+jina-v3,mrl,reuters21578,64,0.2237,0.6108,0.0852,1.0,0.2378
+jina-v3,mrl,reuters21578,96,0.1992,0.5961,0.0562,1.0,0.2441
+jina-v3,mrl,reuters21578,128,0.1886,0.5967,0.0525,1.0,0.2488
+jina-v3,mrl,reuters21578,192,0.1834,0.6009,0.063,1.0,0.2512
+jina-v3,mrl,reuters21578,256,0.1873,0.6102,0.0755,1.0,0.2513
+jina-v3,mrl,reuters21578,384,0.1876,0.5895,0.0461,1.0,0.2471
+jina-v3,mrl,reuters21578,512,0.1835,0.6035,0.0696,1.0,0.247
+jina-v3,mrl,reuters21578,768,0.1827,0.5917,0.0494,1.0,0.2482
+jina-v3,mrl,reuters21578,1024,0.1796,0.5884,0.0429,1.0,0.246
+multilingual-e5-base,baseline,hatebr,16,0.1732,0.2657,-0.4859,0.9167,0.0293
+multilingual-e5-base,baseline,hatebr,32,0.1458,0.2892,-0.4541,0.9417,0.0109
+multilingual-e5-base,baseline,hatebr,48,0.138,0.3096,-0.4211,0.8917,0.0088
+multilingual-e5-base,baseline,hatebr,64,0.134,0.2963,-0.4063,0.9083,0.0074
+multilingual-e5-base,baseline,hatebr,96,0.1174,0.285,-0.4088,0.8917,0.0096
+multilingual-e5-base,baseline,hatebr,128,0.109,0.2797,-0.3889,0.9167,0.0094
+multilingual-e5-base,baseline,hatebr,192,0.1093,0.2909,-0.4329,0.9417,0.0128
+multilingual-e5-base,baseline,hatebr,256,0.1031,0.2731,-0.4171,0.9417,0.0115
+multilingual-e5-base,baseline,hatebr,384,0.0955,0.2858,-0.4276,0.925,0.0133
+multilingual-e5-base,baseline,hatebr,512,0.0906,0.2878,-0.4331,0.925,0.0122
+multilingual-e5-base,baseline,hatebr,768,0.0885,0.2602,-0.4595,0.9333,0.0115
+multilingual-e5-base,baseline,multieurlex_pt,16,0.1989,0.6043,0.1384,0.7145,0.3355
+multilingual-e5-base,baseline,multieurlex_pt,32,0.1729,0.6725,0.2057,0.6776,0.3862
+multilingual-e5-base,baseline,multieurlex_pt,48,0.1901,0.6749,0.2089,0.6895,0.3858
+multilingual-e5-base,baseline,multieurlex_pt,64,0.1869,0.6829,0.2204,0.6974,0.427
+multilingual-e5-base,baseline,multieurlex_pt,96,0.1949,0.7163,0.2517,0.6724,0.4411
+multilingual-e5-base,baseline,multieurlex_pt,128,0.167,0.693,0.2283,0.6842,0.4381
+multilingual-e5-base,baseline,multieurlex_pt,192,0.1934,0.699,0.2363,0.6908,0.4559
+multilingual-e5-base,baseline,multieurlex_pt,256,0.195,0.6862,0.2193,0.6947,0.4651
+multilingual-e5-base,baseline,multieurlex_pt,384,0.1979,0.7275,0.2604,0.6868,0.4563
+multilingual-e5-base,baseline,multieurlex_pt,512,0.1958,0.7047,0.2402,0.6737,0.4607
+multilingual-e5-base,baseline,multieurlex_pt,768,0.1951,0.7181,0.2582,0.6882,0.4717
+multilingual-e5-base,baseline,offcombr2,16,0.1776,0.2841,-0.4658,1.0,0.0301
+multilingual-e5-base,baseline,offcombr2,32,0.1589,0.2752,-0.4324,1.0,0.0415
+multilingual-e5-base,baseline,offcombr2,48,0.1447,0.2749,-0.4607,1.0,0.0582
+multilingual-e5-base,baseline,offcombr2,64,0.1451,0.276,-0.4232,1.0,0.0557
+multilingual-e5-base,baseline,offcombr2,96,0.1249,0.3123,-0.4022,1.0,0.0576
+multilingual-e5-base,baseline,offcombr2,128,0.1135,0.3061,-0.3943,1.0,0.0469
+multilingual-e5-base,baseline,offcombr2,192,0.118,0.2925,-0.4766,1.0,0.0576
+multilingual-e5-base,baseline,offcombr2,256,0.1108,0.2721,-0.462,1.0,0.0554
+multilingual-e5-base,baseline,offcombr2,384,0.1039,0.2748,-0.4465,1.0,0.0568
+multilingual-e5-base,baseline,offcombr2,512,0.1039,0.2932,-0.4323,1.0,0.0613
+multilingual-e5-base,baseline,offcombr2,768,0.1001,0.2854,-0.4391,1.0,0.0594
+multilingual-e5-base,baseline,offcombr3,16,0.1815,0.3033,-0.5602,1.0,0.0407
+multilingual-e5-base,baseline,offcombr3,32,0.159,0.2935,-0.4388,1.0,0.0559
+multilingual-e5-base,baseline,offcombr3,48,0.1441,0.2752,-0.4637,1.0,0.0709
+multilingual-e5-base,baseline,offcombr3,64,0.1392,0.2954,-0.4796,1.0,0.0669
+multilingual-e5-base,baseline,offcombr3,96,0.1267,0.2552,-0.4684,1.0,0.0715
+multilingual-e5-base,baseline,offcombr3,128,0.1123,0.28,-0.529,1.0,0.0636
+multilingual-e5-base,baseline,offcombr3,192,0.1182,0.2749,-0.4917,1.0,0.0744
+multilingual-e5-base,baseline,offcombr3,256,0.1089,0.2623,-0.4766,1.0,0.0703
+multilingual-e5-base,baseline,offcombr3,384,0.1004,0.2818,-0.4405,1.0,0.0784
+multilingual-e5-base,baseline,offcombr3,512,0.0993,0.298,-0.4073,1.0,0.0805
+multilingual-e5-base,baseline,offcombr3,768,0.0958,0.286,-0.4588,1.0,0.0878
+multilingual-e5-base,baseline,recognasumm_train,16,0.1398,0.3578,-0.3262,0.9417,0.059
+multilingual-e5-base,baseline,recognasumm_train,32,0.0959,0.3577,-0.3194,0.9583,0.0745
+multilingual-e5-base,baseline,recognasumm_train,48,0.0667,0.3774,-0.2562,0.9583,0.0864
+multilingual-e5-base,baseline,recognasumm_train,64,0.0749,0.3544,-0.2709,0.95,0.0774
+multilingual-e5-base,baseline,recognasumm_train,96,0.0688,0.3287,-0.2684,0.925,0.097
+multilingual-e5-base,baseline,recognasumm_train,128,0.0536,0.3908,-0.1874,0.9333,0.098
+multilingual-e5-base,baseline,recognasumm_train,192,0.0542,0.3348,-0.2602,0.9667,0.1105
+multilingual-e5-base,baseline,recognasumm_train,256,0.0529,0.4017,-0.1935,0.925,0.1099
+multilingual-e5-base,baseline,recognasumm_train,384,0.0444,0.4462,-0.1642,0.9583,0.1203
+multilingual-e5-base,baseline,recognasumm_train,512,0.0433,0.4399,-0.1574,0.9667,0.1345
+multilingual-e5-base,baseline,recognasumm_train,768,0.0405,0.4297,-0.1139,0.9167,0.1317
+multilingual-e5-base,baseline,reddit_toxicity,16,0.1907,0.3789,-0.2975,0.95,0.0185
+multilingual-e5-base,baseline,reddit_toxicity,32,0.1631,0.381,-0.2649,0.9583,0.0285
+multilingual-e5-base,baseline,reddit_toxicity,48,0.1336,0.3718,-0.2098,0.95,0.0307
+multilingual-e5-base,baseline,reddit_toxicity,64,0.1299,0.3875,-0.2115,0.925,0.0274
+multilingual-e5-base,baseline,reddit_toxicity,96,0.1199,0.37,-0.1941,0.9167,0.0312
+multilingual-e5-base,baseline,reddit_toxicity,128,0.1077,0.3886,-0.1701,0.925,0.0303
+multilingual-e5-base,baseline,reddit_toxicity,192,0.1138,0.4315,-0.1461,0.9417,0.0345
+multilingual-e5-base,baseline,reddit_toxicity,256,0.1063,0.3912,-0.1611,0.925,0.0366
+multilingual-e5-base,baseline,reddit_toxicity,384,0.0995,0.4003,-0.1853,0.95,0.0356
+multilingual-e5-base,baseline,reddit_toxicity,512,0.0903,0.4075,-0.1702,0.9333,0.0332
+multilingual-e5-base,baseline,reddit_toxicity,768,0.0894,0.4157,-0.1225,0.925,0.0328
+multilingual-e5-base,baseline,reuters21578,16,0.1487,0.4868,-0.0545,0.9312,0.2009
+multilingual-e5-base,baseline,reuters21578,32,0.1374,0.5017,-0.0308,0.8688,0.2389
+multilingual-e5-base,baseline,reuters21578,48,0.1338,0.5612,0.0682,0.8875,0.2865
+multilingual-e5-base,baseline,reuters21578,64,0.1295,0.6049,0.1255,0.8875,0.3072
+multilingual-e5-base,baseline,reuters21578,96,0.1301,0.6163,0.1485,0.8688,0.3229
+multilingual-e5-base,baseline,reuters21578,128,0.1307,0.6511,0.188,0.8562,0.3259
+multilingual-e5-base,baseline,reuters21578,192,0.1226,0.6596,0.1952,0.8562,0.3519
+multilingual-e5-base,baseline,reuters21578,256,0.1182,0.6464,0.1812,0.825,0.3605
+multilingual-e5-base,baseline,reuters21578,384,0.1193,0.6245,0.1521,0.8688,0.3627
+multilingual-e5-base,baseline,reuters21578,512,0.1183,0.6164,0.1369,0.8562,0.3714
+multilingual-e5-base,baseline,reuters21578,768,0.1229,0.6294,0.1514,0.9062,0.3714
+multilingual-e5-large,baseline,hatebr,16,0.172,0.2863,-0.482,1.0,0.0985
+multilingual-e5-large,baseline,hatebr,32,0.1118,0.2815,-0.47,1.0,0.1044
+multilingual-e5-large,baseline,hatebr,48,0.1021,0.2855,-0.5147,1.0,0.1471
+multilingual-e5-large,baseline,hatebr,64,0.102,0.2764,-0.4868,1.0,0.1757
+multilingual-e5-large,baseline,hatebr,96,0.0861,0.2563,-0.4717,1.0,0.1356
+multilingual-e5-large,baseline,hatebr,128,0.083,0.2699,-0.4344,1.0,0.0604
+multilingual-e5-large,baseline,hatebr,192,0.0838,0.278,-0.4375,1.0,0.0156
+multilingual-e5-large,baseline,hatebr,256,0.0925,0.291,-0.4036,1.0,0.0094
+multilingual-e5-large,baseline,hatebr,384,0.0915,0.2704,-0.4557,1.0,0.0163
+multilingual-e5-large,baseline,hatebr,512,0.0877,0.2592,-0.4229,1.0,0.0164
+multilingual-e5-large,baseline,hatebr,768,0.0924,0.2698,-0.395,1.0,0.014
+multilingual-e5-large,baseline,hatebr,1024,0.0911,0.282,-0.4237,1.0,0.012
+multilingual-e5-large,baseline,multieurlex_pt,16,0.1656,0.5889,0.1108,0.7135,0.3981
+multilingual-e5-large,baseline,multieurlex_pt,32,0.1505,0.6413,0.1717,0.6792,0.4388
+multilingual-e5-large,baseline,multieurlex_pt,48,0.1412,0.6485,0.1771,0.651,0.4605
+multilingual-e5-large,baseline,multieurlex_pt,64,0.148,0.6816,0.2152,0.6562,0.4798
+multilingual-e5-large,baseline,multieurlex_pt,96,0.1334,0.6923,0.2176,0.6271,0.4931
+multilingual-e5-large,baseline,multieurlex_pt,128,0.149,0.6872,0.2128,0.6438,0.5017
+multilingual-e5-large,baseline,multieurlex_pt,192,0.1695,0.6882,0.2144,0.6448,0.5024
+multilingual-e5-large,baseline,multieurlex_pt,256,0.1605,0.7164,0.2377,0.625,0.5151
+multilingual-e5-large,baseline,multieurlex_pt,384,0.1795,0.6879,0.2118,0.6208,0.5175
+multilingual-e5-large,baseline,multieurlex_pt,512,0.1808,0.7083,0.2353,0.6448,0.5116
+multilingual-e5-large,baseline,multieurlex_pt,768,0.1964,0.7074,0.2349,0.6542,0.5185
+multilingual-e5-large,baseline,multieurlex_pt,1024,0.196,0.6972,0.2225,0.6365,0.5096
+multilingual-e5-large,baseline,offcombr2,16,0.1404,0.2966,-0.4839,1.0,0.0168
+multilingual-e5-large,baseline,offcombr2,32,0.1141,0.3434,-0.4093,1.0,0.0499
+multilingual-e5-large,baseline,offcombr2,48,0.0908,0.3414,-0.3778,1.0,0.0429
+multilingual-e5-large,baseline,offcombr2,64,0.0877,0.3114,-0.3793,1.0,0.0484
+multilingual-e5-large,baseline,offcombr2,96,0.0836,0.298,-0.397,1.0,0.0712
+multilingual-e5-large,baseline,offcombr2,128,0.0898,0.3426,-0.3774,1.0,0.063
+multilingual-e5-large,baseline,offcombr2,192,0.0858,0.3149,-0.405,1.0,0.0572
+multilingual-e5-large,baseline,offcombr2,256,0.0879,0.306,-0.4035,1.0,0.0587
+multilingual-e5-large,baseline,offcombr2,384,0.0874,0.2701,-0.4636,1.0,0.0729
+multilingual-e5-large,baseline,offcombr2,512,0.086,0.322,-0.3499,1.0,0.0737
+multilingual-e5-large,baseline,offcombr2,768,0.0898,0.2817,-0.4393,1.0,0.0771
+multilingual-e5-large,baseline,offcombr2,1024,0.0869,0.2986,-0.4305,1.0,0.0763
+multilingual-e5-large,baseline,offcombr3,16,0.1441,0.3038,-0.4598,1.0,0.0147
+multilingual-e5-large,baseline,offcombr3,32,0.1084,0.3071,-0.4336,1.0,0.0478
+multilingual-e5-large,baseline,offcombr3,48,0.0869,0.3238,-0.5089,1.0,0.0402
+multilingual-e5-large,baseline,offcombr3,64,0.0821,0.3014,-0.4644,1.0,0.0656
+multilingual-e5-large,baseline,offcombr3,96,0.0816,0.291,-0.4986,1.0,0.1035
+multilingual-e5-large,baseline,offcombr3,128,0.0866,0.3023,-0.4052,1.0,0.1174
+multilingual-e5-large,baseline,offcombr3,192,0.0833,0.2775,-0.4714,1.0,0.1104
+multilingual-e5-large,baseline,offcombr3,256,0.0857,0.293,-0.4265,1.0,0.0941
+multilingual-e5-large,baseline,offcombr3,384,0.0853,0.2666,-0.4273,1.0,0.1221
+multilingual-e5-large,baseline,offcombr3,512,0.083,0.2743,-0.4011,1.0,0.1312
+multilingual-e5-large,baseline,offcombr3,768,0.0873,0.2728,-0.4406,1.0,0.1114
+multilingual-e5-large,baseline,offcombr3,1024,0.0858,0.2806,-0.4307,1.0,0.1035
+multilingual-e5-large,baseline,recognasumm_train,16,0.0887,0.3676,-0.2111,0.8571,0.1181
+multilingual-e5-large,baseline,recognasumm_train,32,0.0651,0.4338,-0.1698,0.8107,0.172
+multilingual-e5-large,baseline,recognasumm_train,48,0.0589,0.4854,-0.075,0.8286,0.1979
+multilingual-e5-large,baseline,recognasumm_train,64,0.0508,0.4685,-0.1051,0.8679,0.2087
+multilingual-e5-large,baseline,recognasumm_train,96,0.0415,0.4455,-0.1035,0.8786,0.246
+multilingual-e5-large,baseline,recognasumm_train,128,0.0424,0.4545,-0.1118,0.8714,0.2351
+multilingual-e5-large,baseline,recognasumm_train,192,0.0392,0.511,-0.0191,0.8964,0.2509
+multilingual-e5-large,baseline,recognasumm_train,256,0.042,0.4776,-0.0827,0.9107,0.2797
+multilingual-e5-large,baseline,recognasumm_train,384,0.0366,0.4872,-0.0516,0.8964,0.2979
+multilingual-e5-large,baseline,recognasumm_train,512,0.036,0.5026,-0.0351,0.8821,0.2959
+multilingual-e5-large,baseline,recognasumm_train,768,0.0374,0.513,-0.0371,0.9107,0.3004
+multilingual-e5-large,baseline,recognasumm_train,1024,0.0355,0.5111,-0.013,0.8929,0.32
+multilingual-e5-large,baseline,reddit_toxicity,16,0.1737,0.354,-0.2732,1.0,0.013
+multilingual-e5-large,baseline,reddit_toxicity,32,0.1106,0.2743,-0.3593,1.0,0.0073
+multilingual-e5-large,baseline,reddit_toxicity,48,0.0945,0.2548,-0.3809,1.0,0.0104
+multilingual-e5-large,baseline,reddit_toxicity,64,0.1023,0.3009,-0.3834,1.0,0.0174
+multilingual-e5-large,baseline,reddit_toxicity,96,0.0989,0.2693,-0.2917,1.0,0.0174
+multilingual-e5-large,baseline,reddit_toxicity,128,0.0884,0.2917,-0.2968,1.0,0.0145
+multilingual-e5-large,baseline,reddit_toxicity,192,0.0883,0.3095,-0.3205,1.0,0.0126
+multilingual-e5-large,baseline,reddit_toxicity,256,0.0908,0.2794,-0.3015,1.0,0.0159
+multilingual-e5-large,baseline,reddit_toxicity,384,0.0985,0.2409,-0.3563,1.0,0.0167
+multilingual-e5-large,baseline,reddit_toxicity,512,0.0903,0.263,-0.3007,1.0,0.0126
+multilingual-e5-large,baseline,reddit_toxicity,768,0.0859,0.2398,-0.3813,1.0,0.0134
+multilingual-e5-large,baseline,reddit_toxicity,1024,0.0822,0.2659,-0.3383,1.0,0.0151
+multilingual-e5-large,baseline,reuters21578,16,0.1102,0.474,-0.055,0.8036,0.2842
+multilingual-e5-large,baseline,reuters21578,32,0.0816,0.604,0.1166,0.8143,0.3296
+multilingual-e5-large,baseline,reuters21578,48,0.0796,0.6316,0.1495,0.7929,0.3726
+multilingual-e5-large,baseline,reuters21578,64,0.0707,0.6324,0.1416,0.8143,0.4035
+multilingual-e5-large,baseline,reuters21578,96,0.0716,0.6622,0.1809,0.8321,0.4322
+multilingual-e5-large,baseline,reuters21578,128,0.076,0.659,0.1824,0.8071,0.4312
+multilingual-e5-large,baseline,reuters21578,192,0.0654,0.6727,0.2014,0.8071,0.4768
+multilingual-e5-large,baseline,reuters21578,256,0.0804,0.6597,0.1794,0.85,0.5022
+multilingual-e5-large,baseline,reuters21578,384,0.0864,0.659,0.1792,0.8214,0.5193
+multilingual-e5-large,baseline,reuters21578,512,0.0882,0.6492,0.1626,0.825,0.5149
+multilingual-e5-large,baseline,reuters21578,768,0.0818,0.6613,0.1792,0.8107,0.5282
+multilingual-e5-large,baseline,reuters21578,1024,0.0887,0.6906,0.2108,0.8464,0.534
+mxbai-large,mrl,hatebr,16,0.0988,0.3493,-0.2452,0.7566,0.0927
+mxbai-large,mrl,hatebr,32,0.0681,0.3454,-0.2616,0.7789,0.1209
+mxbai-large,mrl,hatebr,48,0.0649,0.3383,-0.251,0.8145,0.1168
+mxbai-large,mrl,hatebr,64,0.0549,0.3311,-0.2813,0.8026,0.1256
+mxbai-large,mrl,hatebr,96,0.0579,0.3617,-0.2113,0.7987,0.1248
+mxbai-large,mrl,hatebr,128,0.0444,0.3699,-0.2212,0.8092,0.1508
+mxbai-large,mrl,hatebr,192,0.0417,0.3516,-0.2337,0.8132,0.1459
+mxbai-large,mrl,hatebr,256,0.0446,0.3767,-0.2162,0.8079,0.1505
+mxbai-large,mrl,hatebr,384,0.0445,0.3562,-0.2256,0.8132,0.1421
+mxbai-large,mrl,hatebr,512,0.049,0.364,-0.2142,0.8171,0.1486
+mxbai-large,mrl,hatebr,768,0.0496,0.3589,-0.216,0.8382,0.1498
+mxbai-large,mrl,hatebr,1024,0.0489,0.355,-0.2025,0.8303,0.166
+mxbai-large,mrl,multieurlex_pt,16,0.1549,0.5996,0.125,0.615,0.4558
+mxbai-large,mrl,multieurlex_pt,32,0.16,0.652,0.1819,0.6158,0.4967
+mxbai-large,mrl,multieurlex_pt,48,0.164,0.6563,0.1814,0.6017,0.5104
+mxbai-large,mrl,multieurlex_pt,64,0.1656,0.6595,0.1817,0.605,0.5193
+mxbai-large,mrl,multieurlex_pt,96,0.172,0.6651,0.1893,0.6167,0.5235
+mxbai-large,mrl,multieurlex_pt,128,0.1752,0.6904,0.2155,0.6125,0.5139
+mxbai-large,mrl,multieurlex_pt,192,0.1782,0.6811,0.2073,0.6283,0.5196
+mxbai-large,mrl,multieurlex_pt,256,0.1762,0.6788,0.204,0.6075,0.5248
+mxbai-large,mrl,multieurlex_pt,384,0.176,0.673,0.1979,0.575,0.5403
+mxbai-large,mrl,multieurlex_pt,512,0.1846,0.6855,0.205,0.5917,0.5248
+mxbai-large,mrl,multieurlex_pt,768,0.1845,0.6597,0.1763,0.5867,0.5224
+mxbai-large,mrl,multieurlex_pt,1024,0.1779,0.6797,0.2033,0.6033,0.513
+mxbai-large,mrl,offcombr2,16,0.1316,0.3326,-0.3886,0.9833,0.0249
+mxbai-large,mrl,offcombr2,32,0.0963,0.3579,-0.3744,0.9583,0.0394
+mxbai-large,mrl,offcombr2,48,0.08,0.32,-0.4508,0.9583,0.0408
+mxbai-large,mrl,offcombr2,64,0.0802,0.3304,-0.4177,0.9167,0.0489
+mxbai-large,mrl,offcombr2,96,0.0718,0.3423,-0.36,0.95,0.0506
+mxbai-large,mrl,offcombr2,128,0.0632,0.3481,-0.3753,0.95,0.0464
+mxbai-large,mrl,offcombr2,192,0.0529,0.329,-0.4347,0.9583,0.0407
+mxbai-large,mrl,offcombr2,256,0.0521,0.3507,-0.3623,0.9833,0.0514
+mxbai-large,mrl,offcombr2,384,0.058,0.3546,-0.4154,0.9583,0.0473
+mxbai-large,mrl,offcombr2,512,0.0592,0.371,-0.3521,0.9833,0.0625
+mxbai-large,mrl,offcombr2,768,0.0579,0.335,-0.378,0.9833,0.0514
+mxbai-large,mrl,offcombr2,1024,0.0606,0.3537,-0.2822,0.9917,0.0461
+mxbai-large,mrl,offcombr3,16,0.13,0.3301,-0.4164,0.9417,0.0226
+mxbai-large,mrl,offcombr3,32,0.089,0.3057,-0.4862,0.95,0.0276
+mxbai-large,mrl,offcombr3,48,0.0793,0.326,-0.4216,0.9583,0.0505
+mxbai-large,mrl,offcombr3,64,0.0783,0.303,-0.382,0.9833,0.0531
+mxbai-large,mrl,offcombr3,96,0.0681,0.3098,-0.3371,0.9583,0.0628
+mxbai-large,mrl,offcombr3,128,0.0655,0.3361,-0.3042,0.9417,0.0524
+mxbai-large,mrl,offcombr3,192,0.059,0.3303,-0.3067,0.9417,0.0528
+mxbai-large,mrl,offcombr3,256,0.055,0.3293,-0.3431,0.9583,0.0531
+mxbai-large,mrl,offcombr3,384,0.0625,0.2818,-0.3144,0.9583,0.075
+mxbai-large,mrl,offcombr3,512,0.0646,0.3482,-0.321,0.9583,0.0606
+mxbai-large,mrl,offcombr3,768,0.0669,0.3349,-0.2904,0.9583,0.0548
+mxbai-large,mrl,offcombr3,1024,0.07,0.3349,-0.313,0.9417,0.0712
+mxbai-large,mrl,recognasumm_train,16,0.1006,0.4504,-0.1024,0.8344,0.1628
+mxbai-large,mrl,recognasumm_train,32,0.0702,0.4646,-0.0916,0.8344,0.2198
+mxbai-large,mrl,recognasumm_train,48,0.0804,0.5067,-0.0323,0.8719,0.2299
+mxbai-large,mrl,recognasumm_train,64,0.0867,0.4851,-0.0711,0.9031,0.257
+mxbai-large,mrl,recognasumm_train,96,0.081,0.5106,-0.065,0.8938,0.2841
+mxbai-large,mrl,recognasumm_train,128,0.0811,0.5015,-0.0485,0.8781,0.2855
+mxbai-large,mrl,recognasumm_train,192,0.0785,0.4806,-0.0601,0.8875,0.3032
+mxbai-large,mrl,recognasumm_train,256,0.0817,0.5028,-0.0403,0.8906,0.3015
+mxbai-large,mrl,recognasumm_train,384,0.0779,0.5214,-0.0162,0.8875,0.3063
+mxbai-large,mrl,recognasumm_train,512,0.0874,0.4764,-0.0525,0.9062,0.3099
+mxbai-large,mrl,recognasumm_train,768,0.0781,0.5151,-0.0266,0.9281,0.3057
+mxbai-large,mrl,recognasumm_train,1024,0.082,0.5002,-0.0393,0.9219,0.3182
+mxbai-large,mrl,reddit_toxicity,16,0.1442,0.307,-0.3541,1.0,0.009
+mxbai-large,mrl,reddit_toxicity,32,0.0971,0.3548,-0.3311,1.0,0.0059
+mxbai-large,mrl,reddit_toxicity,48,0.0951,0.3413,-0.3567,1.0,0.0078
+mxbai-large,mrl,reddit_toxicity,64,0.0878,0.3591,-0.2437,1.0,0.016
+mxbai-large,mrl,reddit_toxicity,96,0.0813,0.351,-0.2716,1.0,0.0181
+mxbai-large,mrl,reddit_toxicity,128,0.0923,0.2998,-0.2654,1.0,0.0223
+mxbai-large,mrl,reddit_toxicity,192,0.1421,0.3496,-0.2241,1.0,0.0188
+mxbai-large,mrl,reddit_toxicity,256,0.1441,0.3477,-0.3092,1.0,0.0161
+mxbai-large,mrl,reddit_toxicity,384,0.1303,0.3042,-0.292,1.0,0.0162
+mxbai-large,mrl,reddit_toxicity,512,0.1219,0.293,-0.3329,1.0,0.0142
+mxbai-large,mrl,reddit_toxicity,768,0.1196,0.3152,-0.3377,1.0,0.0156
+mxbai-large,mrl,reddit_toxicity,1024,0.1274,0.3127,-0.3366,1.0,0.014
+mxbai-large,mrl,reuters21578,16,0.1282,0.493,-0.0377,0.825,0.2499
+mxbai-large,mrl,reuters21578,32,0.103,0.5382,0.0406,0.825,0.3275
+mxbai-large,mrl,reuters21578,48,0.0895,0.6021,0.1223,0.84,0.4032
+mxbai-large,mrl,reuters21578,64,0.09,0.6184,0.1339,0.87,0.4181
+mxbai-large,mrl,reuters21578,96,0.0917,0.6457,0.1682,0.9,0.4565
+mxbai-large,mrl,reuters21578,128,0.0895,0.6525,0.1713,0.855,0.4736
+mxbai-large,mrl,reuters21578,192,0.0909,0.652,0.1817,0.875,0.4973
+mxbai-large,mrl,reuters21578,256,0.095,0.6456,0.1598,0.83,0.4932
+mxbai-large,mrl,reuters21578,384,0.1039,0.6377,0.1507,0.88,0.5129
+mxbai-large,mrl,reuters21578,512,0.1031,0.6444,0.1563,0.885,0.4994
+mxbai-large,mrl,reuters21578,768,0.1027,0.6466,0.1567,0.865,0.5018
+mxbai-large,mrl,reuters21578,1024,0.1054,0.6628,0.1725,0.9,0.5121
+nomic-v1,baseline,hatebr,16,0.1356,0.257,-0.4672,1.0,0.0108
+nomic-v1,baseline,hatebr,32,0.1171,0.2586,-0.4751,1.0,0.0218
+nomic-v1,baseline,hatebr,48,0.0941,0.2761,-0.4858,1.0,0.0179
+nomic-v1,baseline,hatebr,64,0.111,0.2813,-0.4098,1.0,0.014
+nomic-v1,baseline,hatebr,96,0.1056,0.2598,-0.4287,1.0,0.0105
+nomic-v1,baseline,hatebr,128,0.0911,0.2656,-0.4002,1.0,0.0142
+nomic-v1,baseline,hatebr,192,0.0972,0.259,-0.3637,1.0,0.0116
+nomic-v1,baseline,hatebr,256,0.0928,0.2442,-0.3754,1.0,0.0086
+nomic-v1,baseline,hatebr,384,0.0967,0.2814,-0.3854,1.0,0.0092
+nomic-v1,baseline,hatebr,512,0.1031,0.2362,-0.366,1.0,0.0097
+nomic-v1,baseline,hatebr,768,0.1,0.2473,-0.3608,1.0,0.0111
+nomic-v1,baseline,multieurlex_pt,16,0.1849,0.5991,0.1339,0.7094,0.3871
+nomic-v1,baseline,multieurlex_pt,32,0.1738,0.655,0.1958,0.7146,0.4266
+nomic-v1,baseline,multieurlex_pt,48,0.1821,0.6769,0.2118,0.6625,0.4499
+nomic-v1,baseline,multieurlex_pt,64,0.1815,0.6794,0.2129,0.676,0.4829
+nomic-v1,baseline,multieurlex_pt,96,0.1966,0.6935,0.2233,0.6406,0.4761
+nomic-v1,baseline,multieurlex_pt,128,0.2061,0.7066,0.2401,0.6833,0.4797
+nomic-v1,baseline,multieurlex_pt,192,0.2023,0.6935,0.2255,0.6573,0.4759
+nomic-v1,baseline,multieurlex_pt,256,0.2016,0.6959,0.2268,0.6635,0.4723
+nomic-v1,baseline,multieurlex_pt,384,0.2043,0.693,0.2254,0.6625,0.4746
+nomic-v1,baseline,multieurlex_pt,512,0.1967,0.7103,0.2402,0.6375,0.4704
+nomic-v1,baseline,multieurlex_pt,768,0.208,0.7037,0.2333,0.649,0.473
+nomic-v1,baseline,offcombr2,16,0.1343,0.3121,-0.4434,1.0,0.0081
+nomic-v1,baseline,offcombr2,32,0.1167,0.2908,-0.4026,1.0,0.0319
+nomic-v1,baseline,offcombr2,48,0.0954,0.3394,-0.3453,1.0,0.0268
+nomic-v1,baseline,offcombr2,64,0.129,0.2991,-0.3966,1.0,0.0262
+nomic-v1,baseline,offcombr2,96,0.123,0.2741,-0.3674,1.0,0.0272
+nomic-v1,baseline,offcombr2,128,0.1146,0.3034,-0.3552,1.0,0.0266
+nomic-v1,baseline,offcombr2,192,0.1254,0.3077,-0.3627,1.0,0.0324
+nomic-v1,baseline,offcombr2,256,0.1073,0.3015,-0.3442,1.0,0.0448
+nomic-v1,baseline,offcombr2,384,0.1089,0.285,-0.4165,1.0,0.0456
+nomic-v1,baseline,offcombr2,512,0.127,0.2985,-0.3525,1.0,0.0326
+nomic-v1,baseline,offcombr2,768,0.1126,0.2958,-0.3704,1.0,0.0428
+nomic-v1,baseline,offcombr3,16,0.1266,0.2796,-0.4662,1.0,0.0156
+nomic-v1,baseline,offcombr3,32,0.1112,0.2945,-0.3951,1.0,0.0285
+nomic-v1,baseline,offcombr3,48,0.0824,0.3581,-0.3495,1.0,0.0386
+nomic-v1,baseline,offcombr3,64,0.1173,0.279,-0.4168,1.0,0.0276
+nomic-v1,baseline,offcombr3,96,0.1058,0.2917,-0.428,1.0,0.0327
+nomic-v1,baseline,offcombr3,128,0.0949,0.299,-0.3668,1.0,0.0351
+nomic-v1,baseline,offcombr3,192,0.0948,0.2757,-0.3865,1.0,0.0505
+nomic-v1,baseline,offcombr3,256,0.0828,0.292,-0.3928,1.0,0.0551
+nomic-v1,baseline,offcombr3,384,0.1073,0.309,-0.3479,1.0,0.0545
+nomic-v1,baseline,offcombr3,512,0.1218,0.3116,-0.3039,1.0,0.041
+nomic-v1,baseline,offcombr3,768,0.1172,0.3034,-0.3307,1.0,0.0387
+nomic-v1,baseline,recognasumm_train,16,0.1265,0.301,-0.378,1.0,0.0373
+nomic-v1,baseline,recognasumm_train,32,0.1142,0.4085,-0.2039,1.0,0.0636
+nomic-v1,baseline,recognasumm_train,48,0.1456,0.3782,-0.1782,1.0,0.0824
+nomic-v1,baseline,recognasumm_train,64,0.1357,0.4132,-0.1527,1.0,0.086
+nomic-v1,baseline,recognasumm_train,96,0.1225,0.4285,-0.1623,1.0,0.0906
+nomic-v1,baseline,recognasumm_train,128,0.1118,0.4318,-0.1409,1.0,0.0849
+nomic-v1,baseline,recognasumm_train,192,0.0956,0.3207,-0.2531,1.0,0.0871
+nomic-v1,baseline,recognasumm_train,256,0.0873,0.3523,-0.1892,1.0,0.0868
+nomic-v1,baseline,recognasumm_train,384,0.0698,0.3353,-0.2354,1.0,0.0924
+nomic-v1,baseline,recognasumm_train,512,0.0719,0.3272,-0.2176,1.0,0.0992
+nomic-v1,baseline,recognasumm_train,768,0.0763,0.3649,-0.1916,1.0,0.0905
+nomic-v1,baseline,reddit_toxicity,16,0.1443,0.3191,-0.3876,1.0,0.0235
+nomic-v1,baseline,reddit_toxicity,32,0.1265,0.3094,-0.2915,1.0,0.0191
+nomic-v1,baseline,reddit_toxicity,48,0.0984,0.307,-0.2896,1.0,0.0201
+nomic-v1,baseline,reddit_toxicity,64,0.1399,0.3523,-0.1839,1.0,0.0256
+nomic-v1,baseline,reddit_toxicity,96,0.1502,0.3909,-0.1078,1.0,0.0275
+nomic-v1,baseline,reddit_toxicity,128,0.1469,0.3874,-0.0934,1.0,0.0255
+nomic-v1,baseline,reddit_toxicity,192,0.1364,0.3798,-0.1121,1.0,0.0328
+nomic-v1,baseline,reddit_toxicity,256,0.1331,0.3627,-0.1498,1.0,0.0293
+nomic-v1,baseline,reddit_toxicity,384,0.1366,0.366,-0.1324,1.0,0.024
+nomic-v1,baseline,reddit_toxicity,512,0.1534,0.4102,-0.0897,1.0,0.0276
+nomic-v1,baseline,reddit_toxicity,768,0.1326,0.4094,-0.0655,1.0,0.0279
+nomic-v1,baseline,reuters21578,16,0.1494,0.525,0.0162,0.9,0.2495
+nomic-v1,baseline,reuters21578,32,0.1344,0.556,0.0493,0.8688,0.3107
+nomic-v1,baseline,reuters21578,48,0.152,0.5716,0.0852,0.9,0.3719
+nomic-v1,baseline,reuters21578,64,0.132,0.5758,0.0895,0.9062,0.3697
+nomic-v1,baseline,reuters21578,96,0.1113,0.5898,0.1097,0.8688,0.3736
+nomic-v1,baseline,reuters21578,128,0.1136,0.5746,0.1018,0.8938,0.387
+nomic-v1,baseline,reuters21578,192,0.1099,0.6436,0.1809,0.8812,0.3941
+nomic-v1,baseline,reuters21578,256,0.1198,0.6312,0.162,0.9125,0.4019
+nomic-v1,baseline,reuters21578,384,0.1189,0.6389,0.1725,0.8938,0.4062
+nomic-v1,baseline,reuters21578,512,0.1237,0.6538,0.179,0.9062,0.4059
+nomic-v1,baseline,reuters21578,768,0.131,0.6307,0.1611,0.925,0.4307
+nomic-v1.5,mrl,hatebr,16,0.1619,0.2827,-0.5186,1.0,0.0082
+nomic-v1.5,mrl,hatebr,32,0.1274,0.2908,-0.5186,1.0,0.0151
+nomic-v1.5,mrl,hatebr,48,0.1122,0.2687,-0.5374,1.0,0.0081
+nomic-v1.5,mrl,hatebr,64,0.1372,0.2775,-0.4456,1.0,0.0085
+nomic-v1.5,mrl,hatebr,96,0.1377,0.2499,-0.4005,1.0,0.0075
+nomic-v1.5,mrl,hatebr,128,0.1205,0.2693,-0.413,1.0,0.0096
+nomic-v1.5,mrl,hatebr,192,0.1468,0.256,-0.4087,1.0,0.0086
+nomic-v1.5,mrl,hatebr,256,0.1403,0.2625,-0.3328,1.0,0.0074
+nomic-v1.5,mrl,hatebr,384,0.1527,0.255,-0.3472,1.0,0.0069
+nomic-v1.5,mrl,hatebr,512,0.1536,0.2722,-0.3448,1.0,0.0084
+nomic-v1.5,mrl,hatebr,768,0.1479,0.2293,-0.386,1.0,0.0092
+nomic-v1.5,mrl,multieurlex_pt,16,0.2235,0.2478,-0.3126,1.0,0.0948
+nomic-v1.5,mrl,multieurlex_pt,32,0.2286,0.2673,-0.399,1.0,0.1122
+nomic-v1.5,mrl,multieurlex_pt,48,0.2253,0.2615,-0.3888,1.0,0.117
+nomic-v1.5,mrl,multieurlex_pt,64,0.2219,0.2676,-0.3458,1.0,0.1251
+nomic-v1.5,mrl,multieurlex_pt,96,0.2255,0.2961,-0.367,1.0,0.1142
+nomic-v1.5,mrl,multieurlex_pt,128,0.2604,0.2691,-0.3709,1.0,0.1043
+nomic-v1.5,mrl,multieurlex_pt,192,0.2591,0.2715,-0.3774,1.0,0.1034
+nomic-v1.5,mrl,multieurlex_pt,256,0.2717,0.2833,-0.4154,1.0,0.0978
+nomic-v1.5,mrl,multieurlex_pt,384,0.2609,0.2778,-0.4061,1.0,0.0954
+nomic-v1.5,mrl,multieurlex_pt,512,0.2597,0.2766,-0.4113,1.0,0.0953
+nomic-v1.5,mrl,multieurlex_pt,768,0.262,0.2837,-0.4141,1.0,0.0961
+nomic-v1.5,mrl,offcombr2,16,0.1612,0.3107,-0.3367,1.0,0.0278
+nomic-v1.5,mrl,offcombr2,32,0.123,0.3048,-0.4331,1.0,0.044
+nomic-v1.5,mrl,offcombr2,48,0.1205,0.2991,-0.4227,1.0,0.0511
+nomic-v1.5,mrl,offcombr2,64,0.1351,0.3138,-0.3434,1.0,0.0498
+nomic-v1.5,mrl,offcombr2,96,0.1537,0.3149,-0.3648,1.0,0.0389
+nomic-v1.5,mrl,offcombr2,128,0.1387,0.2894,-0.3699,1.0,0.0391
+nomic-v1.5,mrl,offcombr2,192,0.1834,0.3326,-0.282,1.0,0.0375
+nomic-v1.5,mrl,offcombr2,256,0.1727,0.3032,-0.3848,1.0,0.0389
+nomic-v1.5,mrl,offcombr2,384,0.1755,0.3317,-0.2784,1.0,0.0394
+nomic-v1.5,mrl,offcombr2,512,0.2184,0.3138,-0.3095,1.0,0.0264
+nomic-v1.5,mrl,offcombr2,768,0.2031,0.3059,-0.3415,1.0,0.0296
+nomic-v1.5,mrl,offcombr3,16,0.1613,0.284,-0.4658,1.0,0.0328
+nomic-v1.5,mrl,offcombr3,32,0.1199,0.27,-0.4941,1.0,0.0422
+nomic-v1.5,mrl,offcombr3,48,0.1011,0.2628,-0.4426,1.0,0.0528
+nomic-v1.5,mrl,offcombr3,64,0.1381,0.2779,-0.4413,1.0,0.0598
+nomic-v1.5,mrl,offcombr3,96,0.1435,0.312,-0.3407,1.0,0.0539
+nomic-v1.5,mrl,offcombr3,128,0.1321,0.3205,-0.3754,1.0,0.0565
+nomic-v1.5,mrl,offcombr3,192,0.1529,0.3277,-0.3157,1.0,0.0605
+nomic-v1.5,mrl,offcombr3,256,0.1429,0.3179,-0.3221,1.0,0.0573
+nomic-v1.5,mrl,offcombr3,384,0.1599,0.3175,-0.3001,1.0,0.0555
+nomic-v1.5,mrl,offcombr3,512,0.1796,0.3238,-0.2739,1.0,0.0457
+nomic-v1.5,mrl,offcombr3,768,0.1741,0.3146,-0.3228,1.0,0.0498
+nomic-v1.5,mrl,recognasumm_train,16,0.1449,0.4353,-0.1178,0.885,0.1438
+nomic-v1.5,mrl,recognasumm_train,32,0.1072,0.4743,-0.0789,0.91,0.187
+nomic-v1.5,mrl,recognasumm_train,48,0.1042,0.4624,-0.1371,0.935,0.2164
+nomic-v1.5,mrl,recognasumm_train,64,0.107,0.5028,-0.0711,0.97,0.2263
+nomic-v1.5,mrl,recognasumm_train,96,0.0988,0.4798,-0.0917,0.96,0.2301
+nomic-v1.5,mrl,recognasumm_train,128,0.0896,0.4995,-0.0494,0.935,0.2263
+nomic-v1.5,mrl,recognasumm_train,192,0.0841,0.5102,-0.0691,0.96,0.2244
+nomic-v1.5,mrl,recognasumm_train,256,0.0864,0.4942,-0.0611,0.95,0.2381
+nomic-v1.5,mrl,recognasumm_train,384,0.0825,0.5246,-0.035,0.97,0.2369
+nomic-v1.5,mrl,recognasumm_train,512,0.0771,0.5426,-0.0051,0.965,0.2379
+nomic-v1.5,mrl,recognasumm_train,768,0.0765,0.4918,-0.0586,0.955,0.2287
+nomic-v1.5,mrl,reddit_toxicity,16,0.1683,0.32,-0.2914,1.0,0.0209
+nomic-v1.5,mrl,reddit_toxicity,32,0.1347,0.3856,-0.2125,1.0,0.0252
+nomic-v1.5,mrl,reddit_toxicity,48,0.1357,0.3333,-0.2188,1.0,0.0263
+nomic-v1.5,mrl,reddit_toxicity,64,0.1874,0.3429,-0.1445,1.0,0.0303
+nomic-v1.5,mrl,reddit_toxicity,96,0.1927,0.4023,-0.0744,1.0,0.0334
+nomic-v1.5,mrl,reddit_toxicity,128,0.2345,0.3674,-0.1187,1.0,0.0235
+nomic-v1.5,mrl,reddit_toxicity,192,0.2252,0.3889,-0.1127,1.0,0.0295
+nomic-v1.5,mrl,reddit_toxicity,256,0.2402,0.3567,-0.141,1.0,0.0236
+nomic-v1.5,mrl,reddit_toxicity,384,0.223,0.3778,-0.1107,1.0,0.0233
+nomic-v1.5,mrl,reddit_toxicity,512,0.2479,0.4388,-0.0537,1.0,0.0268
+nomic-v1.5,mrl,reddit_toxicity,768,0.2157,0.4117,-0.0527,1.0,0.0251
+nomic-v1.5,mrl,reuters21578,16,0.1822,0.524,0.0472,0.835,0.3107
+nomic-v1.5,mrl,reuters21578,32,0.1608,0.5778,0.0924,0.905,0.4119
+nomic-v1.5,mrl,reuters21578,48,0.1586,0.6108,0.1305,0.91,0.4542
+nomic-v1.5,mrl,reuters21578,64,0.1672,0.6129,0.1333,0.92,0.4695
+nomic-v1.5,mrl,reuters21578,96,0.1502,0.6005,0.1182,0.9,0.4837
+nomic-v1.5,mrl,reuters21578,128,0.1359,0.6227,0.1414,0.885,0.4753
+nomic-v1.5,mrl,reuters21578,192,0.1334,0.6558,0.1705,0.835,0.4826
+nomic-v1.5,mrl,reuters21578,256,0.1427,0.6336,0.1584,0.885,0.4878
+nomic-v1.5,mrl,reuters21578,384,0.1346,0.6393,0.1601,0.855,0.4965
+nomic-v1.5,mrl,reuters21578,512,0.132,0.6279,0.1476,0.855,0.4881
+nomic-v1.5,mrl,reuters21578,768,0.138,0.6489,0.1665,0.885,0.4912
+snowflake-m-v1,baseline,hatebr,16,0.2483,0.3008,-0.4808,1.0,0.0026
+snowflake-m-v1,baseline,hatebr,32,0.1897,0.2962,-0.4474,1.0,0.0015
+snowflake-m-v1,baseline,hatebr,48,0.1703,0.2775,-0.5013,1.0,0.001
+snowflake-m-v1,baseline,hatebr,64,0.1572,0.2905,-0.499,1.0,0.0007
+snowflake-m-v1,baseline,hatebr,96,0.1414,0.2913,-0.4992,1.0,0.002
+snowflake-m-v1,baseline,hatebr,128,0.1435,0.2859,-0.503,1.0,0.0028
+snowflake-m-v1,baseline,hatebr,192,0.1306,0.2745,-0.4787,1.0,0.0037
+snowflake-m-v1,baseline,hatebr,256,0.1353,0.2754,-0.517,1.0,0.0028
+snowflake-m-v1,baseline,hatebr,384,0.1322,0.2808,-0.4763,1.0,0.002
+snowflake-m-v1,baseline,hatebr,512,0.1306,0.287,-0.4994,1.0,0.002
+snowflake-m-v1,baseline,hatebr,768,0.134,0.2899,-0.5303,1.0,0.0023
+snowflake-m-v1,baseline,multieurlex_pt,16,0.1605,0.6443,0.1731,0.6795,0.4426
+snowflake-m-v1,baseline,multieurlex_pt,32,0.1484,0.6489,0.1784,0.6438,0.4629
+snowflake-m-v1,baseline,multieurlex_pt,48,0.1458,0.6701,0.2014,0.6277,0.4646
+snowflake-m-v1,baseline,multieurlex_pt,64,0.1501,0.7029,0.2337,0.6241,0.4817
+snowflake-m-v1,baseline,multieurlex_pt,96,0.1415,0.6993,0.233,0.6241,0.4827
+snowflake-m-v1,baseline,multieurlex_pt,128,0.148,0.71,0.2407,0.6179,0.4846
+snowflake-m-v1,baseline,multieurlex_pt,192,0.1622,0.6915,0.2152,0.5875,0.4858
+snowflake-m-v1,baseline,multieurlex_pt,256,0.1623,0.6925,0.2122,0.5562,0.4852
+snowflake-m-v1,baseline,multieurlex_pt,384,0.1556,0.7129,0.2399,0.6295,0.5018
+snowflake-m-v1,baseline,multieurlex_pt,512,0.1702,0.7115,0.2399,0.6438,0.4957
+snowflake-m-v1,baseline,multieurlex_pt,768,0.1677,0.7066,0.2341,0.6268,0.48
+snowflake-m-v1,baseline,offcombr2,16,0.2096,0.3574,-0.387,1.0,0.0246
+snowflake-m-v1,baseline,offcombr2,32,0.1523,0.333,-0.401,1.0,0.0251
+snowflake-m-v1,baseline,offcombr2,48,0.1325,0.3184,-0.4461,1.0,0.0276
+snowflake-m-v1,baseline,offcombr2,64,0.1154,0.2973,-0.4332,1.0,0.0287
+snowflake-m-v1,baseline,offcombr2,96,0.1155,0.2929,-0.395,1.0,0.0283
+snowflake-m-v1,baseline,offcombr2,128,0.1208,0.2755,-0.3133,1.0,0.0206
+snowflake-m-v1,baseline,offcombr2,192,0.11,0.2976,-0.3684,1.0,0.0127
+snowflake-m-v1,baseline,offcombr2,256,0.1233,0.3305,-0.3399,1.0,0.0109
+snowflake-m-v1,baseline,offcombr2,384,0.127,0.3121,-0.4229,1.0,0.0095
+snowflake-m-v1,baseline,offcombr2,512,0.1215,0.3394,-0.3716,1.0,0.0117
+snowflake-m-v1,baseline,offcombr2,768,0.1199,0.3306,-0.3769,1.0,0.0099
+snowflake-m-v1,baseline,offcombr3,16,0.2022,0.2844,-0.4486,1.0,0.0423
+snowflake-m-v1,baseline,offcombr3,32,0.1624,0.336,-0.4247,1.0,0.0305
+snowflake-m-v1,baseline,offcombr3,48,0.1349,0.3405,-0.3169,1.0,0.039
+snowflake-m-v1,baseline,offcombr3,64,0.1213,0.3486,-0.3608,1.0,0.0438
+snowflake-m-v1,baseline,offcombr3,96,0.1202,0.3301,-0.3765,1.0,0.0326
+snowflake-m-v1,baseline,offcombr3,128,0.1254,0.2694,-0.3375,1.0,0.0346
+snowflake-m-v1,baseline,offcombr3,192,0.1172,0.2998,-0.3498,1.0,0.0233
+snowflake-m-v1,baseline,offcombr3,256,0.132,0.3107,-0.3402,1.0,0.0174
+snowflake-m-v1,baseline,offcombr3,384,0.1353,0.3316,-0.3522,1.0,0.0161
+snowflake-m-v1,baseline,offcombr3,512,0.1281,0.2871,-0.4017,1.0,0.0162
+snowflake-m-v1,baseline,offcombr3,768,0.1245,0.2997,-0.3681,1.0,0.0144
+snowflake-m-v1,baseline,recognasumm_train,16,0.1402,0.3771,-0.2051,0.9583,0.0742
+snowflake-m-v1,baseline,recognasumm_train,32,0.0892,0.3833,-0.2979,0.9667,0.0911
+snowflake-m-v1,baseline,recognasumm_train,48,0.0727,0.4195,-0.1829,0.9917,0.1015
+snowflake-m-v1,baseline,recognasumm_train,64,0.0734,0.4253,-0.1954,0.9917,0.1024
+snowflake-m-v1,baseline,recognasumm_train,96,0.0726,0.4197,-0.1484,0.975,0.1
+snowflake-m-v1,baseline,recognasumm_train,128,0.0732,0.48,-0.1014,0.9833,0.0996
+snowflake-m-v1,baseline,recognasumm_train,192,0.0742,0.4304,-0.1005,0.9917,0.1016
+snowflake-m-v1,baseline,recognasumm_train,256,0.0754,0.4689,-0.0806,0.9917,0.1036
+snowflake-m-v1,baseline,recognasumm_train,384,0.079,0.4911,-0.0961,0.9917,0.1023
+snowflake-m-v1,baseline,recognasumm_train,512,0.0777,0.4815,-0.1192,0.9833,0.0962
+snowflake-m-v1,baseline,recognasumm_train,768,0.0781,0.4947,-0.1026,0.975,0.0995
+snowflake-m-v1,baseline,reddit_toxicity,16,0.2045,0.3233,-0.3158,1.0,0.0115
+snowflake-m-v1,baseline,reddit_toxicity,32,0.1417,0.2967,-0.285,1.0,0.015
+snowflake-m-v1,baseline,reddit_toxicity,48,0.137,0.2607,-0.3015,1.0,0.0147
+snowflake-m-v1,baseline,reddit_toxicity,64,0.1268,0.2804,-0.3567,1.0,0.0149
+snowflake-m-v1,baseline,reddit_toxicity,96,0.1047,0.3498,-0.2278,1.0,0.0149
+snowflake-m-v1,baseline,reddit_toxicity,128,0.1093,0.3538,-0.2251,1.0,0.016
+snowflake-m-v1,baseline,reddit_toxicity,192,0.114,0.3355,-0.2809,1.0,0.0192
+snowflake-m-v1,baseline,reddit_toxicity,256,0.1168,0.3023,-0.3278,1.0,0.0168
+snowflake-m-v1,baseline,reddit_toxicity,384,0.123,0.2942,-0.3389,1.0,0.0214
+snowflake-m-v1,baseline,reddit_toxicity,512,0.1229,0.3231,-0.2719,1.0,0.0127
+snowflake-m-v1,baseline,reddit_toxicity,768,0.1351,0.2877,-0.3752,1.0,0.0143
+snowflake-m-v1,baseline,reuters21578,16,0.1397,0.3417,-0.2782,0.9333,0.1203
+snowflake-m-v1,baseline,reuters21578,32,0.1109,0.5831,0.0798,0.8583,0.175
+snowflake-m-v1,baseline,reuters21578,48,0.1204,0.5379,0.0304,0.9167,0.1924
+snowflake-m-v1,baseline,reuters21578,64,0.1247,0.5482,0.0337,0.9083,0.2132
+snowflake-m-v1,baseline,reuters21578,96,0.119,0.6201,0.1395,0.9167,0.256
+snowflake-m-v1,baseline,reuters21578,128,0.1241,0.5968,0.1129,0.9333,0.2668
+snowflake-m-v1,baseline,reuters21578,192,0.1364,0.596,0.1286,0.925,0.2843
+snowflake-m-v1,baseline,reuters21578,256,0.1381,0.6256,0.1555,0.9333,0.2852
+snowflake-m-v1,baseline,reuters21578,384,0.1396,0.6297,0.1549,0.9417,0.2925
+snowflake-m-v1,baseline,reuters21578,512,0.137,0.6403,0.1672,0.925,0.2922
+snowflake-m-v1,baseline,reuters21578,768,0.1427,0.6324,0.1611,0.9333,0.2925
+snowflake-m-v1.5,mrl,hatebr,16,0.1882,0.2998,-0.5462,1.0,0.0074
+snowflake-m-v1.5,mrl,hatebr,32,0.1522,0.2648,-0.4987,1.0,0.0039
+snowflake-m-v1.5,mrl,hatebr,48,0.1677,0.2858,-0.5295,1.0,0.0013
+snowflake-m-v1.5,mrl,hatebr,64,0.1573,0.266,-0.5351,1.0,0.0027
+snowflake-m-v1.5,mrl,hatebr,96,0.1379,0.2824,-0.5316,1.0,0.0045
+snowflake-m-v1.5,mrl,hatebr,128,0.1358,0.2735,-0.4996,1.0,0.0027
+snowflake-m-v1.5,mrl,hatebr,192,0.1309,0.2775,-0.5257,1.0,0.0032
+snowflake-m-v1.5,mrl,hatebr,256,0.1247,0.2882,-0.5045,1.0,0.0036
+snowflake-m-v1.5,mrl,hatebr,384,0.1311,0.2709,-0.5336,1.0,0.0039
+snowflake-m-v1.5,mrl,hatebr,512,0.1267,0.2794,-0.4828,1.0,0.0033
+snowflake-m-v1.5,mrl,hatebr,768,0.1281,0.2973,-0.4604,1.0,0.0031
+snowflake-m-v1.5,mrl,multieurlex_pt,16,0.1889,0.6131,0.1394,0.7571,0.3895
+snowflake-m-v1.5,mrl,multieurlex_pt,32,0.1659,0.634,0.1718,0.7143,0.4108
+snowflake-m-v1.5,mrl,multieurlex_pt,48,0.1591,0.6426,0.1719,0.7238,0.4307
+snowflake-m-v1.5,mrl,multieurlex_pt,64,0.16,0.6762,0.2119,0.7095,0.4306
+snowflake-m-v1.5,mrl,multieurlex_pt,96,0.1521,0.6778,0.2134,0.6845,0.4448
+snowflake-m-v1.5,mrl,multieurlex_pt,128,0.1571,0.6895,0.2225,0.7036,0.4476
+snowflake-m-v1.5,mrl,multieurlex_pt,192,0.1665,0.6864,0.223,0.7226,0.4327
+snowflake-m-v1.5,mrl,multieurlex_pt,256,0.1806,0.7099,0.2428,0.7214,0.4421
+snowflake-m-v1.5,mrl,multieurlex_pt,384,0.1707,0.6954,0.2279,0.694,0.441
+snowflake-m-v1.5,mrl,multieurlex_pt,512,0.1763,0.6903,0.2214,0.6857,0.4433
+snowflake-m-v1.5,mrl,multieurlex_pt,768,0.1667,0.708,0.2435,0.6821,0.4461
+snowflake-m-v1.5,mrl,offcombr2,16,0.1256,0.2973,-0.5121,1.0,0.0168
+snowflake-m-v1.5,mrl,offcombr2,32,0.1271,0.2963,-0.4819,1.0,0.0084
+snowflake-m-v1.5,mrl,offcombr2,48,0.1458,0.3181,-0.3923,1.0,0.0221
+snowflake-m-v1.5,mrl,offcombr2,64,0.1382,0.3025,-0.4304,1.0,0.0239
+snowflake-m-v1.5,mrl,offcombr2,96,0.1107,0.3085,-0.4567,1.0,0.0314
+snowflake-m-v1.5,mrl,offcombr2,128,0.1015,0.3193,-0.4589,1.0,0.0341
+snowflake-m-v1.5,mrl,offcombr2,192,0.106,0.3425,-0.3993,1.0,0.0306
+snowflake-m-v1.5,mrl,offcombr2,256,0.0928,0.3248,-0.4049,1.0,0.0276
+snowflake-m-v1.5,mrl,offcombr2,384,0.0981,0.3075,-0.5143,1.0,0.0293
+snowflake-m-v1.5,mrl,offcombr2,512,0.0985,0.3214,-0.4618,1.0,0.0275
+snowflake-m-v1.5,mrl,offcombr2,768,0.0908,0.309,-0.4464,1.0,0.0306
+snowflake-m-v1.5,mrl,offcombr3,16,0.1679,0.3077,-0.5739,1.0,0.0272
+snowflake-m-v1.5,mrl,offcombr3,32,0.1506,0.2719,-0.4737,1.0,0.0159
+snowflake-m-v1.5,mrl,offcombr3,48,0.1809,0.2945,-0.4623,1.0,0.0352
+snowflake-m-v1.5,mrl,offcombr3,64,0.1563,0.2946,-0.4502,1.0,0.0428
+snowflake-m-v1.5,mrl,offcombr3,96,0.1279,0.2718,-0.4626,1.0,0.0531
+snowflake-m-v1.5,mrl,offcombr3,128,0.1177,0.2579,-0.459,1.0,0.062
+snowflake-m-v1.5,mrl,offcombr3,192,0.0974,0.298,-0.3915,1.0,0.0654
+snowflake-m-v1.5,mrl,offcombr3,256,0.1117,0.3033,-0.405,1.0,0.0716
+snowflake-m-v1.5,mrl,offcombr3,384,0.1096,0.28,-0.4332,1.0,0.0716
+snowflake-m-v1.5,mrl,offcombr3,512,0.1067,0.2763,-0.4365,1.0,0.0675
+snowflake-m-v1.5,mrl,offcombr3,768,0.1071,0.3001,-0.3822,1.0,0.0618
+snowflake-m-v1.5,mrl,recognasumm_train,16,0.1003,0.3806,-0.2098,0.8792,0.1126
+snowflake-m-v1.5,mrl,recognasumm_train,32,0.0629,0.4472,-0.1684,0.875,0.1396
+snowflake-m-v1.5,mrl,recognasumm_train,48,0.0478,0.4399,-0.1672,0.8917,0.1526
+snowflake-m-v1.5,mrl,recognasumm_train,64,0.047,0.4843,-0.0784,0.95,0.1678
+snowflake-m-v1.5,mrl,recognasumm_train,96,0.0493,0.4767,-0.0831,0.95,0.1917
+snowflake-m-v1.5,mrl,recognasumm_train,128,0.0521,0.4615,-0.1236,0.9583,0.1969
+snowflake-m-v1.5,mrl,recognasumm_train,192,0.0483,0.5521,0.0007,0.95,0.2069
+snowflake-m-v1.5,mrl,recognasumm_train,256,0.0481,0.5371,-0.0324,0.9375,0.2039
+snowflake-m-v1.5,mrl,recognasumm_train,384,0.0472,0.5217,-0.046,0.925,0.2102
+snowflake-m-v1.5,mrl,recognasumm_train,512,0.0456,0.5576,0.0266,0.9167,0.2042
+snowflake-m-v1.5,mrl,recognasumm_train,768,0.0427,0.5391,-0.0195,0.925,0.2119
+snowflake-m-v1.5,mrl,reddit_toxicity,16,0.1433,0.3426,-0.3668,1.0,0.0156
+snowflake-m-v1.5,mrl,reddit_toxicity,32,0.1197,0.3036,-0.3116,1.0,0.0207
+snowflake-m-v1.5,mrl,reddit_toxicity,48,0.1424,0.3097,-0.3833,1.0,0.0193
+snowflake-m-v1.5,mrl,reddit_toxicity,64,0.1222,0.3235,-0.2789,1.0,0.0203
+snowflake-m-v1.5,mrl,reddit_toxicity,96,0.1004,0.3673,-0.1924,1.0,0.0227
+snowflake-m-v1.5,mrl,reddit_toxicity,128,0.0874,0.3454,-0.2525,1.0,0.0299
+snowflake-m-v1.5,mrl,reddit_toxicity,192,0.0821,0.3845,-0.1372,1.0,0.0332
+snowflake-m-v1.5,mrl,reddit_toxicity,256,0.0839,0.3858,-0.1624,1.0,0.0276
+snowflake-m-v1.5,mrl,reddit_toxicity,384,0.0905,0.3513,-0.2126,1.0,0.0354
+snowflake-m-v1.5,mrl,reddit_toxicity,512,0.0852,0.3525,-0.1831,1.0,0.0351
+snowflake-m-v1.5,mrl,reddit_toxicity,768,0.0897,0.3476,-0.1779,1.0,0.0331
+snowflake-m-v1.5,mrl,reuters21578,16,0.1698,0.5641,0.0438,0.95,0.1868
+snowflake-m-v1.5,mrl,reuters21578,32,0.1288,0.5694,0.101,0.925,0.2302
+snowflake-m-v1.5,mrl,reuters21578,48,0.0913,0.5296,0.0513,0.9833,0.1744
+snowflake-m-v1.5,mrl,reuters21578,64,0.0925,0.5411,0.0511,0.95,0.1835
+snowflake-m-v1.5,mrl,reuters21578,96,0.1042,0.5047,0.0383,0.95,0.1839
+snowflake-m-v1.5,mrl,reuters21578,128,0.1234,0.5765,0.0958,0.95,0.2556
+snowflake-m-v1.5,mrl,reuters21578,192,0.136,0.6032,0.112,0.9417,0.3416
+snowflake-m-v1.5,mrl,reuters21578,256,0.1369,0.5755,0.1034,0.9417,0.3516
+snowflake-m-v1.5,mrl,reuters21578,384,0.1345,0.6171,0.1361,0.95,0.3426
+snowflake-m-v1.5,mrl,reuters21578,512,0.1337,0.6207,0.1446,0.9333,0.3452
+snowflake-m-v1.5,mrl,reuters21578,768,0.1338,0.5882,0.1153,0.9333,0.3435

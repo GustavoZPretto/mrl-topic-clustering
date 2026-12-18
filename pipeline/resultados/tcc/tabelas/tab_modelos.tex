@@ -1,0 +1,25 @@
+\begin{table}
+\caption{Modelos de embedding avaliados.}
+\label{tab:tab_modelos}
+\begin{tabular}{lllrlll}
+\toprule
+Modelo & Identificador & MRL & Dim. nativa & Pooling & Prefixo & Idioma \\
+\midrule
+Qwen3-Emb-0.6B & Qwen/Qwen3-Embedding-0.6B & sim & 1024 & último token & não & multilíngue \\
+Qwen3-Emb-4B & Qwen/Qwen3-Embedding-4B & sim & 2560 & último token & não & multilíngue \\
+jina-v3 & jinaai/jina-embeddings-v3 & sim & 1024 & média (API própria) & não & multilíngue \\
+nomic-v1.5 & nomic-ai/nomic-embed-text-v1.5 & sim & 768 & média + LayerNorm & clustering: & inglês \\
+granite-311m & ibm-granite/granite-embedding-311m-multilingual-r2 & sim & 768 & CLS & não & multilíngue \\
+snowflake-m-v1.5 & Snowflake/snowflake-arctic-embed-m-v1.5 & sim & 768 & CLS & não & inglês \\
+mxbai-large & mixedbread-ai/mxbai-embed-large-v1 & sim & 1024 & CLS & não & inglês \\
+Qwen3-0.6B (cru) & Qwen/Qwen3-0.6B & não & 1024 & média & não & multilíngue \\
+Qwen3-4B (cru) & Qwen/Qwen3-4B & não & 2560 & média & não & multilíngue \\
+bge-m3 & BAAI/bge-m3 & não & 1024 & CLS & não & multilíngue \\
+multilingual-e5-large & intfloat/multilingual-e5-large & não & 1024 & média & query: & multilíngue \\
+multilingual-e5-base & intfloat/multilingual-e5-base & não & 768 & média & query: & multilíngue \\
+nomic-v1 & nomic-ai/nomic-embed-text-v1 & não & 768 & média & clustering: & inglês \\
+snowflake-m-v1 & Snowflake/snowflake-arctic-embed-m & não & 768 & CLS & não & inglês \\
+bge-large-en-v1.5 & BAAI/bge-large-en-v1.5 & não & 1024 & CLS & não & inglês \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,13 @@
+\begin{tabular}{lcccccccc}
+\toprule
+ & \multicolumn{4}{c}{$k$ por silhueta} & \multicolumn{4}{c}{$k = 10$} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+ & \multicolumn{2}{c}{MultiEURLEX} & \multicolumn{2}{c}{Reuters} & \multicolumn{2}{c}{MultiEURLEX} & \multicolumn{2}{c}{Reuters} \\
+Par & homog. & pureza & homog. & pureza & homog. & pureza & homog. & pureza \\
+\midrule
+\makecell[l]{Qwen3-Emb-0.6B $\times$\\Qwen3-0.6B (cru)} & +0,072 & +0,049 & $-$0,024 & $-$0,038 & +0,072 & +0,056 & $-$0,010 & $-$0,027 \\
+\makecell[l]{Qwen3-Emb-4B $\times$\\Qwen3-4B (cru)} & +0,091 & +0,069 & +0,022 & +0,018 & +0,096 & +0,077 & +0,029 & 0,000 \\
+\makecell[l]{nomic-v1.5 $\times$\\nomic-v1} & +0,026 & +0,053 & +0,062 & +0,033 & +0,004 & +0,016 & +0,044 & +0,034 \\
+\makecell[l]{snowflake-m-v1.5 $\times$\\snowflake-m-v1} & $-$0,020 & $-$0,005 & $-$0,058 & $-$0,009 & +0,006 & +0,011 & +0,020 & +0,017 \\
+\bottomrule
+\end{tabular}

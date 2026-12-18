@@ -1,0 +1,72 @@
+[
+  {
+    "dataset": "multieurlex_pt",
+    "metric": "silhouette",
+    "rho": -0.3834036804078931,
+    "p_value": 1.2801770734915656e-06,
+    "n": 150
+  },
+  {
+    "dataset": "multieurlex_pt",
+    "metric": "coherence_c_v",
+    "rho": 0.6613615489069697,
+    "p_value": 3.2123251394383464e-20,
+    "n": 150
+  },
+  {
+    "dataset": "multieurlex_pt",
+    "metric": "coherence_c_npmi",
+    "rho": 0.6697715562102751,
+    "p_value": 7.170556203650281e-21,
+    "n": 150
+  },
+  {
+    "dataset": "multieurlex_pt",
+    "metric": "topic_diversity",
+    "rho": 0.1472631158292273,
+    "p_value": 0.07212516828454009,
+    "n": 150
+  },
+  {
+    "dataset": "multieurlex_pt",
+    "metric": "homogeneity",
+    "rho": 0.8084297698423144,
+    "p_value": 6.91046321860628e-36,
+    "n": 150
+  },
+  {
+    "dataset": "reuters21578",
+    "metric": "silhouette",
+    "rho": -0.34299288260302724,
+    "p_value": 1.7334139773410745e-05,
+    "n": 150
+  },
+  {
+    "dataset": "reuters21578",
+    "metric": "coherence_c_v",
+    "rho": 0.008891096133105143,
+    "p_value": 0.9140080407576069,
+    "n": 150
+  },
+  {
+    "dataset": "reuters21578",
+    "metric": "coherence_c_npmi",
+    "rho": -0.08668373284079463,
+    "p_value": 0.2915350258418851,
+    "n": 150
+  },
+  {
+    "dataset": "reuters21578",
+    "metric": "topic_diversity",
+    "rho": 0.42087167384570257,
+    "p_value": 8.19916219855996e-08,
+    "n": 150
+  },
+  {
+    "dataset": "reuters21578",
+    "metric": "homogeneity",
+    "rho": 0.9197910953627779,
+    "p_value": 5.310388747912266e-62,
+    "n": 150
+  }
+]

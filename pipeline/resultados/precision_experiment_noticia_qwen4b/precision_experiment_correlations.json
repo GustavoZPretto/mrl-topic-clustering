@@ -1,0 +1,37 @@
+[
+  {
+    "dataset": "recognasumm_train",
+    "metric": "silhouette",
+    "rho": -0.9300185194985772,
+    "p_value": 3.2168707356566177e-66,
+    "n": 150
+  },
+  {
+    "dataset": "recognasumm_train",
+    "metric": "coherence_c_v",
+    "rho": 0.4740250726634253,
+    "p_value": 8.944772498973903e-10,
+    "n": 150
+  },
+  {
+    "dataset": "recognasumm_train",
+    "metric": "coherence_c_npmi",
+    "rho": 0.4903105529075379,
+    "p_value": 1.905405180867279e-10,
+    "n": 150
+  },
+  {
+    "dataset": "recognasumm_train",
+    "metric": "topic_diversity",
+    "rho": 0.0023698578221477236,
+    "p_value": 0.9770384996325342,
+    "n": 150
+  },
+  {
+    "dataset": "recognasumm_train",
+    "metric": "homogeneity",
+    "rho": 0.3756351143395855,
+    "p_value": 2.1720100538551683e-06,
+    "n": 150
+  }
+]

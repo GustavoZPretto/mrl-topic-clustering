@@ -1,0 +1,12 @@
+\begin{tabular}{lcccc}
+\toprule
+ & \multicolumn{2}{c}{$k$ por silhueta} & \multicolumn{2}{c}{$k = 10$} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Par & resumo & notícia & resumo & notícia \\
+\midrule
+Qwen3-Emb-0.6B $\times$ Qwen3-0.6B (cru) & +0,062 & +0,009 & +0,072 & +0,059 \\
+Qwen3-Emb-4B $\times$ Qwen3-4B (cru) & +0,137 & +0,134 & +0,124 & +0,144 \\
+nomic-v1.5 $\times$ nomic-v1 & +0,001 & +0,055 & +0,060 & +0,067 \\
+snowflake-m-v1.5 $\times$ snowflake-m-v1 & \textit{$-$0,042} & \textit{$-$0,059} & \textit{$-$0,005} & +0,005 \\
+\bottomrule
+\end{tabular}

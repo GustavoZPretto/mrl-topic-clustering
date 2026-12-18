@@ -1,0 +1,247 @@
+[
+  {
+    "dataset": "hatebr",
+    "metric": "silhouette",
+    "rho": -0.618997335238688,
+    "p_value": 5.698954111806663e-13,
+    "n": 110
+  },
+  {
+    "dataset": "hatebr",
+    "metric": "coherence_c_v",
+    "rho": 0.24806972335147073,
+    "p_value": 0.008974233430041766,
+    "n": 110
+  },
+  {
+    "dataset": "hatebr",
+    "metric": "coherence_c_npmi",
+    "rho": 0.3517338960658627,
+    "p_value": 0.0001645486463450552,
+    "n": 110
+  },
+  {
+    "dataset": "hatebr",
+    "metric": "topic_diversity",
+    "rho": 0.10837288481666622,
+    "p_value": 0.25975812631713513,
+    "n": 110
+  },
+  {
+    "dataset": "hatebr",
+    "metric": "homogeneity",
+    "rho": 0.3291903336153093,
+    "p_value": 0.00044551780839971467,
+    "n": 110
+  },
+  {
+    "dataset": "multieurlex_pt",
+    "metric": "silhouette",
+    "rho": -0.34974209536742024,
+    "p_value": 0.00018023561284536205,
+    "n": 110
+  },
+  {
+    "dataset": "multieurlex_pt",
+    "metric": "coherence_c_v",
+    "rho": 0.5412265716040482,
+    "p_value": 1.0300893426943746e-09,
+    "n": 110
+  },
+  {
+    "dataset": "multieurlex_pt",
+    "metric": "coherence_c_npmi",
+    "rho": 0.4634558079694083,
+    "p_value": 3.4197831912823193e-07,
+    "n": 110
+  },
+  {
+    "dataset": "multieurlex_pt",
+    "metric": "topic_diversity",
+    "rho": -0.21574525312834408,
+    "p_value": 0.023596588996768815,
+    "n": 110
+  },
+  {
+    "dataset": "multieurlex_pt",
+    "metric": "homogeneity",
+    "rho": 0.16912198657684208,
+    "p_value": 0.07735389781413926,
+    "n": 110
+  },
+  {
+    "dataset": "offcombr2",
+    "metric": "silhouette",
+    "rho": -0.7081756846916802,
+    "p_value": 5.053094140901228e-18,
+    "n": 110
+  },
+  {
+    "dataset": "offcombr2",
+    "metric": "coherence_c_v",
+    "rho": 0.4692501372739682,
+    "p_value": 2.328212389068123e-07,
+    "n": 110
+  },
+  {
+    "dataset": "offcombr2",
+    "metric": "coherence_c_npmi",
+    "rho": 0.5175965724088898,
+    "p_value": 7.024813852927484e-09,
+    "n": 110
+  },
+  {
+    "dataset": "offcombr2",
+    "metric": "topic_diversity",
+    "rho": -0.37709699443827566,
+    "p_value": 4.890115637146102e-05,
+    "n": 110
+  },
+  {
+    "dataset": "offcombr2",
+    "metric": "homogeneity",
+    "rho": 0.3898497185224208,
+    "p_value": 2.554958622475094e-05,
+    "n": 110
+  },
+  {
+    "dataset": "offcombr3",
+    "metric": "silhouette",
+    "rho": -0.7080851482962965,
+    "p_value": 5.1243951918695554e-18,
+    "n": 110
+  },
+  {
+    "dataset": "offcombr3",
+    "metric": "coherence_c_v",
+    "rho": 0.2965066948817761,
+    "p_value": 0.001659106141564619,
+    "n": 110
+  },
+  {
+    "dataset": "offcombr3",
+    "metric": "coherence_c_npmi",
+    "rho": 0.33824397315368415,
+    "p_value": 0.0003013457252149371,
+    "n": 110
+  },
+  {
+    "dataset": "offcombr3",
+    "metric": "topic_diversity",
+    "rho": -0.10350919771506183,
+    "p_value": 0.28187998754519855,
+    "n": 110
+  },
+  {
+    "dataset": "offcombr3",
+    "metric": "homogeneity",
+    "rho": 0.32629316896302935,
+    "p_value": 0.0005036296103569953,
+    "n": 110
+  },
+  {
+    "dataset": "recognasumm_train",
+    "metric": "silhouette",
+    "rho": -0.8010660263554062,
+    "p_value": 8.077200254712018e-26,
+    "n": 110
+  },
+  {
+    "dataset": "recognasumm_train",
+    "metric": "coherence_c_v",
+    "rho": 0.42126584772058145,
+    "p_value": 4.584542582788589e-06,
+    "n": 110
+  },
+  {
+    "dataset": "recognasumm_train",
+    "metric": "coherence_c_npmi",
+    "rho": 0.5335309779964296,
+    "p_value": 1.9564702888273774e-09,
+    "n": 110
+  },
+  {
+    "dataset": "recognasumm_train",
+    "metric": "topic_diversity",
+    "rho": 0.4117596167705898,
+    "p_value": 7.853129214303829e-06,
+    "n": 110
+  },
+  {
+    "dataset": "recognasumm_train",
+    "metric": "homogeneity",
+    "rho": 0.7600530392465682,
+    "p_value": 6.097511894500426e-22,
+    "n": 110
+  },
+  {
+    "dataset": "reddit_toxicity",
+    "metric": "silhouette",
+    "rho": -0.6155569522141057,
+    "p_value": 8.299179630129214e-13,
+    "n": 110
+  },
+  {
+    "dataset": "reddit_toxicity",
+    "metric": "coherence_c_v",
+    "rho": 0.2840126723188189,
+    "p_value": 0.002639281552773141,
+    "n": 110
+  },
+  {
+    "dataset": "reddit_toxicity",
+    "metric": "coherence_c_npmi",
+    "rho": 0.24263753962844584,
+    "p_value": 0.010648711217547678,
+    "n": 110
+  },
+  {
+    "dataset": "reddit_toxicity",
+    "metric": "topic_diversity",
+    "rho": -0.17764623722888523,
+    "p_value": 0.0633563620135326,
+    "n": 110
+  },
+  {
+    "dataset": "reddit_toxicity",
+    "metric": "homogeneity",
+    "rho": 0.04400068815650174,
+    "p_value": 0.6480789791267195,
+    "n": 110
+  },
+  {
+    "dataset": "reuters21578",
+    "metric": "silhouette",
+    "rho": -0.19320466774891917,
+    "p_value": 0.043145781698607846,
+    "n": 110
+  },
+  {
+    "dataset": "reuters21578",
+    "metric": "coherence_c_v",
+    "rho": 0.6119354963987557,
+    "p_value": 1.226693898866756e-12,
+    "n": 110
+  },
+  {
+    "dataset": "reuters21578",
+    "metric": "coherence_c_npmi",
+    "rho": 0.5527246938177843,
+    "p_value": 3.830893154813883e-10,
+    "n": 110
+  },
+  {
+    "dataset": "reuters21578",
+    "metric": "topic_diversity",
+    "rho": -0.1176333427098709,
+    "p_value": 0.2209863485844674,
+    "n": 110
+  },
+  {
+    "dataset": "reuters21578",
+    "metric": "homogeneity",
+    "rho": 0.8667954494040075,
+    "p_value": 2.0335834305562875e-34,
+    "n": 110
+  }
+]

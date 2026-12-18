@@ -1,0 +1,5 @@
+Par,$\Delta_{64}$ médio,Conjuntos positivos,Signif. positivos,Signif. negativos
+Qwen3-Emb-0.6B × Qwen3-0.6B (cru),0.022603163688980486,6,2,1
+Qwen3-Emb-4B × Qwen3-4B (cru),0.04346886877721599,7,3,0
+nomic-v1.5 × nomic-v1,0.02300309735523146,6,3,0
+snowflake-m-v1.5 × snowflake-m-v1,-0.028984128539863898,1,0,4

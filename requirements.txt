@@ -1,0 +1,17 @@
+# Versões do ambiente em que os experimentos foram executados (Python 3.12).
+# O PyTorch não está listado: instale a build adequada ao hardware (CPU, CUDA ou ROCm), conforme pytorch.org.
+# Os experimentos usaram torch 2.12.1 com ROCm 7.2.
+transformers==5.12.1
+huggingface_hub==1.20.1
+accelerate==1.14.0
+einops==0.8.2
+numpy==2.4.6
+pandas==3.0.3
+scipy==1.17.0
+scikit-learn==1.8.0
+joblib==1.5.3
+threadpoolctl==3.6.0
+hdbscan==0.8.44
+gensim==4.4.0
+nltk==3.9.4
+matplotlib==3.10.8

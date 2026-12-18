@@ -1,0 +1,97 @@
+config,dataset,mrl_model,baseline,metric,delta64,p_value,p_value_bh
+fixedk10all,hatebr,Qwen3-Emb-0.6B,Qwen3-0.6B (raw),homogeneity,0.03384587008891572,0.130859375,0.28551136363636365
+fixedk10all,hatebr,Qwen3-Emb-0.6B,Qwen3-0.6B (raw),homogeneity_account,0.0033698069766906215,0.556640625,0.7526408450704225
+fixedk10all,hatebr,Qwen3-Emb-4B,Qwen3-4B (raw),homogeneity,0.0763722349786313,0.00390625,0.025
+fixedk10all,hatebr,Qwen3-Emb-4B,Qwen3-4B (raw),homogeneity_account,0.01072515589415694,0.232421875,0.42908653846153844
+fixedk10all,hatebr,nomic-v1.5,nomic-v1,homogeneity,0.01555146897833192,0.16015625,0.3342391304347826
+fixedk10all,hatebr,nomic-v1.5,nomic-v1,homogeneity_account,-0.006341217914869546,0.375,0.5901639344262295
+fixedk10all,hatebr,snowflake-m-v1.5,snowflake-m-v1,homogeneity,-0.0037683150022519915,0.625,0.7692307692307693
+fixedk10all,hatebr,snowflake-m-v1.5,snowflake-m-v1,homogeneity_account,-0.00012746285876623283,0.845703125,0.9225852272727273
+fixedk10all,multieurlex_pt,Qwen3-Emb-0.6B,Qwen3-0.6B (raw),homogeneity,0.07151466941235224,0.001953125,0.014423076923076924
+fixedk10all,multieurlex_pt,Qwen3-Emb-0.6B,Qwen3-0.6B (raw),purity_multilabel,0.055999999999999994,0.001953125,0.014423076923076924
+fixedk10all,multieurlex_pt,Qwen3-Emb-0.6B,Qwen3-0.6B (raw),purity_primary,0.031333333333333324,0.015625,0.06521739130434782
+fixedk10all,multieurlex_pt,Qwen3-Emb-0.6B,Qwen3-0.6B (raw),homogeneity_single_label,0.12040567199899292,0.625,0.7692307692307693
+fixedk10all,multieurlex_pt,Qwen3-Emb-4B,Qwen3-4B (raw),homogeneity,0.0963439081049801,0.001953125,0.014423076923076924
+fixedk10all,multieurlex_pt,Qwen3-Emb-4B,Qwen3-4B (raw),purity_multilabel,0.07666666666666667,0.001953125,0.014423076923076924
+fixedk10all,multieurlex_pt,Qwen3-Emb-4B,Qwen3-4B (raw),purity_primary,0.02799999999999998,0.013671875,0.05965909090909091
+fixedk10all,multieurlex_pt,Qwen3-Emb-4B,Qwen3-4B (raw),homogeneity_single_label,0.20712907970345712,0.3125,0.524364406779661
+fixedk10all,multieurlex_pt,nomic-v1.5,nomic-v1,homogeneity,0.0042460072636202,0.625,0.7692307692307693
+fixedk10all,multieurlex_pt,nomic-v1.5,nomic-v1,purity_multilabel,0.01566666666666665,0.11328125,0.28551136363636365
+fixedk10all,multieurlex_pt,nomic-v1.5,nomic-v1,purity_primary,0.00933333333333337,0.419921875,0.6184701492537313
+fixedk10all,multieurlex_pt,nomic-v1.5,nomic-v1,homogeneity_single_label,-0.02537798246364279,0.875,0.9333333333333333
+fixedk10all,multieurlex_pt,snowflake-m-v1.5,snowflake-m-v1,homogeneity,0.0063972956842686555,1.0,1.0
+fixedk10all,multieurlex_pt,snowflake-m-v1.5,snowflake-m-v1,purity_multilabel,0.01100000000000002,0.80078125,0.9225852272727273
+fixedk10all,multieurlex_pt,snowflake-m-v1.5,snowflake-m-v1,purity_primary,-0.0070000000000000175,0.603515625,0.7692307692307693
+fixedk10all,multieurlex_pt,snowflake-m-v1.5,snowflake-m-v1,homogeneity_single_label,0.22012074110397767,0.1875,0.3788265306122449
+fixedk10all,reddit_toxicity,Qwen3-Emb-0.6B,Qwen3-0.6B (raw),homogeneity,0.01767571141486436,0.130859375,0.28551136363636365
+fixedk10all,reddit_toxicity,Qwen3-Emb-0.6B,Qwen3-0.6B (raw),homogeneity_no_uncertain,0.01742842178981106,0.16015625,0.3342391304347826
+fixedk10all,reddit_toxicity,Qwen3-Emb-4B,Qwen3-4B (raw),homogeneity,0.009652496589967741,0.322265625,0.524364406779661
+fixedk10all,reddit_toxicity,Qwen3-Emb-4B,Qwen3-4B (raw),homogeneity_no_uncertain,0.017650810126081197,0.275390625,0.4720982142857143
+fixedk10all,reddit_toxicity,nomic-v1.5,nomic-v1,homogeneity,0.0005361307079268865,0.4921875,0.6948529411764706
+fixedk10all,reddit_toxicity,nomic-v1.5,nomic-v1,homogeneity_no_uncertain,0.0043519098493909145,0.845703125,0.9225852272727273
+fixedk10all,reddit_toxicity,snowflake-m-v1.5,snowflake-m-v1,homogeneity,0.017735493526293784,0.431640625,0.6184701492537313
+fixedk10all,reddit_toxicity,snowflake-m-v1.5,snowflake-m-v1,homogeneity_no_uncertain,0.02080379963086771,0.556640625,0.7526408450704225
+fixedk10all,reuters21578,Qwen3-Emb-0.6B,Qwen3-0.6B (raw),homogeneity,-0.010164135976370541,0.625,0.7692307692307693
+fixedk10all,reuters21578,Qwen3-Emb-0.6B,Qwen3-0.6B (raw),purity_multilabel,-0.02733333333333332,0.24609375,0.4375
+fixedk10all,reuters21578,Qwen3-Emb-0.6B,Qwen3-0.6B (raw),purity_primary,-0.0273333333333333,0.22265625,0.4275
+fixedk10all,reuters21578,Qwen3-Emb-0.6B,Qwen3-0.6B (raw),homogeneity_single_label,-0.042105868346055036,0.130859375,0.28551136363636365
+fixedk10all,reuters21578,Qwen3-Emb-4B,Qwen3-4B (raw),homogeneity,0.02947352453379032,0.048828125,0.15120967741935484
+fixedk10all,reuters21578,Qwen3-Emb-4B,Qwen3-4B (raw),purity_multilabel,-0.00033333333333335213,0.921875,0.9619565217391305
+fixedk10all,reuters21578,Qwen3-Emb-4B,Qwen3-4B (raw),purity_primary,0.0003333333333333299,1.0,1.0
+fixedk10all,reuters21578,Qwen3-Emb-4B,Qwen3-4B (raw),homogeneity_single_label,0.004526111552668255,0.431640625,0.6184701492537313
+fixedk10all,reuters21578,nomic-v1.5,nomic-v1,homogeneity,0.04427583386705861,0.048828125,0.15120967741935484
+fixedk10all,reuters21578,nomic-v1.5,nomic-v1,purity_multilabel,0.03366666666666664,0.130859375,0.28551136363636365
+fixedk10all,reuters21578,nomic-v1.5,nomic-v1,purity_primary,0.03400000000000001,0.083984375,0.22395833333333334
+fixedk10all,reuters21578,nomic-v1.5,nomic-v1,homogeneity_single_label,0.02635104113908473,0.232421875,0.42908653846153844
+fixedk10all,reuters21578,snowflake-m-v1.5,snowflake-m-v1,homogeneity,0.0204460558875982,0.193359375,0.3788265306122449
+fixedk10all,reuters21578,snowflake-m-v1.5,snowflake-m-v1,purity_multilabel,0.017000000000000015,0.2421875,0.4375
+fixedk10all,reuters21578,snowflake-m-v1.5,snowflake-m-v1,purity_primary,0.019000000000000038,0.09765625,0.2533783783783784
+fixedk10all,reuters21578,snowflake-m-v1.5,snowflake-m-v1,homogeneity_single_label,0.021765497365371506,0.083984375,0.22395833333333334
+renorm,hatebr,Qwen3-Emb-0.6B,Qwen3-0.6B (raw),homogeneity,0.027626218029269362,0.02734375,0.105
+renorm,hatebr,Qwen3-Emb-0.6B,Qwen3-0.6B (raw),homogeneity_account,0.0030722731200292642,0.130859375,0.28551136363636365
+renorm,hatebr,Qwen3-Emb-4B,Qwen3-4B (raw),homogeneity,0.008461928374958906,0.083984375,0.22395833333333334
+renorm,hatebr,Qwen3-Emb-4B,Qwen3-4B (raw),homogeneity_account,0.004682856347336487,0.048828125,0.15120967741935484
+renorm,hatebr,nomic-v1.5,nomic-v1,homogeneity,-0.003942136864263488,0.275390625,0.4720982142857143
+renorm,hatebr,nomic-v1.5,nomic-v1,homogeneity_account,-0.0028533028832285925,0.048828125,0.15120967741935484
+renorm,hatebr,snowflake-m-v1.5,snowflake-m-v1,homogeneity,0.0005246944815109932,0.6953125,0.834375
+renorm,hatebr,snowflake-m-v1.5,snowflake-m-v1,homogeneity_account,-6.949551195579622e-05,1.0,1.0
+renorm,multieurlex_pt,Qwen3-Emb-0.6B,Qwen3-0.6B (raw),homogeneity,0.07205739997683905,0.001953125,0.014423076923076924
+renorm,multieurlex_pt,Qwen3-Emb-0.6B,Qwen3-0.6B (raw),purity_multilabel,0.04933333333333334,0.00390625,0.025
+renorm,multieurlex_pt,Qwen3-Emb-0.6B,Qwen3-0.6B (raw),purity_primary,0.03366666666666668,0.001953125,0.014423076923076924
+renorm,multieurlex_pt,Qwen3-Emb-0.6B,Qwen3-0.6B (raw),homogeneity_single_label,0.16079876652002678,0.625,0.7692307692307693
+renorm,multieurlex_pt,Qwen3-Emb-4B,Qwen3-4B (raw),homogeneity,0.09122093195886376,0.001953125,0.014423076923076924
+renorm,multieurlex_pt,Qwen3-Emb-4B,Qwen3-4B (raw),purity_multilabel,0.06900000000000002,0.001953125,0.014423076923076924
+renorm,multieurlex_pt,Qwen3-Emb-4B,Qwen3-4B (raw),purity_primary,0.028666666666666674,0.009765625,0.049342105263157895
+renorm,multieurlex_pt,Qwen3-Emb-4B,Qwen3-4B (raw),homogeneity_single_label,-0.049510238870733164,0.5,0.6956521739130435
+renorm,multieurlex_pt,nomic-v1.5,nomic-v1,homogeneity,0.026365629177411982,0.001953125,0.014423076923076924
+renorm,multieurlex_pt,nomic-v1.5,nomic-v1,purity_multilabel,0.052666666666666674,0.001953125,0.014423076923076924
+renorm,multieurlex_pt,nomic-v1.5,nomic-v1,purity_primary,0.005333333333333301,0.904296875,0.9539835164835165
+renorm,multieurlex_pt,nomic-v1.5,nomic-v1,homogeneity_single_label,-0.20166505501048773,0.625,0.7692307692307693
+renorm,multieurlex_pt,snowflake-m-v1.5,snowflake-m-v1,homogeneity,-0.019961754192132093,0.064453125,0.1875
+renorm,multieurlex_pt,snowflake-m-v1.5,snowflake-m-v1,purity_multilabel,-0.0050000000000000044,0.845703125,0.9225852272727273
+renorm,multieurlex_pt,snowflake-m-v1.5,snowflake-m-v1,purity_primary,-0.004000000000000015,0.83984375,0.9225852272727273
+renorm,multieurlex_pt,snowflake-m-v1.5,snowflake-m-v1,homogeneity_single_label,-0.07349469742929832,0.875,0.9333333333333333
+renorm,reddit_toxicity,Qwen3-Emb-0.6B,Qwen3-0.6B (raw),homogeneity,0.0036890084620537786,0.6953125,0.834375
+renorm,reddit_toxicity,Qwen3-Emb-0.6B,Qwen3-0.6B (raw),homogeneity_no_uncertain,0.0025707848884690093,0.76953125,0.9009146341463414
+renorm,reddit_toxicity,Qwen3-Emb-4B,Qwen3-4B (raw),homogeneity,0.0015104079355774118,0.845703125,0.9225852272727273
+renorm,reddit_toxicity,Qwen3-Emb-4B,Qwen3-4B (raw),homogeneity_no_uncertain,-0.0001491242711091018,1.0,1.0
+renorm,reddit_toxicity,nomic-v1.5,nomic-v1,homogeneity,0.007924590719235214,0.431640625,0.6184701492537313
+renorm,reddit_toxicity,nomic-v1.5,nomic-v1,homogeneity_no_uncertain,-0.006266117510137792,0.375,0.5901639344262295
+renorm,reddit_toxicity,snowflake-m-v1.5,snowflake-m-v1,homogeneity,-0.012217229791167893,0.130859375,0.28551136363636365
+renorm,reddit_toxicity,snowflake-m-v1.5,snowflake-m-v1,homogeneity_no_uncertain,-0.010596607064447008,0.193359375,0.3788265306122449
+renorm,reuters21578,Qwen3-Emb-0.6B,Qwen3-0.6B (raw),homogeneity,-0.023670003569890373,0.005859375,0.03515625
+renorm,reuters21578,Qwen3-Emb-0.6B,Qwen3-0.6B (raw),purity_multilabel,-0.037666666666666654,0.001953125,0.014423076923076924
+renorm,reuters21578,Qwen3-Emb-0.6B,Qwen3-0.6B (raw),purity_primary,-0.037666666666666654,0.001953125,0.014423076923076924
+renorm,reuters21578,Qwen3-Emb-0.6B,Qwen3-0.6B (raw),homogeneity_single_label,-0.0414194917770892,0.001953125,0.014423076923076924
+renorm,reuters21578,Qwen3-Emb-4B,Qwen3-4B (raw),homogeneity,0.02230681808803776,0.322265625,0.524364406779661
+renorm,reuters21578,Qwen3-Emb-4B,Qwen3-4B (raw),purity_multilabel,0.01766666666666668,0.048828125,0.15120967741935484
+renorm,reuters21578,Qwen3-Emb-4B,Qwen3-4B (raw),purity_primary,0.01766666666666671,0.046875,0.15120967741935484
+renorm,reuters21578,Qwen3-Emb-4B,Qwen3-4B (raw),homogeneity_single_label,0.004495418522187292,0.76953125,0.9009146341463414
+renorm,reuters21578,nomic-v1.5,nomic-v1,homogeneity,0.06205589240150531,0.009765625,0.049342105263157895
+renorm,reuters21578,nomic-v1.5,nomic-v1,purity_multilabel,0.03333333333333335,0.021484375,0.0859375
+renorm,reuters21578,nomic-v1.5,nomic-v1,purity_primary,0.031000000000000028,0.013671875,0.05965909090909091
+renorm,reuters21578,nomic-v1.5,nomic-v1,homogeneity_single_label,0.038917062933132615,0.064453125,0.1875
+renorm,reuters21578,snowflake-m-v1.5,snowflake-m-v1,homogeneity,-0.05769037066553673,0.009765625,0.049342105263157895
+renorm,reuters21578,snowflake-m-v1.5,snowflake-m-v1,purity_multilabel,-0.009000000000000018,0.431640625,0.6184701492537313
+renorm,reuters21578,snowflake-m-v1.5,snowflake-m-v1,purity_primary,-0.009666666666666667,0.431640625,0.6184701492537313
+renorm,reuters21578,snowflake-m-v1.5,snowflake-m-v1,homogeneity_single_label,-0.05907322524347116,0.013671875,0.05965909090909091

@@ -1,0 +1,28 @@
+\begin{tabular}{lcccccccc}
+\toprule
+ & \multicolumn{2}{c}{HateBR} & \multicolumn{2}{c}{MultiEURLEX} & \multicolumn{2}{c}{Reuters-21578} & \multicolumn{2}{c}{Reddit-BR} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Modelo & ódio & perfil & primário & \makecell{pureza\\multirr.} & primário & \makecell{pureza\\multirr.} & todos & \makecell{sem\\incerto} \\
+\midrule
+Qwen3-Emb-0.6B & $-$0,03 & 0,14 & 0,37* & 0,35* & 0,80* & 0,23* & 0,01 & $-$0,10 \\
+Qwen3-Emb-4B & 0,03 & 0,01 & 0,21* & 0,38* & 0,39* & 0,37* & 0,01 & $-$0,03 \\
+jina-v3 & 0,42* & 0,27* & $-$0,72* & $-$0,77* & 0,38* & 0,11 & 0,11 & 0,10 \\
+nomic-v1.5 & $-$0,11 & $-$0,12 & $-$0,22* & $-$0,41* & 0,56* & 0,43* & 0,05 & 0,04 \\
+granite-311m & 0,46* & 0,60* & 0,42* & 0,68* & 0,89* & $-$0,61* & 0,03 & 0,13 \\
+snowflake-m-v1.5 & 0,02 & 0,13 & 0,45* & 0,52* & 0,76* & 0,56* & 0,32* & 0,34* \\
+mxbai-large & 0,55* & 0,50* & 0,40* & 0,61* & 0,81* & 0,80* & 0,22* & $-$0,01 \\
+\midrule
+Qwen3-0.6B (cru) & 0,29* & 0,11 & 0,73* & 0,74* & 0,27* & 0,17 & 0,01 & 0,12 \\
+Qwen3-4B (cru) & 0,10 & 0,13 & 0,78* & 0,88* & 0,61* & 0,35* & 0,17 & 0,20* \\
+bge-m3 & 0,72* & 0,49* & 0,63* & 0,77* & 0,84* & 0,85* & 0,28* & $-$0,08 \\
+multilingual-e5-large & $-$0,61* & $-$0,51* & 0,60* & 0,81* & 0,92* & 0,89* & 0,17 & $-$0,10 \\
+multilingual-e5-base & $-$0,09 & $-$0,08 & 0,75* & 0,80* & 0,81* & 0,70* & 0,15 & $-$0,01 \\
+nomic-v1 & $-$0,18 & $-$0,08 & 0,49* & 0,59* & 0,76* & 0,68* & 0,14 & $-$0,19 \\
+snowflake-m-v1 & 0,16 & 0,03 & 0,36* & 0,56* & 0,85* & 0,72* & $-$0,07 & 0,03 \\
+bge-large-en-v1.5 & 0,53* & 0,38* & $-$0,34* & $-$0,20* & 0,83* & 0,77* & 0,22* & $-$0,17 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize\raggedright
+$\rho$: correlação de Spearman entre dimensão e métrica ($k$ por silhueta); * $p < 0{,}05$ após correção de Benjamini e Hochberg sobre todos os testes desta análise. Homogeneidade mediana dos quinze modelos na dimensão nativa: HateBR, ódio 0,012 e perfil 0,010; Reddit-BR, todos 0,024 e sem incerto 0,013.
+\end{minipage}

@@ -1,0 +1,115 @@
+\begin{table}
+\caption{Estabilidade do $k$ escolhido por silhueta nas 10 amostras experimentais.}
+\label{tab:tab_estabilidade_k}
+\begin{tabular}{llrrrrrrr}
+\toprule
+Modelo & Conjunto & k ref. & k moda & iguais & a ±1 & k mín. & k máx. & perda de silhueta (mediana) \\
+\midrule
+Qwen3-0.6B (cru) & HateBR & 2 & 2 & 9 & 9 & 2 & 4 & 0.000 \\
+Qwen3-0.6B (cru) & MultiEURLEX-pt & 3 & 3 & 6 & 10 & 2 & 4 & 0.000 \\
+Qwen3-0.6B (cru) & OffComBR-2 & 2 & 2 & 10 & 10 & 2 & 2 & 0.000 \\
+Qwen3-0.6B (cru) & OffComBR-3 & 2 & 2 & 10 & 10 & 2 & 2 & 0.000 \\
+Qwen3-0.6B (cru) & RecognaSumm & 9 & 2 & 0 & 0 & 2 & 6 & 0.032 \\
+Qwen3-0.6B (cru) & Reddit-BR & 2 & 2 & 10 & 10 & 2 & 2 & 0.000 \\
+Qwen3-0.6B (cru) & Reuters-21578 & 3 & 3 & 7 & 10 & 2 & 3 & 0.000 \\
+Qwen3-4B (cru) & HateBR & 2 & 2 & 9 & 9 & 2 & 4 & 0.000 \\
+Qwen3-4B (cru) & MultiEURLEX-pt & 28 & 26 & 0 & 3 & 9 & 30 & 0.014 \\
+Qwen3-4B (cru) & OffComBR-2 & 2 & 2 & 10 & 10 & 2 & 2 & 0.000 \\
+Qwen3-4B (cru) & OffComBR-3 & 2 & 2 & 10 & 10 & 2 & 2 & 0.000 \\
+Qwen3-4B (cru) & RecognaSumm & 8 & 2 & 0 & 1 & 2 & 7 & 0.034 \\
+Qwen3-4B (cru) & Reddit-BR & 2 & 2 & 9 & 10 & 2 & 3 & 0.000 \\
+Qwen3-4B (cru) & Reuters-21578 & 3 & 2 & 5 & 10 & 2 & 3 & 0.001 \\
+Qwen3-Emb-0.6B & HateBR & 2 & 2 & 10 & 10 & 2 & 2 & 0.000 \\
+Qwen3-Emb-0.6B & MultiEURLEX-pt & 28 & 28 & 3 & 4 & 24 & 30 & 0.006 \\
+Qwen3-Emb-0.6B & OffComBR-2 & 2 & 2 & 9 & 9 & 2 & 4 & 0.000 \\
+Qwen3-Emb-0.6B & OffComBR-3 & 2 & 2 & 7 & 10 & 2 & 3 & 0.000 \\
+Qwen3-Emb-0.6B & RecognaSumm & 5 & 5 & 4 & 7 & 2 & 19 & 0.004 \\
+Qwen3-Emb-0.6B & Reddit-BR & 2 & 4 & 1 & 3 & 2 & 9 & 0.006 \\
+Qwen3-Emb-0.6B & Reuters-21578 & 2 & 2 & 6 & 6 & 2 & 8 & 0.000 \\
+Qwen3-Emb-4B & HateBR & 2 & 2 & 10 & 10 & 2 & 2 & 0.000 \\
+Qwen3-Emb-4B & MultiEURLEX-pt & 29 & 28 & 3 & 7 & 22 & 30 & 0.001 \\
+Qwen3-Emb-4B & OffComBR-2 & 2 & 2 & 5 & 8 & 2 & 6 & 0.000 \\
+Qwen3-Emb-4B & OffComBR-3 & 6 & 2 & 1 & 1 & 2 & 6 & 0.054 \\
+Qwen3-Emb-4B & RecognaSumm & 7 & 5 & 0 & 3 & 2 & 8 & 0.015 \\
+Qwen3-Emb-4B & Reddit-BR & 2 & 2 & 8 & 10 & 2 & 3 & 0.000 \\
+Qwen3-Emb-4B & Reuters-21578 & 4 & 6 & 1 & 3 & 3 & 9 & 0.007 \\
+bge-large-en-v1.5 & HateBR & 23 & 2 & 0 & 1 & 2 & 22 & 0.031 \\
+bge-large-en-v1.5 & MultiEURLEX-pt & 2 & 2 & 8 & 8 & 2 & 28 & 0.000 \\
+bge-large-en-v1.5 & OffComBR-2 & 2 & 2 & 6 & 8 & 2 & 8 & 0.000 \\
+bge-large-en-v1.5 & OffComBR-3 & 2 & 4 & 3 & 5 & 2 & 5 & 0.002 \\
+bge-large-en-v1.5 & RecognaSumm & 2 & 2 & 10 & 10 & 2 & 2 & 0.000 \\
+bge-large-en-v1.5 & Reddit-BR & 2 & 2 & 10 & 10 & 2 & 2 & 0.000 \\
+bge-large-en-v1.5 & Reuters-21578 & 4 & 4 & 6 & 8 & 3 & 7 & 0.000 \\
+bge-m3 & HateBR & 2 & 2 & 10 & 10 & 2 & 2 & 0.000 \\
+bge-m3 & MultiEURLEX-pt & 26 & 29 & 0 & 2 & 19 & 30 & 0.011 \\
+bge-m3 & OffComBR-2 & 2 & 2 & 9 & 9 & 2 & 5 & 0.000 \\
+bge-m3 & OffComBR-3 & 4 & 2 & 1 & 5 & 2 & 4 & 0.005 \\
+bge-m3 & RecognaSumm & 4 & 2 & 3 & 4 & 2 & 27 & 0.002 \\
+bge-m3 & Reddit-BR & 2 & 2 & 9 & 10 & 2 & 3 & 0.000 \\
+bge-m3 & Reuters-21578 & 4 & 3 & 4 & 10 & 3 & 5 & 0.004 \\
+granite-311m & HateBR & 2 & 2 & 6 & 8 & 2 & 21 & 0.000 \\
+granite-311m & MultiEURLEX-pt & 29 & 27 & 3 & 5 & 23 & 30 & 0.010 \\
+granite-311m & OffComBR-2 & 2 & 2 & 8 & 10 & 2 & 3 & 0.000 \\
+granite-311m & OffComBR-3 & 3 & 2 & 2 & 10 & 2 & 3 & 0.004 \\
+granite-311m & RecognaSumm & 4 & 7 & 2 & 5 & 2 & 12 & 0.001 \\
+granite-311m & Reddit-BR & 2 & 2 & 9 & 9 & 2 & 5 & 0.000 \\
+granite-311m & Reuters-21578 & 2 & 2 & 10 & 10 & 2 & 2 & 0.000 \\
+jina-v3 & HateBR & 2 & 2 & 10 & 10 & 2 & 2 & 0.000 \\
+jina-v3 & MultiEURLEX-pt & 3 & 3 & 7 & 10 & 2 & 3 & 0.000 \\
+jina-v3 & OffComBR-2 & 2 & 3 & 4 & 9 & 2 & 4 & 0.001 \\
+jina-v3 & OffComBR-3 & 3 & 2 & 3 & 10 & 2 & 3 & 0.004 \\
+jina-v3 & RecognaSumm & 3 & 3 & 3 & 5 & 3 & 18 & 0.001 \\
+jina-v3 & Reddit-BR & 2 & 3 & 0 & 7 & 3 & 6 & 0.006 \\
+jina-v3 & Reuters-21578 & 2 & 2 & 10 & 10 & 2 & 2 & 0.000 \\
+multilingual-e5-base & HateBR & 3 & 2 & 4 & 10 & 2 & 4 & 0.012 \\
+multilingual-e5-base & MultiEURLEX-pt & 19 & 30 & 0 & 0 & 23 & 30 & 0.029 \\
+multilingual-e5-base & OffComBR-2 & 2 & 2 & 10 & 10 & 2 & 2 & 0.000 \\
+multilingual-e5-base & OffComBR-3 & 2 & 2 & 10 & 10 & 2 & 2 & 0.000 \\
+multilingual-e5-base & RecognaSumm & 3 & 2 & 1 & 10 & 2 & 3 & 0.016 \\
+multilingual-e5-base & Reddit-BR & 3 & 3 & 6 & 8 & 2 & 7 & 0.000 \\
+multilingual-e5-base & Reuters-21578 & 4 & 3 & 5 & 10 & 3 & 4 & 0.000 \\
+multilingual-e5-large & HateBR & 2 & 2 & 9 & 9 & 2 & 5 & 0.000 \\
+multilingual-e5-large & MultiEURLEX-pt & 24 & 29 & 0 & 1 & 19 & 30 & 0.018 \\
+multilingual-e5-large & OffComBR-2 & 2 & 2 & 10 & 10 & 2 & 2 & 0.000 \\
+multilingual-e5-large & OffComBR-3 & 2 & 2 & 10 & 10 & 2 & 2 & 0.000 \\
+multilingual-e5-large & RecognaSumm & 7 & 2 & 0 & 3 & 2 & 10 & 0.010 \\
+multilingual-e5-large & Reddit-BR & 2 & 2 & 9 & 10 & 2 & 3 & 0.000 \\
+multilingual-e5-large & Reuters-21578 & 7 & 3 & 1 & 2 & 3 & 8 & 0.011 \\
+mxbai-large & HateBR & 19 & 2 & 0 & 0 & 2 & 17 & 0.016 \\
+mxbai-large & MultiEURLEX-pt & 30 & 2 & 1 & 2 & 2 & 30 & 0.029 \\
+mxbai-large & OffComBR-2 & 3 & 2 & 3 & 9 & 2 & 5 & 0.002 \\
+mxbai-large & OffComBR-3 & 3 & 3 & 4 & 10 & 2 & 4 & 0.002 \\
+mxbai-large & RecognaSumm & 8 & 2 & 0 & 1 & 2 & 7 & 0.025 \\
+mxbai-large & Reddit-BR & 2 & 2 & 9 & 10 & 2 & 3 & 0.000 \\
+mxbai-large & Reuters-21578 & 5 & 4 & 1 & 6 & 2 & 8 & 0.013 \\
+nomic-v1 & HateBR & 2 & 2 & 10 & 10 & 2 & 2 & 0.000 \\
+nomic-v1 & MultiEURLEX-pt & 24 & 28 & 0 & 0 & 2 & 30 & 0.014 \\
+nomic-v1 & OffComBR-2 & 2 & 2 & 10 & 10 & 2 & 2 & 0.000 \\
+nomic-v1 & OffComBR-3 & 2 & 2 & 10 & 10 & 2 & 2 & 0.000 \\
+nomic-v1 & RecognaSumm & 2 & 2 & 10 & 10 & 2 & 2 & 0.000 \\
+nomic-v1 & Reddit-BR & 2 & 2 & 10 & 10 & 2 & 2 & 0.000 \\
+nomic-v1 & Reuters-21578 & 4 & 4 & 6 & 8 & 3 & 8 & 0.000 \\
+nomic-v1.5 & HateBR & 2 & 2 & 10 & 10 & 2 & 2 & 0.000 \\
+nomic-v1.5 & MultiEURLEX-pt & 2 & 2 & 8 & 8 & 2 & 27 & 0.000 \\
+nomic-v1.5 & OffComBR-2 & 2 & 2 & 10 & 10 & 2 & 2 & 0.000 \\
+nomic-v1.5 & OffComBR-3 & 2 & 2 & 10 & 10 & 2 & 2 & 0.000 \\
+nomic-v1.5 & RecognaSumm & 5 & 2 & 0 & 0 & 2 & 2 & 0.015 \\
+nomic-v1.5 & Reddit-BR & 2 & 2 & 10 & 10 & 2 & 2 & 0.000 \\
+nomic-v1.5 & Reuters-21578 & 5 & 2 & 2 & 6 & 2 & 6 & 0.022 \\
+snowflake-m-v1 & HateBR & 2 & 2 & 10 & 10 & 2 & 2 & 0.000 \\
+snowflake-m-v1 & MultiEURLEX-pt & 28 & 2 & 0 & 1 & 2 & 30 & 0.027 \\
+snowflake-m-v1 & OffComBR-2 & 2 & 2 & 10 & 10 & 2 & 2 & 0.000 \\
+snowflake-m-v1 & OffComBR-3 & 2 & 2 & 10 & 10 & 2 & 2 & 0.000 \\
+snowflake-m-v1 & RecognaSumm & 3 & 2 & 3 & 10 & 2 & 4 & 0.004 \\
+snowflake-m-v1 & Reddit-BR & 2 & 2 & 10 & 10 & 2 & 2 & 0.000 \\
+snowflake-m-v1 & Reuters-21578 & 3 & 3 & 8 & 10 & 3 & 4 & 0.000 \\
+snowflake-m-v1.5 & HateBR & 2 & 2 & 9 & 10 & 2 & 3 & 0.000 \\
+snowflake-m-v1.5 & MultiEURLEX-pt & 21 & 30 & 1 & 2 & 20 & 30 & 0.028 \\
+snowflake-m-v1.5 & OffComBR-2 & 2 & 2 & 8 & 9 & 2 & 4 & 0.000 \\
+snowflake-m-v1.5 & OffComBR-3 & 2 & 2 & 9 & 9 & 2 & 5 & 0.000 \\
+snowflake-m-v1.5 & RecognaSumm & 6 & 4 & 1 & 5 & 2 & 7 & 0.015 \\
+snowflake-m-v1.5 & Reddit-BR & 2 & 2 & 8 & 9 & 2 & 4 & 0.000 \\
+snowflake-m-v1.5 & Reuters-21578 & 3 & 3 & 9 & 10 & 2 & 3 & 0.000 \\
+\bottomrule
+\end{tabular}
+\end{table}

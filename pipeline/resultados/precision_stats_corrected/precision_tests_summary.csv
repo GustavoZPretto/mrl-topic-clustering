@@ -1,0 +1,301 @@
+model,test,metric,datasets,sig_pos/neg_raw,sig_pos/neg_bh_model,sig_pos/neg_bh_global
+Qwen3-0.6B (raw),spearman,coherence_c_npmi,7,2/0,1/0,2/0
+Qwen3-0.6B (raw),spearman,coherence_c_v,7,1/0,1/0,1/0
+Qwen3-0.6B (raw),spearman,homogeneity,7,4/0,4/0,4/0
+Qwen3-0.6B (raw),spearman,silhouette,7,0/7,0/7,0/7
+Qwen3-0.6B (raw),spearman,topic_diversity,7,2/0,2/0,2/0
+Qwen3-0.6B (raw),wilcoxon_two_sided,coherence_c_npmi,7,0/0,0/0,0/0
+Qwen3-0.6B (raw),wilcoxon_two_sided,coherence_c_v,7,0/0,0/0,0/0
+Qwen3-0.6B (raw),wilcoxon_two_sided,homogeneity,7,4/1,4/1,4/1
+Qwen3-0.6B (raw),wilcoxon_two_sided,silhouette,7,0/7,0/7,0/7
+Qwen3-0.6B (raw),wilcoxon_two_sided,topic_diversity,7,1/0,0/0,1/0
+Qwen3-0.6B (raw) (original),spearman,coherence_c_npmi,7,2/0,1/0,1/0
+Qwen3-0.6B (raw) (original),spearman,coherence_c_v,7,1/0,1/0,1/0
+Qwen3-0.6B (raw) (original),spearman,homogeneity,7,4/2,4/2,4/2
+Qwen3-0.6B (raw) (original),spearman,silhouette,7,0/7,0/6,0/6
+Qwen3-0.6B (raw) (original),spearman,topic_diversity,7,2/0,2/0,2/0
+Qwen3-0.6B (raw) (original),wilcoxon_two_sided,coherence_c_npmi,7,0/0,0/0,0/0
+Qwen3-0.6B (raw) (original),wilcoxon_two_sided,coherence_c_v,7,1/1,0/1,0/1
+Qwen3-0.6B (raw) (original),wilcoxon_two_sided,homogeneity,7,3/2,3/2,3/2
+Qwen3-0.6B (raw) (original),wilcoxon_two_sided,silhouette,7,0/5,0/5,0/5
+Qwen3-0.6B (raw) (original),wilcoxon_two_sided,topic_diversity,7,1/0,1/0,1/0
+Qwen3-4B (raw),spearman,coherence_c_npmi,7,2/1,2/0,2/0
+Qwen3-4B (raw),spearman,coherence_c_v,7,3/1,2/0,2/0
+Qwen3-4B (raw),spearman,homogeneity,7,4/0,3/0,3/0
+Qwen3-4B (raw),spearman,silhouette,7,0/7,0/7,0/7
+Qwen3-4B (raw),spearman,topic_diversity,7,1/0,1/0,1/0
+Qwen3-4B (raw),wilcoxon_two_sided,coherence_c_npmi,7,2/1,2/1,2/1
+Qwen3-4B (raw),wilcoxon_two_sided,coherence_c_v,7,2/1,2/1,2/1
+Qwen3-4B (raw),wilcoxon_two_sided,homogeneity,7,4/0,4/0,4/0
+Qwen3-4B (raw),wilcoxon_two_sided,silhouette,7,0/7,0/7,0/7
+Qwen3-4B (raw),wilcoxon_two_sided,topic_diversity,7,1/0,1/0,1/0
+Qwen3-4B (raw) (original),spearman,coherence_c_npmi,7,2/1,2/0,2/0
+Qwen3-4B (raw) (original),spearman,coherence_c_v,7,2/1,2/0,2/0
+Qwen3-4B (raw) (original),spearman,homogeneity,7,3/0,3/0,3/0
+Qwen3-4B (raw) (original),spearman,silhouette,7,0/6,0/6,0/6
+Qwen3-4B (raw) (original),spearman,topic_diversity,7,1/0,1/0,1/0
+Qwen3-4B (raw) (original),wilcoxon_two_sided,coherence_c_npmi,7,2/1,2/0,2/0
+Qwen3-4B (raw) (original),wilcoxon_two_sided,coherence_c_v,7,2/0,1/0,1/0
+Qwen3-4B (raw) (original),wilcoxon_two_sided,homogeneity,7,4/0,4/0,4/0
+Qwen3-4B (raw) (original),wilcoxon_two_sided,silhouette,7,1/6,1/6,1/6
+Qwen3-4B (raw) (original),wilcoxon_two_sided,topic_diversity,7,0/1,0/0,0/0
+Qwen3-Emb-0.6B,spearman,coherence_c_npmi,7,4/0,4/0,4/0
+Qwen3-Emb-0.6B,spearman,coherence_c_v,7,4/0,3/0,3/0
+Qwen3-Emb-0.6B,spearman,homogeneity,7,4/0,3/0,3/0
+Qwen3-Emb-0.6B,spearman,silhouette,7,0/6,0/6,0/6
+Qwen3-Emb-0.6B,spearman,topic_diversity,7,0/1,0/1,0/1
+Qwen3-Emb-0.6B,wilcoxon_two_sided,coherence_c_npmi,7,3/0,3/0,3/0
+Qwen3-Emb-0.6B,wilcoxon_two_sided,coherence_c_v,7,2/0,2/0,2/0
+Qwen3-Emb-0.6B,wilcoxon_two_sided,homogeneity,7,5/1,5/1,5/1
+Qwen3-Emb-0.6B,wilcoxon_two_sided,silhouette,7,0/6,0/6,0/6
+Qwen3-Emb-0.6B,wilcoxon_two_sided,topic_diversity,7,0/0,0/0,0/0
+Qwen3-Emb-0.6B (original),spearman,coherence_c_npmi,7,4/0,4/0,4/0
+Qwen3-Emb-0.6B (original),spearman,coherence_c_v,7,4/0,4/0,4/0
+Qwen3-Emb-0.6B (original),spearman,homogeneity,7,4/0,4/0,4/0
+Qwen3-Emb-0.6B (original),spearman,silhouette,7,0/6,0/6,0/6
+Qwen3-Emb-0.6B (original),spearman,topic_diversity,7,1/1,1/1,1/1
+Qwen3-Emb-0.6B (original),wilcoxon_two_sided,coherence_c_npmi,7,3/0,3/0,3/0
+Qwen3-Emb-0.6B (original),wilcoxon_two_sided,coherence_c_v,7,2/0,2/0,2/0
+Qwen3-Emb-0.6B (original),wilcoxon_two_sided,homogeneity,7,5/1,5/1,5/0
+Qwen3-Emb-0.6B (original),wilcoxon_two_sided,silhouette,7,0/6,0/6,0/6
+Qwen3-Emb-0.6B (original),wilcoxon_two_sided,topic_diversity,7,1/0,1/0,0/0
+Qwen3-Emb-4B,spearman,coherence_c_npmi,7,4/0,4/0,4/0
+Qwen3-Emb-4B,spearman,coherence_c_v,7,4/0,4/0,4/0
+Qwen3-Emb-4B,spearman,homogeneity,7,3/1,3/1,3/1
+Qwen3-Emb-4B,spearman,silhouette,7,0/6,0/6,0/6
+Qwen3-Emb-4B,spearman,topic_diversity,7,1/1,1/1,1/1
+Qwen3-Emb-4B,wilcoxon_two_sided,coherence_c_npmi,7,4/1,4/0,4/0
+Qwen3-Emb-4B,wilcoxon_two_sided,coherence_c_v,7,4/1,3/1,3/1
+Qwen3-Emb-4B,wilcoxon_two_sided,homogeneity,7,5/0,5/0,5/0
+Qwen3-Emb-4B,wilcoxon_two_sided,silhouette,7,0/7,0/7,0/7
+Qwen3-Emb-4B,wilcoxon_two_sided,topic_diversity,7,0/1,0/0,0/0
+Qwen3-Emb-4B (original),spearman,coherence_c_npmi,7,5/0,5/0,5/0
+Qwen3-Emb-4B (original),spearman,coherence_c_v,7,5/0,5/0,5/0
+Qwen3-Emb-4B (original),spearman,homogeneity,7,3/1,3/1,3/1
+Qwen3-Emb-4B (original),spearman,silhouette,7,0/6,0/6,0/6
+Qwen3-Emb-4B (original),spearman,topic_diversity,7,0/1,0/1,0/1
+Qwen3-Emb-4B (original),wilcoxon_two_sided,coherence_c_npmi,7,4/0,4/0,4/0
+Qwen3-Emb-4B (original),wilcoxon_two_sided,coherence_c_v,7,3/0,3/0,3/0
+Qwen3-Emb-4B (original),wilcoxon_two_sided,homogeneity,7,5/0,5/0,5/0
+Qwen3-Emb-4B (original),wilcoxon_two_sided,silhouette,7,0/6,0/6,0/6
+Qwen3-Emb-4B (original),wilcoxon_two_sided,topic_diversity,7,0/0,0/0,0/0
+bge-large-en-v1.5,spearman,coherence_c_npmi,7,5/0,5/0,5/0
+bge-large-en-v1.5,spearman,coherence_c_v,7,4/0,4/0,4/0
+bge-large-en-v1.5,spearman,homogeneity,7,5/1,5/1,5/1
+bge-large-en-v1.5,spearman,silhouette,7,1/3,1/3,1/3
+bge-large-en-v1.5,spearman,topic_diversity,7,1/0,1/0,1/0
+bge-large-en-v1.5,wilcoxon_two_sided,coherence_c_npmi,7,4/0,3/0,3/0
+bge-large-en-v1.5,wilcoxon_two_sided,coherence_c_v,7,1/0,1/0,1/0
+bge-large-en-v1.5,wilcoxon_two_sided,homogeneity,7,6/1,6/0,6/0
+bge-large-en-v1.5,wilcoxon_two_sided,silhouette,7,0/6,0/6,0/6
+bge-large-en-v1.5,wilcoxon_two_sided,topic_diversity,7,1/0,1/0,1/0
+bge-large-en-v1.5 (original),spearman,coherence_c_npmi,7,5/0,5/0,5/0
+bge-large-en-v1.5 (original),spearman,coherence_c_v,7,4/0,2/0,2/0
+bge-large-en-v1.5 (original),spearman,homogeneity,7,5/1,5/1,5/1
+bge-large-en-v1.5 (original),spearman,silhouette,7,0/3,0/3,0/3
+bge-large-en-v1.5 (original),spearman,topic_diversity,7,2/0,2/0,2/0
+bge-large-en-v1.5 (original),wilcoxon_two_sided,coherence_c_npmi,7,2/0,2/0,2/0
+bge-large-en-v1.5 (original),wilcoxon_two_sided,coherence_c_v,7,2/0,1/0,1/0
+bge-large-en-v1.5 (original),wilcoxon_two_sided,homogeneity,7,5/0,5/0,5/0
+bge-large-en-v1.5 (original),wilcoxon_two_sided,silhouette,7,0/6,0/6,0/6
+bge-large-en-v1.5 (original),wilcoxon_two_sided,topic_diversity,7,2/0,2/0,2/0
+bge-m3,spearman,coherence_c_npmi,7,5/0,5/0,5/0
+bge-m3,spearman,coherence_c_v,7,3/0,3/0,3/0
+bge-m3,spearman,homogeneity,7,7/0,7/0,7/0
+bge-m3,spearman,silhouette,7,1/5,1/5,1/5
+bge-m3,spearman,topic_diversity,7,2/0,2/0,2/0
+bge-m3,wilcoxon_two_sided,coherence_c_npmi,7,6/0,6/0,5/0
+bge-m3,wilcoxon_two_sided,coherence_c_v,7,3/0,3/0,3/0
+bge-m3,wilcoxon_two_sided,homogeneity,7,7/0,7/0,7/0
+bge-m3,wilcoxon_two_sided,silhouette,7,1/6,1/6,1/6
+bge-m3,wilcoxon_two_sided,topic_diversity,7,1/1,1/0,1/0
+bge-m3 (original),spearman,coherence_c_npmi,7,7/0,6/0,6/0
+bge-m3 (original),spearman,coherence_c_v,7,3/0,3/0,3/0
+bge-m3 (original),spearman,homogeneity,7,7/0,7/0,7/0
+bge-m3 (original),spearman,silhouette,7,1/5,1/5,1/5
+bge-m3 (original),spearman,topic_diversity,7,2/1,2/1,2/1
+bge-m3 (original),wilcoxon_two_sided,coherence_c_npmi,7,5/0,5/0,5/0
+bge-m3 (original),wilcoxon_two_sided,coherence_c_v,7,3/0,3/0,3/0
+bge-m3 (original),wilcoxon_two_sided,homogeneity,7,7/0,7/0,7/0
+bge-m3 (original),wilcoxon_two_sided,silhouette,7,1/6,1/6,1/6
+bge-m3 (original),wilcoxon_two_sided,topic_diversity,7,1/1,1/1,1/1
+granite-311m,spearman,coherence_c_npmi,7,4/0,3/0,3/0
+granite-311m,spearman,coherence_c_v,7,2/0,2/0,2/0
+granite-311m,spearman,homogeneity,7,4/1,4/1,4/1
+granite-311m,spearman,silhouette,7,1/5,1/5,1/5
+granite-311m,spearman,topic_diversity,7,1/0,1/0,1/0
+granite-311m,wilcoxon_two_sided,coherence_c_npmi,7,2/0,1/0,1/0
+granite-311m,wilcoxon_two_sided,coherence_c_v,7,1/0,1/0,1/0
+granite-311m,wilcoxon_two_sided,homogeneity,7,4/0,4/0,4/0
+granite-311m,wilcoxon_two_sided,silhouette,7,0/6,0/6,0/6
+granite-311m,wilcoxon_two_sided,topic_diversity,7,1/0,1/0,1/0
+granite-311m (original),spearman,coherence_c_npmi,7,5/0,5/0,5/0
+granite-311m (original),spearman,coherence_c_v,7,3/0,3/0,3/0
+granite-311m (original),spearman,homogeneity,7,4/1,4/0,4/0
+granite-311m (original),spearman,silhouette,7,1/5,1/5,1/5
+granite-311m (original),spearman,topic_diversity,7,1/0,1/0,1/0
+granite-311m (original),wilcoxon_two_sided,coherence_c_npmi,7,2/1,1/0,1/0
+granite-311m (original),wilcoxon_two_sided,coherence_c_v,7,2/0,1/0,1/0
+granite-311m (original),wilcoxon_two_sided,homogeneity,7,4/0,4/0,4/0
+granite-311m (original),wilcoxon_two_sided,silhouette,7,0/6,0/6,0/6
+granite-311m (original),wilcoxon_two_sided,topic_diversity,7,1/0,1/0,1/0
+jina-v3,spearman,coherence_c_npmi,7,1/1,0/1,0/1
+jina-v3,spearman,coherence_c_v,7,1/1,0/1,1/1
+jina-v3,spearman,homogeneity,7,3/1,3/1,3/1
+jina-v3,spearman,silhouette,7,0/6,0/6,0/6
+jina-v3,spearman,topic_diversity,7,0/1,0/1,0/1
+jina-v3,wilcoxon_two_sided,coherence_c_npmi,7,0/1,0/1,0/1
+jina-v3,wilcoxon_two_sided,coherence_c_v,7,1/1,1/1,1/1
+jina-v3,wilcoxon_two_sided,homogeneity,7,5/1,5/1,5/1
+jina-v3,wilcoxon_two_sided,silhouette,7,0/7,0/7,0/7
+jina-v3,wilcoxon_two_sided,topic_diversity,7,0/1,0/1,0/1
+jina-v3 (original),spearman,coherence_c_npmi,7,1/1,1/1,1/1
+jina-v3 (original),spearman,coherence_c_v,7,1/1,1/1,1/1
+jina-v3 (original),spearman,homogeneity,7,3/1,3/1,3/1
+jina-v3 (original),spearman,silhouette,7,0/6,0/6,0/6
+jina-v3 (original),spearman,topic_diversity,7,0/1,0/1,0/1
+jina-v3 (original),wilcoxon_two_sided,coherence_c_npmi,7,3/2,1/1,1/1
+jina-v3 (original),wilcoxon_two_sided,coherence_c_v,7,2/1,1/1,1/1
+jina-v3 (original),wilcoxon_two_sided,homogeneity,7,5/1,5/1,5/1
+jina-v3 (original),wilcoxon_two_sided,silhouette,7,0/7,0/7,0/7
+jina-v3 (original),wilcoxon_two_sided,topic_diversity,7,0/1,0/0,0/0
+multilingual-e5-base,spearman,coherence_c_npmi,7,3/0,3/0,3/0
+multilingual-e5-base,spearman,coherence_c_v,7,3/1,3/1,3/1
+multilingual-e5-base,spearman,homogeneity,7,5/0,5/0,5/0
+multilingual-e5-base,spearman,silhouette,7,0/6,0/6,0/6
+multilingual-e5-base,spearman,topic_diversity,7,0/0,0/0,0/0
+multilingual-e5-base,wilcoxon_two_sided,coherence_c_npmi,7,4/0,3/0,3/0
+multilingual-e5-base,wilcoxon_two_sided,coherence_c_v,7,2/1,2/1,2/1
+multilingual-e5-base,wilcoxon_two_sided,homogeneity,7,6/0,5/0,5/0
+multilingual-e5-base,wilcoxon_two_sided,silhouette,7,0/7,0/7,0/7
+multilingual-e5-base,wilcoxon_two_sided,topic_diversity,7,0/0,0/0,0/0
+multilingual-e5-base (original),spearman,coherence_c_npmi,7,5/0,4/0,5/0
+multilingual-e5-base (original),spearman,coherence_c_v,7,3/0,3/0,3/0
+multilingual-e5-base (original),spearman,homogeneity,7,5/0,5/0,5/0
+multilingual-e5-base (original),spearman,silhouette,7,0/6,0/6,0/6
+multilingual-e5-base (original),spearman,topic_diversity,7,0/0,0/0,0/0
+multilingual-e5-base (original),wilcoxon_two_sided,coherence_c_npmi,7,4/0,4/0,4/0
+multilingual-e5-base (original),wilcoxon_two_sided,coherence_c_v,7,2/0,2/0,2/0
+multilingual-e5-base (original),wilcoxon_two_sided,homogeneity,7,5/1,5/1,5/1
+multilingual-e5-base (original),wilcoxon_two_sided,silhouette,7,0/6,0/6,0/6
+multilingual-e5-base (original),wilcoxon_two_sided,topic_diversity,7,0/0,0/0,0/0
+multilingual-e5-large,spearman,coherence_c_npmi,7,4/0,4/0,4/0
+multilingual-e5-large,spearman,coherence_c_v,7,3/1,3/1,3/1
+multilingual-e5-large,spearman,homogeneity,7,5/1,5/1,5/1
+multilingual-e5-large,spearman,silhouette,7,1/6,1/6,1/6
+multilingual-e5-large,spearman,topic_diversity,7,1/1,1/1,1/1
+multilingual-e5-large,wilcoxon_two_sided,coherence_c_npmi,7,3/0,3/0,3/0
+multilingual-e5-large,wilcoxon_two_sided,coherence_c_v,7,3/0,3/0,3/0
+multilingual-e5-large,wilcoxon_two_sided,homogeneity,7,5/1,5/1,5/1
+multilingual-e5-large,wilcoxon_two_sided,silhouette,7,0/6,0/6,0/6
+multilingual-e5-large,wilcoxon_two_sided,topic_diversity,7,0/1,0/1,0/1
+multilingual-e5-large (original),spearman,coherence_c_npmi,7,5/0,5/0,4/0
+multilingual-e5-large (original),spearman,coherence_c_v,7,3/2,3/1,3/1
+multilingual-e5-large (original),spearman,homogeneity,7,5/1,5/1,5/1
+multilingual-e5-large (original),spearman,silhouette,7,1/5,1/5,1/5
+multilingual-e5-large (original),spearman,topic_diversity,7,1/1,1/1,1/1
+multilingual-e5-large (original),wilcoxon_two_sided,coherence_c_npmi,7,3/0,3/0,3/0
+multilingual-e5-large (original),wilcoxon_two_sided,coherence_c_v,7,3/0,3/0,3/0
+multilingual-e5-large (original),wilcoxon_two_sided,homogeneity,7,5/1,5/1,5/1
+multilingual-e5-large (original),wilcoxon_two_sided,silhouette,7,1/6,1/6,1/6
+multilingual-e5-large (original),wilcoxon_two_sided,topic_diversity,7,0/1,0/1,0/1
+mxbai-large,spearman,coherence_c_npmi,7,6/0,6/0,6/0
+mxbai-large,spearman,coherence_c_v,7,3/0,3/0,3/0
+mxbai-large,spearman,homogeneity,7,7/0,7/0,7/0
+mxbai-large,spearman,silhouette,7,0/4,0/4,0/4
+mxbai-large,spearman,topic_diversity,7,2/0,2/0,2/0
+mxbai-large,wilcoxon_two_sided,coherence_c_npmi,7,4/0,4/0,4/0
+mxbai-large,wilcoxon_two_sided,coherence_c_v,7,3/0,3/0,3/0
+mxbai-large,wilcoxon_two_sided,homogeneity,7,6/0,6/0,6/0
+mxbai-large,wilcoxon_two_sided,silhouette,7,0/5,0/5,0/5
+mxbai-large,wilcoxon_two_sided,topic_diversity,7,2/0,2/0,2/0
+mxbai-large (original),spearman,coherence_c_npmi,7,5/0,5/0,5/0
+mxbai-large (original),spearman,coherence_c_v,7,4/0,4/0,3/0
+mxbai-large (original),spearman,homogeneity,7,7/0,7/0,7/0
+mxbai-large (original),spearman,silhouette,7,1/3,1/3,1/3
+mxbai-large (original),spearman,topic_diversity,7,3/0,3/0,3/0
+mxbai-large (original),wilcoxon_two_sided,coherence_c_npmi,7,3/0,3/0,3/0
+mxbai-large (original),wilcoxon_two_sided,coherence_c_v,7,2/0,2/0,2/0
+mxbai-large (original),wilcoxon_two_sided,homogeneity,7,6/0,6/0,6/0
+mxbai-large (original),wilcoxon_two_sided,silhouette,7,1/5,1/4,1/4
+mxbai-large (original),wilcoxon_two_sided,topic_diversity,7,2/0,2/0,2/0
+nomic-v1,spearman,coherence_c_npmi,7,6/0,6/0,6/0
+nomic-v1,spearman,coherence_c_v,7,3/1,2/1,2/1
+nomic-v1,spearman,homogeneity,7,5/0,5/0,5/0
+nomic-v1,spearman,silhouette,7,0/3,0/3,0/3
+nomic-v1,spearman,topic_diversity,7,1/1,1/1,1/1
+nomic-v1,wilcoxon_two_sided,coherence_c_npmi,7,5/0,5/0,5/0
+nomic-v1,wilcoxon_two_sided,coherence_c_v,7,3/2,3/1,3/1
+nomic-v1,wilcoxon_two_sided,homogeneity,7,5/0,5/0,5/0
+nomic-v1,wilcoxon_two_sided,silhouette,7,0/4,0/4,0/4
+nomic-v1,wilcoxon_two_sided,topic_diversity,7,1/0,1/0,1/0
+nomic-v1 (original),spearman,coherence_c_npmi,7,5/0,5/0,5/0
+nomic-v1 (original),spearman,coherence_c_v,7,3/0,3/0,3/0
+nomic-v1 (original),spearman,homogeneity,7,5/1,5/1,5/1
+nomic-v1 (original),spearman,silhouette,7,1/3,1/3,1/3
+nomic-v1 (original),spearman,topic_diversity,7,0/1,0/1,0/1
+nomic-v1 (original),wilcoxon_two_sided,coherence_c_npmi,7,6/0,5/0,5/0
+nomic-v1 (original),wilcoxon_two_sided,coherence_c_v,7,3/0,3/0,3/0
+nomic-v1 (original),wilcoxon_two_sided,homogeneity,7,5/0,5/0,5/0
+nomic-v1 (original),wilcoxon_two_sided,silhouette,7,0/4,0/4,0/3
+nomic-v1 (original),wilcoxon_two_sided,topic_diversity,7,0/1,0/1,0/1
+nomic-v1.5,spearman,coherence_c_npmi,7,6/1,6/1,6/1
+nomic-v1.5,spearman,coherence_c_v,7,3/0,3/0,3/0
+nomic-v1.5,spearman,homogeneity,7,2/1,2/1,2/1
+nomic-v1.5,spearman,silhouette,7,5/2,5/2,5/2
+nomic-v1.5,spearman,topic_diversity,7,1/0,1/0,1/0
+nomic-v1.5,wilcoxon_two_sided,coherence_c_npmi,7,3/0,2/0,2/0
+nomic-v1.5,wilcoxon_two_sided,coherence_c_v,7,1/0,0/0,1/0
+nomic-v1.5,wilcoxon_two_sided,homogeneity,7,3/0,2/0,2/0
+nomic-v1.5,wilcoxon_two_sided,silhouette,7,2/2,2/2,2/2
+nomic-v1.5,wilcoxon_two_sided,topic_diversity,7,1/0,0/0,0/0
+nomic-v1.5 (original),spearman,coherence_c_npmi,7,6/0,6/0,6/0
+nomic-v1.5 (original),spearman,coherence_c_v,7,3/1,3/1,3/1
+nomic-v1.5 (original),spearman,homogeneity,7,2/1,2/1,2/1
+nomic-v1.5 (original),spearman,silhouette,7,5/2,5/2,5/2
+nomic-v1.5 (original),spearman,topic_diversity,7,1/0,1/0,1/0
+nomic-v1.5 (original),wilcoxon_two_sided,coherence_c_npmi,7,5/0,4/0,4/0
+nomic-v1.5 (original),wilcoxon_two_sided,coherence_c_v,7,2/1,1/0,1/0
+nomic-v1.5 (original),wilcoxon_two_sided,homogeneity,7,2/0,2/0,2/0
+nomic-v1.5 (original),wilcoxon_two_sided,silhouette,7,2/2,2/2,2/2
+nomic-v1.5 (original),wilcoxon_two_sided,topic_diversity,7,1/0,0/0,0/0
+snowflake-m-v1,spearman,coherence_c_npmi,7,3/1,3/1,3/1
+snowflake-m-v1,spearman,coherence_c_v,7,3/0,3/0,3/0
+snowflake-m-v1,spearman,homogeneity,7,3/2,3/2,3/2
+snowflake-m-v1,spearman,silhouette,7,1/5,1/5,1/5
+snowflake-m-v1,spearman,topic_diversity,7,0/1,0/1,0/1
+snowflake-m-v1,wilcoxon_two_sided,coherence_c_npmi,7,3/0,2/0,2/0
+snowflake-m-v1,wilcoxon_two_sided,coherence_c_v,7,3/0,2/0,3/0
+snowflake-m-v1,wilcoxon_two_sided,homogeneity,7,3/1,3/1,3/1
+snowflake-m-v1,wilcoxon_two_sided,silhouette,7,0/6,0/6,0/6
+snowflake-m-v1,wilcoxon_two_sided,topic_diversity,7,0/1,0/0,0/0
+snowflake-m-v1 (original),spearman,coherence_c_npmi,7,3/0,3/0,3/0
+snowflake-m-v1 (original),spearman,coherence_c_v,7,3/0,3/0,3/0
+snowflake-m-v1 (original),spearman,homogeneity,7,3/2,3/2,3/2
+snowflake-m-v1 (original),spearman,silhouette,7,2/5,2/5,2/5
+snowflake-m-v1 (original),spearman,topic_diversity,7,0/1,0/1,0/1
+snowflake-m-v1 (original),wilcoxon_two_sided,coherence_c_npmi,7,2/0,2/0,2/0
+snowflake-m-v1 (original),wilcoxon_two_sided,coherence_c_v,7,2/0,2/0,2/0
+snowflake-m-v1 (original),wilcoxon_two_sided,homogeneity,7,3/1,2/0,2/0
+snowflake-m-v1 (original),wilcoxon_two_sided,silhouette,7,0/5,0/5,0/5
+snowflake-m-v1 (original),wilcoxon_two_sided,topic_diversity,7,0/1,0/1,0/1
+snowflake-m-v1.5,spearman,coherence_c_npmi,7,4/0,4/0,4/0
+snowflake-m-v1.5,spearman,coherence_c_v,7,3/0,3/0,3/0
+snowflake-m-v1.5,spearman,homogeneity,7,6/0,6/0,6/0
+snowflake-m-v1.5,spearman,silhouette,7,0/5,0/5,0/5
+snowflake-m-v1.5,spearman,topic_diversity,7,0/1,0/1,0/1
+snowflake-m-v1.5,wilcoxon_two_sided,coherence_c_npmi,7,4/0,4/0,4/0
+snowflake-m-v1.5,wilcoxon_two_sided,coherence_c_v,7,2/0,2/0,2/0
+snowflake-m-v1.5,wilcoxon_two_sided,homogeneity,7,6/0,5/0,5/0
+snowflake-m-v1.5,wilcoxon_two_sided,silhouette,7,0/7,0/7,0/7
+snowflake-m-v1.5,wilcoxon_two_sided,topic_diversity,7,0/1,0/1,0/1
+snowflake-m-v1.5 (original),spearman,coherence_c_npmi,7,5/0,5/0,5/0
+snowflake-m-v1.5 (original),spearman,coherence_c_v,7,3/0,3/0,3/0
+snowflake-m-v1.5 (original),spearman,homogeneity,7,6/0,6/0,6/0
+snowflake-m-v1.5 (original),spearman,silhouette,7,0/5,0/5,0/5
+snowflake-m-v1.5 (original),spearman,topic_diversity,7,0/1,0/1,0/1
+snowflake-m-v1.5 (original),wilcoxon_two_sided,coherence_c_npmi,7,5/0,5/0,5/0
+snowflake-m-v1.5 (original),wilcoxon_two_sided,coherence_c_v,7,2/0,2/0,2/0
+snowflake-m-v1.5 (original),wilcoxon_two_sided,homogeneity,7,6/0,6/0,6/0
+snowflake-m-v1.5 (original),wilcoxon_two_sided,silhouette,7,0/7,0/7,0/7
+snowflake-m-v1.5 (original),wilcoxon_two_sided,topic_diversity,7,0/1,0/1,0/1

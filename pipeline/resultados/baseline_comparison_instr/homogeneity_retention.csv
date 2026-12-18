@@ -1,0 +1,421 @@
+model,kind,dataset,precision,homogeneity_retention_vs_native
+Qwen3-0.6B (raw),baseline,hatebr,32,0.5302770802737751
+Qwen3-0.6B (raw),baseline,hatebr,64,0.6887274834678783
+Qwen3-0.6B (raw),baseline,hatebr,128,0.6889546955912551
+Qwen3-0.6B (raw),baseline,hatebr,256,0.8360915762246878
+Qwen3-0.6B (raw),baseline,multieurlex_pt,32,0.6033123570666648
+Qwen3-0.6B (raw),baseline,multieurlex_pt,64,0.5462231339074928
+Qwen3-0.6B (raw),baseline,multieurlex_pt,128,0.5602395858255953
+Qwen3-0.6B (raw),baseline,multieurlex_pt,256,0.6290294832195575
+Qwen3-0.6B (raw),baseline,offcombr2,32,1.4217480507992861
+Qwen3-0.6B (raw),baseline,offcombr2,64,0.9454235088397077
+Qwen3-0.6B (raw),baseline,offcombr2,128,0.9467721457053343
+Qwen3-0.6B (raw),baseline,offcombr2,256,0.9742660878504099
+Qwen3-0.6B (raw),baseline,offcombr3,32,1.7830618402391263
+Qwen3-0.6B (raw),baseline,offcombr3,64,0.6742474683772963
+Qwen3-0.6B (raw),baseline,offcombr3,128,0.6831892719889899
+Qwen3-0.6B (raw),baseline,offcombr3,256,0.6768504738983527
+Qwen3-0.6B (raw),baseline,recognasumm_train,32,0.6467139431091953
+Qwen3-0.6B (raw),baseline,recognasumm_train,64,0.7986768814587746
+Qwen3-0.6B (raw),baseline,recognasumm_train,128,0.8521422889826752
+Qwen3-0.6B (raw),baseline,recognasumm_train,256,0.8999987633541188
+Qwen3-0.6B (raw),baseline,reddit_toxicity,32,0.9562086462882287
+Qwen3-0.6B (raw),baseline,reddit_toxicity,64,1.004316570568431
+Qwen3-0.6B (raw),baseline,reddit_toxicity,128,0.965832109881916
+Qwen3-0.6B (raw),baseline,reddit_toxicity,256,0.9544731678039585
+Qwen3-0.6B (raw),baseline,reuters21578,32,0.9362337373762251
+Qwen3-0.6B (raw),baseline,reuters21578,64,0.9725385674426229
+Qwen3-0.6B (raw),baseline,reuters21578,128,0.9882242842052728
+Qwen3-0.6B (raw),baseline,reuters21578,256,0.9938042202655057
+Qwen3-4B (raw),baseline,hatebr,32,0.8598537281600727
+Qwen3-4B (raw),baseline,hatebr,64,0.5069349326978231
+Qwen3-4B (raw),baseline,hatebr,128,0.5736414244658866
+Qwen3-4B (raw),baseline,hatebr,256,0.6110352349272373
+Qwen3-4B (raw),baseline,multieurlex_pt,32,0.7942935077561823
+Qwen3-4B (raw),baseline,multieurlex_pt,64,0.8218064889113983
+Qwen3-4B (raw),baseline,multieurlex_pt,128,0.8701303313132631
+Qwen3-4B (raw),baseline,multieurlex_pt,256,0.9039005593238743
+Qwen3-4B (raw),baseline,offcombr2,32,1.0366426885165883
+Qwen3-4B (raw),baseline,offcombr2,64,0.8646133948462491
+Qwen3-4B (raw),baseline,offcombr2,128,0.8029101968191423
+Qwen3-4B (raw),baseline,offcombr2,256,0.9082747714160407
+Qwen3-4B (raw),baseline,offcombr3,32,1.2766423934975106
+Qwen3-4B (raw),baseline,offcombr3,64,0.9488703720585315
+Qwen3-4B (raw),baseline,offcombr3,128,0.9365981456864703
+Qwen3-4B (raw),baseline,offcombr3,256,0.9003404147706294
+Qwen3-4B (raw),baseline,recognasumm_train,32,0.5586511513387352
+Qwen3-4B (raw),baseline,recognasumm_train,64,0.5565238043766582
+Qwen3-4B (raw),baseline,recognasumm_train,128,0.6515735414520611
+Qwen3-4B (raw),baseline,recognasumm_train,256,0.738464949304328
+Qwen3-4B (raw),baseline,reddit_toxicity,32,0.5989768797723135
+Qwen3-4B (raw),baseline,reddit_toxicity,64,1.0343522553921707
+Qwen3-4B (raw),baseline,reddit_toxicity,128,1.0779351115653264
+Qwen3-4B (raw),baseline,reddit_toxicity,256,1.0249616442652822
+Qwen3-4B (raw),baseline,reuters21578,32,0.8146384908122816
+Qwen3-4B (raw),baseline,reuters21578,64,0.8910296102739389
+Qwen3-4B (raw),baseline,reuters21578,128,0.9232606309992563
+Qwen3-4B (raw),baseline,reuters21578,256,0.9343271958817038
+Qwen3-Emb-0.6B,mrl,hatebr,32,1.149812122579136
+Qwen3-Emb-0.6B,mrl,hatebr,64,1.0195997347138446
+Qwen3-Emb-0.6B,mrl,hatebr,128,1.3637766011144312
+Qwen3-Emb-0.6B,mrl,hatebr,256,1.1717137992808797
+Qwen3-Emb-0.6B,mrl,multieurlex_pt,32,0.9700795640962692
+Qwen3-Emb-0.6B,mrl,multieurlex_pt,64,0.9936892823880993
+Qwen3-Emb-0.6B,mrl,multieurlex_pt,128,0.9970478335644082
+Qwen3-Emb-0.6B,mrl,multieurlex_pt,256,0.9851837203558678
+Qwen3-Emb-0.6B,mrl,offcombr2,32,0.7196914444118662
+Qwen3-Emb-0.6B,mrl,offcombr2,64,0.6900123585063103
+Qwen3-Emb-0.6B,mrl,offcombr2,128,0.9517867197469975
+Qwen3-Emb-0.6B,mrl,offcombr2,256,0.813832601892036
+Qwen3-Emb-0.6B,mrl,offcombr3,32,0.9310870451011887
+Qwen3-Emb-0.6B,mrl,offcombr3,64,0.8213550065145101
+Qwen3-Emb-0.6B,mrl,offcombr3,128,0.9163433533726377
+Qwen3-Emb-0.6B,mrl,offcombr3,256,1.01795022456203
+Qwen3-Emb-0.6B,mrl,recognasumm_train,32,0.9583055058846426
+Qwen3-Emb-0.6B,mrl,recognasumm_train,64,0.9694303012768616
+Qwen3-Emb-0.6B,mrl,recognasumm_train,128,0.9584231006622315
+Qwen3-Emb-0.6B,mrl,recognasumm_train,256,0.9773124457604797
+Qwen3-Emb-0.6B,mrl,reddit_toxicity,32,1.0473518557624832
+Qwen3-Emb-0.6B,mrl,reddit_toxicity,64,0.8102661996689897
+Qwen3-Emb-0.6B,mrl,reddit_toxicity,128,0.9902638836204632
+Qwen3-Emb-0.6B,mrl,reddit_toxicity,256,0.9317828419524826
+Qwen3-Emb-0.6B,mrl,reuters21578,32,0.7868120082843307
+Qwen3-Emb-0.6B,mrl,reuters21578,64,0.8967032627523311
+Qwen3-Emb-0.6B,mrl,reuters21578,128,0.9099033192198154
+Qwen3-Emb-0.6B,mrl,reuters21578,256,0.9441228161833317
+Qwen3-Emb-4B,mrl,hatebr,32,3.433205569106723
+Qwen3-Emb-4B,mrl,hatebr,64,1.392521614571397
+Qwen3-Emb-4B,mrl,hatebr,128,1.3997146629582504
+Qwen3-Emb-4B,mrl,hatebr,256,1.122386953205875
+Qwen3-Emb-4B,mrl,multieurlex_pt,32,1.0048553228138561
+Qwen3-Emb-4B,mrl,multieurlex_pt,64,1.0071087479384886
+Qwen3-Emb-4B,mrl,multieurlex_pt,128,1.0054313452428678
+Qwen3-Emb-4B,mrl,multieurlex_pt,256,1.003499981165205
+Qwen3-Emb-4B,mrl,offcombr2,32,1.0017251317960647
+Qwen3-Emb-4B,mrl,offcombr2,64,0.9686253987835942
+Qwen3-Emb-4B,mrl,offcombr2,128,1.0294813636609752
+Qwen3-Emb-4B,mrl,offcombr2,256,1.0105050563731068
+Qwen3-Emb-4B,mrl,offcombr3,32,1.2412405127623143
+Qwen3-Emb-4B,mrl,offcombr3,64,1.0951274484415012
+Qwen3-Emb-4B,mrl,offcombr3,128,1.0646324279282122
+Qwen3-Emb-4B,mrl,offcombr3,256,1.042523520137983
+Qwen3-Emb-4B,mrl,recognasumm_train,32,0.9828230062662014
+Qwen3-Emb-4B,mrl,recognasumm_train,64,0.99263518139766
+Qwen3-Emb-4B,mrl,recognasumm_train,128,1.0038196743930716
+Qwen3-Emb-4B,mrl,recognasumm_train,256,1.015604429773211
+Qwen3-Emb-4B,mrl,reddit_toxicity,32,0.8242843451284865
+Qwen3-Emb-4B,mrl,reddit_toxicity,64,0.8166758528468915
+Qwen3-Emb-4B,mrl,reddit_toxicity,128,1.0793900390867583
+Qwen3-Emb-4B,mrl,reddit_toxicity,256,1.029769692439616
+Qwen3-Emb-4B,mrl,reuters21578,32,0.9386315955488483
+Qwen3-Emb-4B,mrl,reuters21578,64,0.9785567405049387
+Qwen3-Emb-4B,mrl,reuters21578,128,0.9820200699192111
+Qwen3-Emb-4B,mrl,reuters21578,256,0.9811598786756894
+bge-large-en-v1.5,baseline,hatebr,32,0.8080640030146672
+bge-large-en-v1.5,baseline,hatebr,64,0.8578645421687924
+bge-large-en-v1.5,baseline,hatebr,128,0.9448853520321023
+bge-large-en-v1.5,baseline,hatebr,256,1.0706437895608296
+bge-large-en-v1.5,baseline,multieurlex_pt,32,1.3953133783212524
+bge-large-en-v1.5,baseline,multieurlex_pt,64,1.5039792752148082
+bge-large-en-v1.5,baseline,multieurlex_pt,128,1.2441326830995811
+bge-large-en-v1.5,baseline,multieurlex_pt,256,1.1385623098503186
+bge-large-en-v1.5,baseline,offcombr2,32,0.8476684685272066
+bge-large-en-v1.5,baseline,offcombr2,64,1.2343941921410961
+bge-large-en-v1.5,baseline,offcombr2,128,1.6216935499747902
+bge-large-en-v1.5,baseline,offcombr2,256,1.1760972610853453
+bge-large-en-v1.5,baseline,offcombr3,32,0.6042730191567434
+bge-large-en-v1.5,baseline,offcombr3,64,1.107998413934901
+bge-large-en-v1.5,baseline,offcombr3,128,1.3847976780266154
+bge-large-en-v1.5,baseline,offcombr3,256,0.9390375278246136
+bge-large-en-v1.5,baseline,recognasumm_train,32,0.7275052444797931
+bge-large-en-v1.5,baseline,recognasumm_train,64,0.9445527053951983
+bge-large-en-v1.5,baseline,recognasumm_train,128,0.9308309276894958
+bge-large-en-v1.5,baseline,recognasumm_train,256,0.8986583518551384
+bge-large-en-v1.5,baseline,reddit_toxicity,32,0.3546714194983418
+bge-large-en-v1.5,baseline,reddit_toxicity,64,0.8701104084640309
+bge-large-en-v1.5,baseline,reddit_toxicity,128,0.9712329035413604
+bge-large-en-v1.5,baseline,reddit_toxicity,256,0.7085506844956461
+bge-large-en-v1.5,baseline,reuters21578,32,0.6197947984567838
+bge-large-en-v1.5,baseline,reuters21578,64,0.7732077634017421
+bge-large-en-v1.5,baseline,reuters21578,128,0.8938274963658837
+bge-large-en-v1.5,baseline,reuters21578,256,0.9595734140960518
+bge-m3,baseline,hatebr,32,0.38090729749889246
+bge-m3,baseline,hatebr,64,0.6886807809250142
+bge-m3,baseline,hatebr,128,0.9778805537555932
+bge-m3,baseline,hatebr,256,0.9002218595591113
+bge-m3,baseline,multieurlex_pt,32,0.8855425162871919
+bge-m3,baseline,multieurlex_pt,64,0.9106809982878546
+bge-m3,baseline,multieurlex_pt,128,0.9720602448331341
+bge-m3,baseline,multieurlex_pt,256,0.9885368027645262
+bge-m3,baseline,offcombr2,32,0.1172475043722309
+bge-m3,baseline,offcombr2,64,0.4505082473574167
+bge-m3,baseline,offcombr2,128,1.2327744750664769
+bge-m3,baseline,offcombr2,256,1.0229800055927443
+bge-m3,baseline,offcombr3,32,0.12422491191072425
+bge-m3,baseline,offcombr3,64,0.3234580941372622
+bge-m3,baseline,offcombr3,128,0.703269053418403
+bge-m3,baseline,offcombr3,256,0.866653014027538
+bge-m3,baseline,recognasumm_train,32,0.42831731271050333
+bge-m3,baseline,recognasumm_train,64,0.6377651197927098
+bge-m3,baseline,recognasumm_train,128,0.8319343041906311
+bge-m3,baseline,recognasumm_train,256,0.9391146568083099
+bge-m3,baseline,reddit_toxicity,32,0.4746331588571866
+bge-m3,baseline,reddit_toxicity,64,1.0420464020733553
+bge-m3,baseline,reddit_toxicity,128,0.9003677190059455
+bge-m3,baseline,reddit_toxicity,256,1.0174451615302764
+bge-m3,baseline,reuters21578,32,0.6041299776082967
+bge-m3,baseline,reuters21578,64,0.7623011789858728
+bge-m3,baseline,reuters21578,128,0.8511826000663738
+bge-m3,baseline,reuters21578,256,0.9375272278269386
+granite-311m,mrl,hatebr,32,0.4832901793311683
+granite-311m,mrl,hatebr,64,0.8258518019890829
+granite-311m,mrl,hatebr,128,0.8540388993275484
+granite-311m,mrl,hatebr,256,0.9400888421665168
+granite-311m,mrl,multieurlex_pt,32,0.9471195568273937
+granite-311m,mrl,multieurlex_pt,64,0.9755541662605843
+granite-311m,mrl,multieurlex_pt,128,1.0055620186555827
+granite-311m,mrl,multieurlex_pt,256,1.0009420628992522
+granite-311m,mrl,offcombr2,32,1.1664067952365815
+granite-311m,mrl,offcombr2,64,1.4279301434515939
+granite-311m,mrl,offcombr2,128,1.0557591063299363
+granite-311m,mrl,offcombr2,256,1.0488084768432646
+granite-311m,mrl,offcombr3,32,0.8480676893122008
+granite-311m,mrl,offcombr3,64,1.2986661228551128
+granite-311m,mrl,offcombr3,128,0.9125305691324588
+granite-311m,mrl,offcombr3,256,1.094743822290976
+granite-311m,mrl,recognasumm_train,32,0.5696589050106601
+granite-311m,mrl,recognasumm_train,64,0.7641193407982625
+granite-311m,mrl,recognasumm_train,128,0.9951836467830817
+granite-311m,mrl,recognasumm_train,256,0.9720724822994824
+granite-311m,mrl,reddit_toxicity,32,0.7742516068503914
+granite-311m,mrl,reddit_toxicity,64,0.8478142833592373
+granite-311m,mrl,reddit_toxicity,128,1.088607135007069
+granite-311m,mrl,reddit_toxicity,256,0.9585548875420665
+granite-311m,mrl,reuters21578,32,0.6318176451658085
+granite-311m,mrl,reuters21578,64,0.8045310683501513
+granite-311m,mrl,reuters21578,128,0.9351477442962383
+granite-311m,mrl,reuters21578,256,0.9838988000640795
+jina-v3,mrl,hatebr,32,0.3894060498200764
+jina-v3,mrl,hatebr,64,0.8226927141241424
+jina-v3,mrl,hatebr,128,0.800039747673199
+jina-v3,mrl,hatebr,256,0.9339711096972672
+jina-v3,mrl,multieurlex_pt,32,3.76034804581964
+jina-v3,mrl,multieurlex_pt,64,3.7361078514547574
+jina-v3,mrl,multieurlex_pt,128,2.6565323266410554
+jina-v3,mrl,multieurlex_pt,256,1.0224225856183582
+jina-v3,mrl,offcombr2,32,0.966069011278537
+jina-v3,mrl,offcombr2,64,1.0077313447689602
+jina-v3,mrl,offcombr2,128,1.0204111749755542
+jina-v3,mrl,offcombr2,256,0.9818059764134957
+jina-v3,mrl,offcombr3,32,1.0979373403633494
+jina-v3,mrl,offcombr3,64,1.0864801037996104
+jina-v3,mrl,offcombr3,128,1.022060439375513
+jina-v3,mrl,offcombr3,256,0.9501574657456526
+jina-v3,mrl,recognasumm_train,32,0.9466000391958785
+jina-v3,mrl,recognasumm_train,64,0.9709715109854253
+jina-v3,mrl,recognasumm_train,128,0.9827270763626677
+jina-v3,mrl,recognasumm_train,256,1.0066095949127567
+jina-v3,mrl,reddit_toxicity,32,0.8871082410889919
+jina-v3,mrl,reddit_toxicity,64,0.7808961834259546
+jina-v3,mrl,reddit_toxicity,128,0.91833480637427
+jina-v3,mrl,reddit_toxicity,256,0.9487378412721502
+jina-v3,mrl,reuters21578,32,0.9695705322204972
+jina-v3,mrl,reuters21578,64,0.9722207849528485
+jina-v3,mrl,reuters21578,128,1.0093365861103554
+jina-v3,mrl,reuters21578,256,1.0193415735279912
+multilingual-e5-base,baseline,hatebr,32,1.19529434700605
+multilingual-e5-base,baseline,hatebr,64,0.6021849494850655
+multilingual-e5-base,baseline,hatebr,128,0.8450582598704772
+multilingual-e5-base,baseline,hatebr,256,1.1111258559867867
+multilingual-e5-base,baseline,multieurlex_pt,32,0.798023712832093
+multilingual-e5-base,baseline,multieurlex_pt,64,0.9109433780677411
+multilingual-e5-base,baseline,multieurlex_pt,128,0.9362309535215978
+multilingual-e5-base,baseline,multieurlex_pt,256,0.975596226211828
+multilingual-e5-base,baseline,offcombr2,32,0.7070742799253086
+multilingual-e5-base,baseline,offcombr2,64,0.9636498183342578
+multilingual-e5-base,baseline,offcombr2,128,0.7991189490841146
+multilingual-e5-base,baseline,offcombr2,256,0.9452053410946176
+multilingual-e5-base,baseline,offcombr3,32,0.6257888311873365
+multilingual-e5-base,baseline,offcombr3,64,0.7233213058439867
+multilingual-e5-base,baseline,offcombr3,128,0.756037995043684
+multilingual-e5-base,baseline,offcombr3,256,0.8059410884429892
+multilingual-e5-base,baseline,recognasumm_train,32,0.5613073793670076
+multilingual-e5-base,baseline,recognasumm_train,64,0.5738175559302534
+multilingual-e5-base,baseline,recognasumm_train,128,0.7760647080634343
+multilingual-e5-base,baseline,recognasumm_train,256,0.8361178637513809
+multilingual-e5-base,baseline,reddit_toxicity,32,0.9330862723025533
+multilingual-e5-base,baseline,reddit_toxicity,64,0.8790940489284015
+multilingual-e5-base,baseline,reddit_toxicity,128,1.0242684252672751
+multilingual-e5-base,baseline,reddit_toxicity,256,1.0487826286907076
+multilingual-e5-base,baseline,reuters21578,32,0.6455698244178991
+multilingual-e5-base,baseline,reuters21578,64,0.8473070344596021
+multilingual-e5-base,baseline,reuters21578,128,0.9105291109439109
+multilingual-e5-base,baseline,reuters21578,256,0.9566148242274166
+multilingual-e5-large,baseline,hatebr,32,8.486950614921241
+multilingual-e5-large,baseline,hatebr,64,14.346587025201346
+multilingual-e5-large,baseline,hatebr,128,4.779795835355637
+multilingual-e5-large,baseline,hatebr,256,0.6168240968437021
+multilingual-e5-large,baseline,multieurlex_pt,32,0.8743132290792929
+multilingual-e5-large,baseline,multieurlex_pt,64,0.9391437410456867
+multilingual-e5-large,baseline,multieurlex_pt,128,1.0061660000393402
+multilingual-e5-large,baseline,multieurlex_pt,256,1.0090770421316504
+multilingual-e5-large,baseline,offcombr2,32,0.6774248856045794
+multilingual-e5-large,baseline,offcombr2,64,0.6787050272721485
+multilingual-e5-large,baseline,offcombr2,128,0.8513655316411133
+multilingual-e5-large,baseline,offcombr2,256,0.8413707917317288
+multilingual-e5-large,baseline,offcombr3,32,0.4537745592566717
+multilingual-e5-large,baseline,offcombr3,64,0.6710739072194905
+multilingual-e5-large,baseline,offcombr3,128,1.0385204963883992
+multilingual-e5-large,baseline,offcombr3,256,0.9190645383169219
+multilingual-e5-large,baseline,recognasumm_train,32,0.5151401947899256
+multilingual-e5-large,baseline,recognasumm_train,64,0.6749820442224815
+multilingual-e5-large,baseline,recognasumm_train,128,0.7597623652892199
+multilingual-e5-large,baseline,recognasumm_train,256,0.892929312731819
+multilingual-e5-large,baseline,reddit_toxicity,32,0.4207865566946417
+multilingual-e5-large,baseline,reddit_toxicity,64,1.0663069712290654
+multilingual-e5-large,baseline,reddit_toxicity,128,0.8948093185325402
+multilingual-e5-large,baseline,reddit_toxicity,256,0.9960753292382086
+multilingual-e5-large,baseline,reuters21578,32,0.6331231978708951
+multilingual-e5-large,baseline,reuters21578,64,0.7335577190576839
+multilingual-e5-large,baseline,reuters21578,128,0.8536902371954243
+multilingual-e5-large,baseline,reuters21578,256,0.9210615750390878
+mxbai-large,mrl,hatebr,32,0.7688593932232819
+mxbai-large,mrl,hatebr,64,0.7233407499383426
+mxbai-large,mrl,hatebr,128,0.8936581450914103
+mxbai-large,mrl,hatebr,256,1.0215963248480509
+mxbai-large,mrl,multieurlex_pt,32,0.9620332682801187
+mxbai-large,mrl,multieurlex_pt,64,0.9827412731261729
+mxbai-large,mrl,multieurlex_pt,128,1.0273701076086486
+mxbai-large,mrl,multieurlex_pt,256,1.0267380075869443
+mxbai-large,mrl,offcombr2,32,0.7583843382846945
+mxbai-large,mrl,offcombr2,64,1.1316722325743347
+mxbai-large,mrl,offcombr2,128,0.9956758963821136
+mxbai-large,mrl,offcombr2,256,1.054795855050706
+mxbai-large,mrl,offcombr3,32,0.4109503421939204
+mxbai-large,mrl,offcombr3,64,0.6718408297600196
+mxbai-large,mrl,offcombr3,128,0.8159400046402424
+mxbai-large,mrl,offcombr3,256,0.8512321419976079
+mxbai-large,mrl,recognasumm_train,32,0.6787169997438843
+mxbai-large,mrl,recognasumm_train,64,0.8212531307752459
+mxbai-large,mrl,recognasumm_train,128,0.896358956252339
+mxbai-large,mrl,recognasumm_train,256,0.9521190517976297
+mxbai-large,mrl,reddit_toxicity,32,0.55783024191905
+mxbai-large,mrl,reddit_toxicity,64,0.979827694933464
+mxbai-large,mrl,reddit_toxicity,128,1.6405676931780362
+mxbai-large,mrl,reddit_toxicity,256,1.0737174615419078
+mxbai-large,mrl,reuters21578,32,0.6393230542872552
+mxbai-large,mrl,reuters21578,64,0.8334158710153721
+mxbai-large,mrl,reuters21578,128,0.929613859556829
+mxbai-large,mrl,reuters21578,256,0.9545049883351954
+nomic-v1,baseline,hatebr,32,2.3475101221220323
+nomic-v1,baseline,hatebr,64,1.2757351946909203
+nomic-v1,baseline,hatebr,128,1.1761613718987804
+nomic-v1,baseline,hatebr,256,0.8702316830819933
+nomic-v1,baseline,multieurlex_pt,32,0.9248702669492304
+nomic-v1,baseline,multieurlex_pt,64,0.9919394096287275
+nomic-v1,baseline,multieurlex_pt,128,1.0073393054357218
+nomic-v1,baseline,multieurlex_pt,256,1.0303702637892649
+nomic-v1,baseline,offcombr2,32,0.6957075537954542
+nomic-v1,baseline,offcombr2,64,0.6018434626345244
+nomic-v1,baseline,offcombr2,128,0.6339757380836805
+nomic-v1,baseline,offcombr2,256,0.9835266627986113
+nomic-v1,baseline,offcombr3,32,0.7729474593419655
+nomic-v1,baseline,offcombr3,64,0.713657304370722
+nomic-v1,baseline,offcombr3,128,1.0751536717688506
+nomic-v1,baseline,offcombr3,256,1.5235398527091877
+nomic-v1,baseline,recognasumm_train,32,0.5743629203992778
+nomic-v1,baseline,recognasumm_train,64,0.902241010171045
+nomic-v1,baseline,recognasumm_train,128,0.9273022014988754
+nomic-v1,baseline,recognasumm_train,256,0.9436625148989769
+nomic-v1,baseline,reddit_toxicity,32,0.7208199211793453
+nomic-v1,baseline,reddit_toxicity,64,0.8887209277056766
+nomic-v1,baseline,reddit_toxicity,128,0.9710556195769136
+nomic-v1,baseline,reddit_toxicity,256,1.0039013561164087
+nomic-v1,baseline,reuters21578,32,0.7056777245454964
+nomic-v1,baseline,reuters21578,64,0.8546386555736103
+nomic-v1,baseline,reuters21578,128,0.8810113173792111
+nomic-v1,baseline,reuters21578,256,0.9427670127375293
+nomic-v1.5,mrl,hatebr,32,1.40238630598925
+nomic-v1.5,mrl,hatebr,64,0.905986396929587
+nomic-v1.5,mrl,hatebr,128,0.9677513271518181
+nomic-v1.5,mrl,hatebr,256,0.7690440703787763
+nomic-v1.5,mrl,multieurlex_pt,32,1.1662068829831298
+nomic-v1.5,mrl,multieurlex_pt,64,1.2346699711454348
+nomic-v1.5,mrl,multieurlex_pt,128,1.099487706716043
+nomic-v1.5,mrl,multieurlex_pt,256,1.013276447104214
+nomic-v1.5,mrl,offcombr2,32,1.3732612995895013
+nomic-v1.5,mrl,offcombr2,64,1.84097064071995
+nomic-v1.5,mrl,offcombr2,128,1.3686933397804273
+nomic-v1.5,mrl,offcombr2,256,1.3039421834677176
+nomic-v1.5,mrl,offcombr3,32,0.8186792847106406
+nomic-v1.5,mrl,offcombr3,64,1.291357377448901
+nomic-v1.5,mrl,offcombr3,128,1.1513751551969393
+nomic-v1.5,mrl,offcombr3,256,1.175415625722135
+nomic-v1.5,mrl,recognasumm_train,32,0.8811081827144456
+nomic-v1.5,mrl,recognasumm_train,64,0.966186772662374
+nomic-v1.5,mrl,recognasumm_train,128,1.010464765924887
+nomic-v1.5,mrl,recognasumm_train,256,1.0246749676320979
+nomic-v1.5,mrl,reddit_toxicity,32,1.0011092139058548
+nomic-v1.5,mrl,reddit_toxicity,64,1.1919087979588945
+nomic-v1.5,mrl,reddit_toxicity,128,1.03370310846789
+nomic-v1.5,mrl,reddit_toxicity,256,0.98888488067295
+nomic-v1.5,mrl,reuters21578,32,0.8282222949019591
+nomic-v1.5,mrl,reuters21578,64,0.998877588046041
+nomic-v1.5,mrl,reuters21578,128,0.9806789542850153
+nomic-v1.5,mrl,reuters21578,256,0.9887486373247893
+snowflake-m-v1,baseline,hatebr,32,0.521819457889716
+snowflake-m-v1,baseline,hatebr,64,0.29352795164702816
+snowflake-m-v1,baseline,hatebr,128,0.9701772443439799
+snowflake-m-v1,baseline,hatebr,256,1.392161147748847
+snowflake-m-v1,baseline,multieurlex_pt,32,0.934060603672795
+snowflake-m-v1,baseline,multieurlex_pt,64,0.9845041489487912
+snowflake-m-v1,baseline,multieurlex_pt,128,0.9934296422440873
+snowflake-m-v1,baseline,multieurlex_pt,256,1.015508885879635
+snowflake-m-v1,baseline,offcombr2,32,2.336722851329258
+snowflake-m-v1,baseline,offcombr2,64,3.1221670381851356
+snowflake-m-v1,baseline,offcombr2,128,2.361022996441453
+snowflake-m-v1,baseline,offcombr2,256,1.0259223039983512
+snowflake-m-v1,baseline,offcombr3,32,2.3221296053261447
+snowflake-m-v1,baseline,offcombr3,64,2.9583376716456056
+snowflake-m-v1,baseline,offcombr3,128,2.496384792821986
+snowflake-m-v1,baseline,offcombr3,256,1.2503749063630185
+snowflake-m-v1,baseline,recognasumm_train,32,0.9245252501627129
+snowflake-m-v1,baseline,recognasumm_train,64,1.0252058871850616
+snowflake-m-v1,baseline,recognasumm_train,128,0.95088724428413
+snowflake-m-v1,baseline,recognasumm_train,256,0.9813193208946904
+snowflake-m-v1,baseline,reddit_toxicity,32,0.9095880896065747
+snowflake-m-v1,baseline,reddit_toxicity,64,0.97916424857372
+snowflake-m-v1,baseline,reddit_toxicity,128,1.037059089211811
+snowflake-m-v1,baseline,reddit_toxicity,256,1.1177798917163109
+snowflake-m-v1,baseline,reuters21578,32,0.6145141115794714
+snowflake-m-v1,baseline,reuters21578,64,0.7202231459264353
+snowflake-m-v1,baseline,reuters21578,128,0.9291416677393237
+snowflake-m-v1,baseline,reuters21578,256,0.9692398042881452
+snowflake-m-v1.5,mrl,hatebr,32,0.7427126516056266
+snowflake-m-v1.5,mrl,hatebr,64,0.6406185095836361
+snowflake-m-v1.5,mrl,hatebr,128,0.7231639178470842
+snowflake-m-v1.5,mrl,hatebr,256,0.7517102178573136
+snowflake-m-v1.5,mrl,multieurlex_pt,32,0.884036367815517
+snowflake-m-v1.5,mrl,multieurlex_pt,64,0.9384930449917416
+snowflake-m-v1.5,mrl,multieurlex_pt,128,0.9584034935807219
+snowflake-m-v1.5,mrl,multieurlex_pt,256,0.9868486367625766
+snowflake-m-v1.5,mrl,offcombr2,32,0.10848563838866424
+snowflake-m-v1.5,mrl,offcombr2,64,0.87673666227246
+snowflake-m-v1.5,mrl,offcombr2,128,1.1376615255614189
+snowflake-m-v1.5,mrl,offcombr2,256,1.0802922733060858
+snowflake-m-v1.5,mrl,offcombr3,32,0.17584830633165727
+snowflake-m-v1.5,mrl,offcombr3,64,0.6795311650363332
+snowflake-m-v1.5,mrl,offcombr3,128,0.8472167917630103
+snowflake-m-v1.5,mrl,offcombr3,256,1.1650717073586137
+snowflake-m-v1.5,mrl,recognasumm_train,32,0.6558938153131173
+snowflake-m-v1.5,mrl,recognasumm_train,64,0.815598096990454
+snowflake-m-v1.5,mrl,recognasumm_train,128,0.9702936145049842
+snowflake-m-v1.5,mrl,recognasumm_train,256,1.0305423106651275
+snowflake-m-v1.5,mrl,reddit_toxicity,32,0.5364736930085056
+snowflake-m-v1.5,mrl,reddit_toxicity,64,0.6212334056550595
+snowflake-m-v1.5,mrl,reddit_toxicity,128,0.8441983710142661
+snowflake-m-v1.5,mrl,reddit_toxicity,256,0.9083443211728707
+snowflake-m-v1.5,mrl,reuters21578,32,0.7062598113352615
+snowflake-m-v1.5,mrl,reuters21578,64,0.5924519184147908
+snowflake-m-v1.5,mrl,reuters21578,128,0.7693642960452343
+snowflake-m-v1.5,mrl,reuters21578,256,1.023755726939223

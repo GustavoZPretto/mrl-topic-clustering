@@ -1,0 +1,52 @@
+{
+  "datasets": [
+    "recognasumm_train",
+    "hatebr",
+    "reddit_toxicity",
+    "offcombr2",
+    "offcombr3"
+  ],
+  "precisions": [
+    16,
+    32,
+    48,
+    64,
+    96,
+    128,
+    192,
+    256,
+    384,
+    512,
+    768,
+    1024
+  ],
+  "seeds": [
+    11,
+    23,
+    42,
+    77,
+    101,
+    7,
+    13,
+    29,
+    55,
+    88
+  ],
+  "max_docs": 300,
+  "sampling": "stratified",
+  "model_name": "Qwen/Qwen3-Embedding-0.6B",
+  "k_min": 2,
+  "k_max": 30,
+  "k_by_dataset": {
+    "recognasumm_train": 5,
+    "hatebr": 2,
+    "reddit_toxicity": 2,
+    "offcombr2": 2,
+    "offcombr3": 2
+  },
+  "kmeans_random_state": 42,
+  "kmeans_n_init": 10,
+  "k_search_seed": 999,
+  "started_at": "2026-08-17T04:29:11.092774",
+  "duration_seconds": 1306.899511738
+}

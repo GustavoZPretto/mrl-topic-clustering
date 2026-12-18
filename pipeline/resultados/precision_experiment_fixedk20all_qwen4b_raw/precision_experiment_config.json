@@ -1,0 +1,63 @@
+{
+  "datasets": [
+    "recognasumm_train",
+    "hatebr",
+    "reddit_toxicity",
+    "offcombr2",
+    "offcombr3",
+    "multieurlex_pt",
+    "reuters21578"
+  ],
+  "precisions": [
+    16,
+    32,
+    48,
+    64,
+    96,
+    128,
+    192,
+    256,
+    384,
+    512,
+    768,
+    1024,
+    1536,
+    2048,
+    2560
+  ],
+  "seeds": [
+    11,
+    23,
+    42,
+    77,
+    101,
+    7,
+    13,
+    29,
+    55,
+    88
+  ],
+  "max_docs": 300,
+  "sampling": "stratified",
+  "model_name": "Qwen/Qwen3-4B",
+  "max_embedding_dim": 2560,
+  "k_min": 2,
+  "k_max": 30,
+  "k_by_dataset": {
+    "recognasumm_train": 20,
+    "hatebr": 20,
+    "reddit_toxicity": 20,
+    "offcombr2": 20,
+    "offcombr3": 20,
+    "multieurlex_pt": 20,
+    "reuters21578": 20
+  },
+  "fixed_k": 20,
+  "renormalize": true,
+  "kmeans_random_state": 42,
+  "kmeans_n_init": 10,
+  "k_search_seed": 999,
+  "analysis_max_chars": 3000,
+  "started_at": "2026-10-26T11:35:29.595356",
+  "duration_seconds": 995.2886587480007
+}

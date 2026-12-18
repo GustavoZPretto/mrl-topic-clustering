@@ -1,0 +1,61 @@
+model,kind,dataset,precision,homogeneity_retention_vs_native
+Qwen3-0.6B (raw),baseline,recognasumm_train,32,0.5502479246125334
+Qwen3-0.6B (raw),baseline,recognasumm_train,64,0.8797023103820979
+Qwen3-0.6B (raw),baseline,recognasumm_train,128,0.9148202088674245
+Qwen3-0.6B (raw),baseline,recognasumm_train,256,0.8966893892179026
+Qwen3-4B (raw),baseline,recognasumm_train,32,0.5856605055121147
+Qwen3-4B (raw),baseline,recognasumm_train,64,0.593967283491684
+Qwen3-4B (raw),baseline,recognasumm_train,128,0.6987344705567764
+Qwen3-4B (raw),baseline,recognasumm_train,256,0.7741704412341667
+Qwen3-Emb-0.6B,mrl,recognasumm_train,32,0.9732448933193492
+Qwen3-Emb-0.6B,mrl,recognasumm_train,64,0.9850021941339863
+Qwen3-Emb-0.6B,mrl,recognasumm_train,128,1.0174519233342638
+Qwen3-Emb-0.6B,mrl,recognasumm_train,256,0.9843808679967272
+Qwen3-Emb-4B,mrl,recognasumm_train,32,0.9246215889486206
+Qwen3-Emb-4B,mrl,recognasumm_train,64,0.9405071313860717
+Qwen3-Emb-4B,mrl,recognasumm_train,128,0.9970611051242408
+Qwen3-Emb-4B,mrl,recognasumm_train,256,0.9867325106398916
+bge-large-en-v1.5,baseline,recognasumm_train,32,0.579919293792677
+bge-large-en-v1.5,baseline,recognasumm_train,64,0.7290430532522606
+bge-large-en-v1.5,baseline,recognasumm_train,128,0.8187454968310344
+bge-large-en-v1.5,baseline,recognasumm_train,256,0.9070989186929921
+bge-m3,baseline,recognasumm_train,32,0.6085124331682558
+bge-m3,baseline,recognasumm_train,64,0.8165028866213756
+bge-m3,baseline,recognasumm_train,128,0.8693351972520217
+bge-m3,baseline,recognasumm_train,256,0.9578257095387842
+granite-311m,mrl,recognasumm_train,32,0.6721563715651583
+granite-311m,mrl,recognasumm_train,64,0.8113239944167645
+granite-311m,mrl,recognasumm_train,128,0.9854614525794267
+granite-311m,mrl,recognasumm_train,256,1.0001011869698502
+jina-v3,mrl,recognasumm_train,32,0.9241627675909847
+jina-v3,mrl,recognasumm_train,64,1.025775712080588
+jina-v3,mrl,recognasumm_train,128,0.9972355880468785
+jina-v3,mrl,recognasumm_train,256,0.9819591821139383
+multilingual-e5-base,baseline,recognasumm_train,32,0.6316313262197423
+multilingual-e5-base,baseline,recognasumm_train,64,0.5796873335764638
+multilingual-e5-base,baseline,recognasumm_train,128,0.7559172970804605
+multilingual-e5-base,baseline,recognasumm_train,256,0.9280846890851758
+multilingual-e5-large,baseline,recognasumm_train,32,0.5833662102345156
+multilingual-e5-large,baseline,recognasumm_train,64,0.7418960089825792
+multilingual-e5-large,baseline,recognasumm_train,128,0.9000529268022384
+multilingual-e5-large,baseline,recognasumm_train,256,0.9203464381878615
+mxbai-large,mrl,recognasumm_train,32,0.6524342420493513
+mxbai-large,mrl,recognasumm_train,64,0.8088504758852911
+mxbai-large,mrl,recognasumm_train,128,0.8772912396315383
+mxbai-large,mrl,recognasumm_train,256,0.9568904705364144
+nomic-v1,baseline,recognasumm_train,32,0.59695312770807
+nomic-v1,baseline,recognasumm_train,64,0.8262953248839581
+nomic-v1,baseline,recognasumm_train,128,0.910922137169851
+nomic-v1,baseline,recognasumm_train,256,0.9293720930121833
+nomic-v1.5,mrl,recognasumm_train,32,0.8128553158185401
+nomic-v1.5,mrl,recognasumm_train,64,0.9984859711955424
+nomic-v1.5,mrl,recognasumm_train,128,0.980958069658592
+nomic-v1.5,mrl,recognasumm_train,256,0.9833653572522756
+snowflake-m-v1,baseline,recognasumm_train,32,1.0490974454426707
+snowflake-m-v1,baseline,recognasumm_train,64,1.133138162090283
+snowflake-m-v1,baseline,recognasumm_train,128,1.0725580503920384
+snowflake-m-v1,baseline,recognasumm_train,256,1.01896336734833
+snowflake-m-v1.5,mrl,recognasumm_train,32,0.718010253188891
+snowflake-m-v1.5,mrl,recognasumm_train,64,0.805176406418055
+snowflake-m-v1.5,mrl,recognasumm_train,128,0.9975033911435705
+snowflake-m-v1.5,mrl,recognasumm_train,256,1.0896757108002233

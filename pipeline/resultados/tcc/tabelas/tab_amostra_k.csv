@@ -1,0 +1,106 @@
+Modelo,Conjunto,k (300),k (1000)
+Qwen3-0.6B (cru),HateBR,2.0,2.0
+Qwen3-0.6B (cru),MultiEURLEX-pt,3.0,3.0
+Qwen3-0.6B (cru),OffComBR-2,2.0,2.0
+Qwen3-0.6B (cru),OffComBR-3,2.0,2.0
+Qwen3-0.6B (cru),RecognaSumm,9.0,2.0
+Qwen3-0.6B (cru),Reddit-BR,2.0,2.0
+Qwen3-0.6B (cru),Reuters-21578,3.0,3.0
+Qwen3-4B (cru),HateBR,2.0,2.0
+Qwen3-4B (cru),MultiEURLEX-pt,28.0,28.0
+Qwen3-4B (cru),OffComBR-2,2.0,2.0
+Qwen3-4B (cru),OffComBR-3,2.0,2.0
+Qwen3-4B (cru),RecognaSumm,8.0,6.0
+Qwen3-4B (cru),Reddit-BR,2.0,2.0
+Qwen3-4B (cru),Reuters-21578,3.0,3.0
+Qwen3-Emb-0.6B,HateBR,2.0,2.0
+Qwen3-Emb-0.6B,MultiEURLEX-pt,28.0,28.0
+Qwen3-Emb-0.6B,OffComBR-2,2.0,2.0
+Qwen3-Emb-0.6B,OffComBR-3,2.0,2.0
+Qwen3-Emb-0.6B,RecognaSumm,5.0,5.0
+Qwen3-Emb-0.6B,Reddit-BR,2.0,5.0
+Qwen3-Emb-0.6B,Reuters-21578,2.0,2.0
+Qwen3-Emb-4B,HateBR,2.0,2.0
+Qwen3-Emb-4B,MultiEURLEX-pt,29.0,28.0
+Qwen3-Emb-4B,OffComBR-2,2.0,2.0
+Qwen3-Emb-4B,OffComBR-3,6.0,2.0
+Qwen3-Emb-4B,RecognaSumm,7.0,6.0
+Qwen3-Emb-4B,Reddit-BR,2.0,2.0
+Qwen3-Emb-4B,Reuters-21578,4.0,6.0
+bge-large-en-v1.5,HateBR,23.0,2.0
+bge-large-en-v1.5,MultiEURLEX-pt,2.0,2.0
+bge-large-en-v1.5,OffComBR-2,2.0,3.0
+bge-large-en-v1.5,OffComBR-3,2.0,4.0
+bge-large-en-v1.5,RecognaSumm,2.0,2.0
+bge-large-en-v1.5,Reddit-BR,2.0,2.0
+bge-large-en-v1.5,Reuters-21578,4.0,4.0
+bge-m3,HateBR,2.0,2.0
+bge-m3,MultiEURLEX-pt,26.0,28.0
+bge-m3,OffComBR-2,2.0,2.0
+bge-m3,OffComBR-3,4.0,2.0
+bge-m3,RecognaSumm,4.0,6.0
+bge-m3,Reddit-BR,2.0,2.0
+bge-m3,Reuters-21578,4.0,3.0
+granite-311m,HateBR,2.0,2.0
+granite-311m,MultiEURLEX-pt,29.0,29.0
+granite-311m,OffComBR-2,2.0,2.0
+granite-311m,OffComBR-3,3.0,2.0
+granite-311m,RecognaSumm,4.0,6.0
+granite-311m,Reddit-BR,2.0,2.0
+granite-311m,Reuters-21578,2.0,2.0
+jina-v3,HateBR,2.0,2.0
+jina-v3,MultiEURLEX-pt,3.0,3.0
+jina-v3,OffComBR-2,2.0,3.0
+jina-v3,OffComBR-3,3.0,2.0
+jina-v3,RecognaSumm,3.0,3.0
+jina-v3,Reddit-BR,2.0,3.0
+jina-v3,Reuters-21578,2.0,2.0
+multilingual-e5-base,HateBR,3.0,3.0
+multilingual-e5-base,MultiEURLEX-pt,19.0,30.0
+multilingual-e5-base,OffComBR-2,2.0,2.0
+multilingual-e5-base,OffComBR-3,2.0,2.0
+multilingual-e5-base,RecognaSumm,3.0,2.0
+multilingual-e5-base,Reddit-BR,3.0,3.0
+multilingual-e5-base,Reuters-21578,4.0,3.0
+multilingual-e5-large,HateBR,2.0,2.0
+multilingual-e5-large,MultiEURLEX-pt,24.0,27.0
+multilingual-e5-large,OffComBR-2,2.0,2.0
+multilingual-e5-large,OffComBR-3,2.0,2.0
+multilingual-e5-large,RecognaSumm,7.0,7.0
+multilingual-e5-large,Reddit-BR,2.0,2.0
+multilingual-e5-large,Reuters-21578,7.0,3.0
+mxbai-large,HateBR,19.0,2.0
+mxbai-large,MultiEURLEX-pt,30.0,22.0
+mxbai-large,OffComBR-2,3.0,3.0
+mxbai-large,OffComBR-3,3.0,3.0
+mxbai-large,RecognaSumm,8.0,2.0
+mxbai-large,Reddit-BR,2.0,2.0
+mxbai-large,Reuters-21578,5.0,4.0
+nomic-v1,HateBR,2.0,2.0
+nomic-v1,MultiEURLEX-pt,24.0,23.0
+nomic-v1,OffComBR-2,2.0,2.0
+nomic-v1,OffComBR-3,2.0,2.0
+nomic-v1,RecognaSumm,2.0,2.0
+nomic-v1,Reddit-BR,2.0,2.0
+nomic-v1,Reuters-21578,4.0,4.0
+nomic-v1.5,HateBR,2.0,2.0
+nomic-v1.5,MultiEURLEX-pt,2.0,2.0
+nomic-v1.5,OffComBR-2,2.0,2.0
+nomic-v1.5,OffComBR-3,2.0,2.0
+nomic-v1.5,RecognaSumm,5.0,2.0
+nomic-v1.5,Reddit-BR,2.0,2.0
+nomic-v1.5,Reuters-21578,5.0,4.0
+snowflake-m-v1,HateBR,2.0,2.0
+snowflake-m-v1,MultiEURLEX-pt,28.0,21.0
+snowflake-m-v1,OffComBR-2,2.0,2.0
+snowflake-m-v1,OffComBR-3,2.0,2.0
+snowflake-m-v1,RecognaSumm,3.0,3.0
+snowflake-m-v1,Reddit-BR,2.0,2.0
+snowflake-m-v1,Reuters-21578,3.0,3.0
+snowflake-m-v1.5,HateBR,2.0,2.0
+snowflake-m-v1.5,MultiEURLEX-pt,21.0,28.0
+snowflake-m-v1.5,OffComBR-2,2.0,2.0
+snowflake-m-v1.5,OffComBR-3,2.0,2.0
+snowflake-m-v1.5,RecognaSumm,6.0,7.0
+snowflake-m-v1.5,Reddit-BR,2.0,2.0
+snowflake-m-v1.5,Reuters-21578,3.0,3.0

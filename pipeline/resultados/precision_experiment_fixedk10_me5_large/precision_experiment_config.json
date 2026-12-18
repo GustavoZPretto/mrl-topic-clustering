@@ -1,0 +1,49 @@
+{
+  "datasets": [
+    "multieurlex_pt",
+    "reuters21578"
+  ],
+  "precisions": [
+    16,
+    32,
+    48,
+    64,
+    96,
+    128,
+    192,
+    256,
+    384,
+    512,
+    768,
+    1024
+  ],
+  "seeds": [
+    11,
+    23,
+    42,
+    77,
+    101,
+    7,
+    13,
+    29,
+    55,
+    88
+  ],
+  "max_docs": 300,
+  "sampling": "stratified",
+  "model_name": "intfloat/multilingual-e5-large",
+  "max_embedding_dim": 1024,
+  "k_min": 2,
+  "k_max": 30,
+  "k_by_dataset": {
+    "multieurlex_pt": 10,
+    "reuters21578": 10
+  },
+  "fixed_k": 10,
+  "kmeans_random_state": 42,
+  "kmeans_n_init": 10,
+  "k_search_seed": 999,
+  "analysis_max_chars": 3000,
+  "started_at": "2026-10-05T17:13:40.824607",
+  "duration_seconds": 136.3967255769967
+}

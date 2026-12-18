@@ -1,0 +1,41 @@
+mrl_model,baseline,metric,precision,datasets,mean_diff,mrl_better,sig_bh,datasets_same_k
+Qwen3-Emb-0.6B,Qwen3-0.6B (raw),coherence_c_npmi,64,1,-0.02392197751259717,0,0,1
+Qwen3-Emb-0.6B,Qwen3-0.6B (raw),coherence_c_npmi,1024,1,0.00037122106011657494,1,0,1
+Qwen3-Emb-0.6B,Qwen3-0.6B (raw),coherence_c_v,64,1,-0.00143917931003259,0,0,1
+Qwen3-Emb-0.6B,Qwen3-0.6B (raw),coherence_c_v,1024,1,0.015463437795774254,1,0,1
+Qwen3-Emb-0.6B,Qwen3-0.6B (raw),homogeneity,64,1,0.040673895106479965,1,1,1
+Qwen3-Emb-0.6B,Qwen3-0.6B (raw),homogeneity,1024,1,-0.018292592117080404,0,0,1
+Qwen3-Emb-0.6B,Qwen3-0.6B (raw),silhouette,64,1,-0.12312332078616603,0,1,1
+Qwen3-Emb-0.6B,Qwen3-0.6B (raw),silhouette,1024,1,-0.10558067993650902,0,1,1
+Qwen3-Emb-0.6B,Qwen3-0.6B (raw),topic_diversity,64,1,0.055349761526232125,1,0,1
+Qwen3-Emb-0.6B,Qwen3-0.6B (raw),topic_diversity,1024,1,0.06621621621621623,1,0,1
+Qwen3-Emb-4B,Qwen3-4B (raw),coherence_c_npmi,64,1,-0.060769549780154565,0,0,1
+Qwen3-Emb-4B,Qwen3-4B (raw),coherence_c_npmi,2560,1,0.01000033746065997,1,0,1
+Qwen3-Emb-4B,Qwen3-4B (raw),coherence_c_v,64,1,-0.037238153829659046,0,0,1
+Qwen3-Emb-4B,Qwen3-4B (raw),coherence_c_v,2560,1,0.015013763559888722,1,0,1
+Qwen3-Emb-4B,Qwen3-4B (raw),homogeneity,64,1,0.10112671911547426,1,1,1
+Qwen3-Emb-4B,Qwen3-4B (raw),homogeneity,2560,1,-0.042517414873256346,0,1,1
+Qwen3-Emb-4B,Qwen3-4B (raw),silhouette,64,1,-0.1451129478154384,0,1,1
+Qwen3-Emb-4B,Qwen3-4B (raw),silhouette,2560,1,-0.09273130559447317,0,1,1
+Qwen3-Emb-4B,Qwen3-4B (raw),topic_diversity,64,1,0.10849364069952303,1,0,1
+Qwen3-Emb-4B,Qwen3-4B (raw),topic_diversity,2560,1,0.02087837837837836,1,0,1
+nomic-v1.5,nomic-v1,coherence_c_npmi,64,1,0.0339415477009199,1,0,1
+nomic-v1.5,nomic-v1,coherence_c_npmi,768,1,0.02421969273158022,1,0,1
+nomic-v1.5,nomic-v1,coherence_c_v,64,1,0.02154822515851875,1,0,1
+nomic-v1.5,nomic-v1,coherence_c_v,768,1,0.01565764686698624,1,0,1
+nomic-v1.5,nomic-v1,homogeneity,64,1,0.053576440542907444,1,1,1
+nomic-v1.5,nomic-v1,homogeneity,768,1,-0.01338290011081979,0,0,1
+nomic-v1.5,nomic-v1,silhouette,64,1,0.03357325719991695,1,1,1
+nomic-v1.5,nomic-v1,silhouette,768,1,0.014203726919977571,1,1,1
+nomic-v1.5,nomic-v1,topic_diversity,64,1,0.021283783783783806,1,0,1
+nomic-v1.5,nomic-v1,topic_diversity,768,1,-0.031013513513513523,0,0,1
+snowflake-m-v1.5,snowflake-m-v1,coherence_c_npmi,64,1,0.038586782141748516,1,0,1
+snowflake-m-v1.5,snowflake-m-v1,coherence_c_npmi,768,1,-0.02759067609156749,0,0,1
+snowflake-m-v1.5,snowflake-m-v1,coherence_c_v,64,1,0.044585213765195864,1,0,1
+snowflake-m-v1.5,snowflake-m-v1,coherence_c_v,768,1,-0.03226206459499771,0,0,1
+snowflake-m-v1.5,snowflake-m-v1,homogeneity,64,1,-0.00756926385858577,0,0,1
+snowflake-m-v1.5,snowflake-m-v1,homogeneity,768,1,-0.012999861266198709,0,0,1
+snowflake-m-v1.5,snowflake-m-v1,silhouette,64,1,0.0019217490835616413,1,0,1
+snowflake-m-v1.5,snowflake-m-v1,silhouette,768,1,0.0012235942431382308,1,0,1
+snowflake-m-v1.5,snowflake-m-v1,topic_diversity,64,1,0.019999999999999983,1,0,1
+snowflake-m-v1.5,snowflake-m-v1,topic_diversity,768,1,0.017500000000000026,1,0,1

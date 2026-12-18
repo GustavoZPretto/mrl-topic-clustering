@@ -1,0 +1,27 @@
+\begin{tabular}{lccccccccc}
+\toprule
+ & \multicolumn{7}{c}{$k$ por silhueta} & \multicolumn{2}{c}{$k = 10$} \\
+\cmidrule(lr){2-8}\cmidrule(lr){9-10}
+ & & \multicolumn{2}{c}{$\rho$ homog.} & \multicolumn{2}{c}{$\rho$ silhueta} & \multicolumn{2}{c}{Silhueta nativa} & \multicolumn{2}{c}{Homog. nativa} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}
+Conjunto & $k$ & sem & com & sem & com & sem & com & sem & com \\
+\midrule
+\multicolumn{10}{l}{\textit{Qwen3-Emb-0.6B}} \\
+RecognaSumm & 5 / 11 & 0,18 & 0,41 & $-$0,93 & $-$0,15 & 0,05 & 0,28 & 0,313 & 0,426 \\
+HateBR & 2 / 2 & $-$0,03 & $-$0,12 & $-$0,95 & $-$0,90 & 0,07 & 0,20 & 0,193 & 0,168 \\
+Reddit-BR & 2 / 2 & 0,01 & 0,19 & $-$0,93 & 0,39 & 0,05 & 0,35 & 0,099 & 0,102 \\
+OffComBR-2 & 2 / 2 & $-$0,06 & 0,29 & $-$0,95 & 0,25 & 0,07 & 0,30 & 0,134 & 0,176 \\
+OffComBR-3 & 2 / 3 & 0,23 & 0,29 & $-$0,95 & $-$0,89 & 0,08 & 0,21 & 0,144 & 0,191 \\
+MultiEURLEX-pt & 28 / 30 & 0,37 & 0,24 & $-$0,12 & 0,07 & 0,25 & 0,40 & 0,384 & 0,399 \\
+Reuters-21578 & 2 / 2 & 0,80 & 0,79 & $-$0,86 & $-$0,55 & 0,09 & 0,24 & 0,614 & 0,567 \\
+\midrule
+\multicolumn{10}{l}{\textit{Qwen3-Emb-4B}} \\
+RecognaSumm & 7 / 11 & 0,45 & 0,21 & $-$0,93 & $-$0,56 & 0,04 & 0,31 & 0,325 & 0,440 \\
+HateBR & 2 / 2 & 0,03 & $-$0,24 & $-$0,96 & $-$0,80 & 0,09 & 0,25 & 0,234 & 0,241 \\
+Reddit-BR & 2 / 5 & 0,01 & 0,30 & $-$0,92 & $-$0,56 & 0,08 & 0,19 & 0,080 & 0,126 \\
+OffComBR-2 & 2 / 3 & $-$0,21 & 0,08 & $-$0,93 & $-$0,57 & 0,09 & 0,29 & 0,153 & 0,187 \\
+OffComBR-3 & 6 / 3 & 0,11 & $-$0,25 & $-$0,82 & $-$0,55 & 0,04 & 0,31 & 0,185 & 0,204 \\
+MultiEURLEX-pt & 29 / 30 & 0,21 & 0,06 & $-$0,13 & 0,39 & 0,27 & 0,47 & 0,394 & 0,391 \\
+Reuters-21578 & 4 / 2 & 0,39 & 0,40 & $-$0,74 & 0,30 & 0,09 & 0,40 & 0,612 & 0,573 \\
+\bottomrule
+\end{tabular}

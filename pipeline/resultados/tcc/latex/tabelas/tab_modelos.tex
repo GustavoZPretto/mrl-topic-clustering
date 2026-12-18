@@ -1,0 +1,26 @@
+\begin{tabular}{lrllll}
+\toprule
+Modelo & Dim. & \textit{Pooling} & Instrução & Idioma & \makecell{Menor dim.\\MRL indicada} \\
+\midrule
+Qwen3-Emb-0.6B & 1\,024 & último token & -- & multilíngue & 32 \\
+Qwen3-Emb-4B & 2\,560 & último token & -- & multilíngue & 32 \\
+jina-v3 & 1\,024 & média & \texttt{separation} & multilíngue & 32 \\
+nomic-v1.5 & 768 & média + LayerNorm & \texttt{clustering:} & inglês & 64 \\
+granite-311m & 768 & CLS & -- & multilíngue & 128 \\
+snowflake-m-v1.5 & 768 & CLS & -- & inglês & 256 \\
+mxbai-large & 1\,024 & CLS & -- & inglês & n.i. \\
+\midrule
+Qwen3-0.6B (cru) & 1\,024 & média & -- & multilíngue & -- \\
+Qwen3-4B (cru) & 2\,560 & média & -- & multilíngue & -- \\
+bge-m3 & 1\,024 & CLS & -- & multilíngue & -- \\
+multilingual-e5-large & 1\,024 & média & \texttt{query:} & multilíngue & -- \\
+multilingual-e5-base & 768 & média & \texttt{query:} & multilíngue & -- \\
+nomic-v1 & 768 & média & \texttt{clustering:} & inglês & -- \\
+snowflake-m-v1 & 768 & CLS & -- & inglês & -- \\
+bge-large-en-v1.5 & 1\,024 & CLS & -- & inglês & -- \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize\raggedright
+Dim.: dimensão nativa. Instrução: prefixo acrescentado ao texto ou, no jina-v3, adaptador de tarefa usado para agrupamento. Menor dim. MRL indicada: menor dimensão de corte citada na documentação do modelo (n.i.: não informada). Os identificadores no Hugging Face estão na Tabela~\ref{tab:ap-ids-modelos}.
+\end{minipage}

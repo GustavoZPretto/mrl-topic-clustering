@@ -1,0 +1,17 @@
+mrl_model,baseline,dataset,precision,metric,mean_advantage,p_value,p_value_bh
+Qwen3-Emb-0.6B,Qwen3-0.6B (raw),recognasumm_train,32,homogeneity,0.041028304346109115,0.00390625,0.006944444444444444
+Qwen3-Emb-0.6B,Qwen3-0.6B (raw),recognasumm_train,64,homogeneity,0.008623722829204488,0.4921875,0.525
+Qwen3-Emb-0.6B,Qwen3-0.6B (raw),recognasumm_train,128,homogeneity,0.014520192996503149,0.083984375,0.134375
+Qwen3-Emb-0.6B,Qwen3-0.6B (raw),recognasumm_train,256,homogeneity,0.00658496594512514,0.431640625,0.49330357142857145
+Qwen3-Emb-4B,Qwen3-4B (raw),recognasumm_train,32,homogeneity,0.13151201368336762,0.001953125,0.00390625
+Qwen3-Emb-4B,Qwen3-4B (raw),recognasumm_train,64,homogeneity,0.13447772830961255,0.001953125,0.00390625
+Qwen3-Emb-4B,Qwen3-4B (raw),recognasumm_train,128,homogeneity,0.11583759379559724,0.001953125,0.00390625
+Qwen3-Emb-4B,Qwen3-4B (raw),recognasumm_train,256,homogeneity,0.08251990652759866,0.001953125,0.00390625
+nomic-v1.5,nomic-v1,recognasumm_train,32,homogeneity,0.08220512118596085,0.001953125,0.00390625
+nomic-v1.5,nomic-v1,recognasumm_train,64,homogeneity,0.055388069494415215,0.001953125,0.00390625
+nomic-v1.5,nomic-v1,recognasumm_train,128,homogeneity,0.023797121816512976,0.10546875,0.1534090909090909
+nomic-v1.5,nomic-v1,recognasumm_train,256,homogeneity,0.018480665214203797,0.16015625,0.21354166666666666
+snowflake-m-v1.5,snowflake-m-v1,recognasumm_train,32,homogeneity,-0.07277456837810979,0.001953125,0.00390625
+snowflake-m-v1.5,snowflake-m-v1,recognasumm_train,64,homogeneity,-0.05868380274762406,0.001953125,0.00390625
+snowflake-m-v1.5,snowflake-m-v1,recognasumm_train,128,homogeneity,-0.0067538564896899595,0.625,0.625
+snowflake-m-v1.5,snowflake-m-v1,recognasumm_train,256,homogeneity,0.020214085450499204,0.193359375,0.23798076923076922

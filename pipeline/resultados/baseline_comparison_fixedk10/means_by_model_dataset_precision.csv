@@ -1,0 +1,361 @@
+model,kind,dataset,precision,silhouette,coherence_c_v,coherence_c_npmi,topic_diversity,homogeneity
+Qwen3-0.6B (raw),baseline,multieurlex_pt,16,0.2864,0.4967,0.0077,0.8275,0.2069
+Qwen3-0.6B (raw),baseline,multieurlex_pt,32,0.2774,0.4989,0.0096,0.8225,0.2095
+Qwen3-0.6B (raw),baseline,multieurlex_pt,48,0.2511,0.5104,0.0226,0.76,0.2127
+Qwen3-0.6B (raw),baseline,multieurlex_pt,64,0.2406,0.5209,0.036,0.775,0.2238
+Qwen3-0.6B (raw),baseline,multieurlex_pt,96,0.2215,0.543,0.0459,0.7825,0.2338
+Qwen3-0.6B (raw),baseline,multieurlex_pt,128,0.2177,0.5349,0.0413,0.78,0.2376
+Qwen3-0.6B (raw),baseline,multieurlex_pt,192,0.2021,0.5879,0.1059,0.77,0.2666
+Qwen3-0.6B (raw),baseline,multieurlex_pt,256,0.2,0.5661,0.0904,0.75,0.2684
+Qwen3-0.6B (raw),baseline,multieurlex_pt,384,0.1996,0.5952,0.1145,0.79,0.2805
+Qwen3-0.6B (raw),baseline,multieurlex_pt,512,0.2029,0.5628,0.0725,0.7475,0.2935
+Qwen3-0.6B (raw),baseline,multieurlex_pt,768,0.2017,0.6187,0.1486,0.73,0.2996
+Qwen3-0.6B (raw),baseline,multieurlex_pt,1024,0.2027,0.6107,0.1371,0.7725,0.2992
+Qwen3-0.6B (raw),baseline,reuters21578,16,0.3261,0.5913,0.111,0.605,0.351
+Qwen3-0.6B (raw),baseline,reuters21578,32,0.3357,0.6169,0.1362,0.5925,0.3826
+Qwen3-0.6B (raw),baseline,reuters21578,48,0.3188,0.6023,0.119,0.5975,0.3924
+Qwen3-0.6B (raw),baseline,reuters21578,64,0.3106,0.5922,0.1131,0.6,0.3922
+Qwen3-0.6B (raw),baseline,reuters21578,96,0.3124,0.6412,0.1573,0.6075,0.3971
+Qwen3-0.6B (raw),baseline,reuters21578,128,0.3023,0.6106,0.1304,0.6275,0.4127
+Qwen3-0.6B (raw),baseline,reuters21578,192,0.3038,0.6041,0.1333,0.6175,0.4116
+Qwen3-0.6B (raw),baseline,reuters21578,256,0.2885,0.6166,0.1349,0.605,0.4281
+Qwen3-0.6B (raw),baseline,reuters21578,384,0.2952,0.6291,0.1533,0.61,0.4273
+Qwen3-0.6B (raw),baseline,reuters21578,512,0.2813,0.6118,0.1297,0.6175,0.4511
+Qwen3-0.6B (raw),baseline,reuters21578,768,0.2736,0.6234,0.143,0.6375,0.4492
+Qwen3-0.6B (raw),baseline,reuters21578,1024,0.2634,0.6156,0.1292,0.62,0.4566
+Qwen3-4B (raw),baseline,multieurlex_pt,16,0.216,0.5084,0.0291,0.7625,0.186
+Qwen3-4B (raw),baseline,multieurlex_pt,32,0.2305,0.5452,0.0615,0.6925,0.2169
+Qwen3-4B (raw),baseline,multieurlex_pt,48,0.3176,0.5171,0.0384,0.705,0.23
+Qwen3-4B (raw),baseline,multieurlex_pt,64,0.3118,0.5383,0.0582,0.7075,0.2199
+Qwen3-4B (raw),baseline,multieurlex_pt,96,0.2891,0.5509,0.0688,0.69,0.2351
+Qwen3-4B (raw),baseline,multieurlex_pt,128,0.2707,0.59,0.1205,0.7075,0.2399
+Qwen3-4B (raw),baseline,multieurlex_pt,192,0.254,0.5911,0.115,0.7025,0.2469
+Qwen3-4B (raw),baseline,multieurlex_pt,256,0.2462,0.5761,0.1007,0.72,0.2565
+Qwen3-4B (raw),baseline,multieurlex_pt,384,0.2237,0.5807,0.1117,0.7375,0.2837
+Qwen3-4B (raw),baseline,multieurlex_pt,512,0.2168,0.6095,0.1377,0.7475,0.2893
+Qwen3-4B (raw),baseline,multieurlex_pt,768,0.2088,0.6464,0.1728,0.7025,0.3058
+Qwen3-4B (raw),baseline,multieurlex_pt,1024,0.2147,0.652,0.1838,0.7425,0.3099
+Qwen3-4B (raw),baseline,multieurlex_pt,1536,0.2353,0.6262,0.1549,0.745,0.3023
+Qwen3-4B (raw),baseline,multieurlex_pt,2048,0.2216,0.6568,0.1849,0.725,0.3147
+Qwen3-4B (raw),baseline,multieurlex_pt,2560,0.2327,0.6896,0.2238,0.765,0.32
+Qwen3-4B (raw),baseline,reuters21578,16,0.2256,0.5976,0.1212,0.53,0.2996
+Qwen3-4B (raw),baseline,reuters21578,32,0.351,0.6051,0.1191,0.5775,0.354
+Qwen3-4B (raw),baseline,reuters21578,48,0.3506,0.6344,0.1547,0.5675,0.3323
+Qwen3-4B (raw),baseline,reuters21578,64,0.363,0.6357,0.1518,0.5575,0.3508
+Qwen3-4B (raw),baseline,reuters21578,96,0.3378,0.6269,0.1395,0.5775,0.3578
+Qwen3-4B (raw),baseline,reuters21578,128,0.3221,0.6243,0.1453,0.6,0.3669
+Qwen3-4B (raw),baseline,reuters21578,192,0.3109,0.6203,0.1433,0.5825,0.3854
+Qwen3-4B (raw),baseline,reuters21578,256,0.322,0.6144,0.131,0.5725,0.3904
+Qwen3-4B (raw),baseline,reuters21578,384,0.3148,0.6181,0.1415,0.6125,0.418
+Qwen3-4B (raw),baseline,reuters21578,512,0.3205,0.6214,0.1403,0.6275,0.4309
+Qwen3-4B (raw),baseline,reuters21578,768,0.3075,0.6032,0.1112,0.6175,0.4414
+Qwen3-4B (raw),baseline,reuters21578,1024,0.3008,0.6338,0.1438,0.6125,0.4462
+Qwen3-4B (raw),baseline,reuters21578,1536,0.2931,0.6045,0.1143,0.6075,0.4671
+Qwen3-4B (raw),baseline,reuters21578,2048,0.2865,0.6123,0.1248,0.655,0.4655
+Qwen3-4B (raw),baseline,reuters21578,2560,0.2725,0.6355,0.1381,0.6575,0.4769
+Qwen3-Emb-0.6B,mrl,multieurlex_pt,16,0.2046,0.6514,0.1849,0.89,0.3262
+Qwen3-Emb-0.6B,mrl,multieurlex_pt,32,0.2117,0.6839,0.2275,0.8675,0.3681
+Qwen3-Emb-0.6B,mrl,multieurlex_pt,48,0.1871,0.656,0.1968,0.845,0.37
+Qwen3-Emb-0.6B,mrl,multieurlex_pt,64,0.1836,0.6701,0.2212,0.8325,0.3742
+Qwen3-Emb-0.6B,mrl,multieurlex_pt,96,0.1855,0.6697,0.2181,0.815,0.3919
+Qwen3-Emb-0.6B,mrl,multieurlex_pt,128,0.1836,0.6926,0.2406,0.825,0.3797
+Qwen3-Emb-0.6B,mrl,multieurlex_pt,192,0.1842,0.7125,0.2613,0.8075,0.3784
+Qwen3-Emb-0.6B,mrl,multieurlex_pt,256,0.1874,0.6868,0.2317,0.78,0.3837
+Qwen3-Emb-0.6B,mrl,multieurlex_pt,384,0.1815,0.6947,0.2349,0.7925,0.3831
+Qwen3-Emb-0.6B,mrl,multieurlex_pt,512,0.1934,0.6912,0.2283,0.76,0.39
+Qwen3-Emb-0.6B,mrl,multieurlex_pt,768,0.1947,0.7048,0.2514,0.7825,0.3846
+Qwen3-Emb-0.6B,mrl,multieurlex_pt,1024,0.1917,0.6941,0.2346,0.77,0.3841
+Qwen3-Emb-0.6B,mrl,reuters21578,16,0.1352,0.4834,-0.0351,0.6925,0.3364
+Qwen3-Emb-0.6B,mrl,reuters21578,32,0.0959,0.627,0.1531,0.6725,0.4757
+Qwen3-Emb-0.6B,mrl,reuters21578,48,0.0945,0.6091,0.1256,0.7625,0.5077
+Qwen3-Emb-0.6B,mrl,reuters21578,64,0.0852,0.6471,0.1553,0.735,0.5304
+Qwen3-Emb-0.6B,mrl,reuters21578,96,0.0799,0.673,0.1779,0.7475,0.5604
+Qwen3-Emb-0.6B,mrl,reuters21578,128,0.0791,0.6723,0.1738,0.7525,0.579
+Qwen3-Emb-0.6B,mrl,reuters21578,192,0.0772,0.698,0.2098,0.765,0.582
+Qwen3-Emb-0.6B,mrl,reuters21578,256,0.0816,0.6568,0.1604,0.755,0.6009
+Qwen3-Emb-0.6B,mrl,reuters21578,384,0.0786,0.6746,0.1856,0.7675,0.6133
+Qwen3-Emb-0.6B,mrl,reuters21578,512,0.0725,0.677,0.1866,0.7625,0.6183
+Qwen3-Emb-0.6B,mrl,reuters21578,768,0.0729,0.6904,0.2031,0.745,0.6147
+Qwen3-Emb-0.6B,mrl,reuters21578,1024,0.0668,0.6918,0.2055,0.745,0.6133
+Qwen3-Emb-4B,mrl,multieurlex_pt,16,0.2587,0.6371,0.1645,0.86,0.3209
+Qwen3-Emb-4B,mrl,multieurlex_pt,32,0.2186,0.6561,0.1933,0.86,0.372
+Qwen3-Emb-4B,mrl,multieurlex_pt,48,0.2282,0.6945,0.2411,0.845,0.3773
+Qwen3-Emb-4B,mrl,multieurlex_pt,64,0.2263,0.6552,0.2066,0.82,0.3907
+Qwen3-Emb-4B,mrl,multieurlex_pt,96,0.2212,0.7136,0.2592,0.845,0.4051
+Qwen3-Emb-4B,mrl,multieurlex_pt,128,0.2175,0.7004,0.2438,0.81,0.4009
+Qwen3-Emb-4B,mrl,multieurlex_pt,192,0.2126,0.6786,0.2318,0.8075,0.4085
+Qwen3-Emb-4B,mrl,multieurlex_pt,256,0.2033,0.7067,0.2607,0.7875,0.3957
+Qwen3-Emb-4B,mrl,multieurlex_pt,384,0.2067,0.703,0.2558,0.8275,0.3975
+Qwen3-Emb-4B,mrl,multieurlex_pt,512,0.1991,0.7219,0.2753,0.825,0.3934
+Qwen3-Emb-4B,mrl,multieurlex_pt,768,0.1966,0.7368,0.2835,0.815,0.4053
+Qwen3-Emb-4B,mrl,multieurlex_pt,1024,0.1943,0.7008,0.2555,0.815,0.4039
+Qwen3-Emb-4B,mrl,multieurlex_pt,1536,0.194,0.7297,0.283,0.815,0.3946
+Qwen3-Emb-4B,mrl,multieurlex_pt,2048,0.192,0.7455,0.3024,0.8025,0.3906
+Qwen3-Emb-4B,mrl,multieurlex_pt,2560,0.1965,0.738,0.2925,0.8225,0.392
+Qwen3-Emb-4B,mrl,reuters21578,16,0.1454,0.4416,-0.1012,0.7725,0.3002
+Qwen3-Emb-4B,mrl,reuters21578,32,0.1122,0.6268,0.1504,0.685,0.4692
+Qwen3-Emb-4B,mrl,reuters21578,48,0.1009,0.6491,0.1779,0.6975,0.4879
+Qwen3-Emb-4B,mrl,reuters21578,64,0.097,0.6182,0.1273,0.7425,0.5104
+Qwen3-Emb-4B,mrl,reuters21578,96,0.0828,0.6654,0.1751,0.7225,0.5213
+Qwen3-Emb-4B,mrl,reuters21578,128,0.0837,0.6705,0.1866,0.7625,0.572
+Qwen3-Emb-4B,mrl,reuters21578,192,0.081,0.6751,0.1877,0.7225,0.5713
+Qwen3-Emb-4B,mrl,reuters21578,256,0.079,0.6787,0.1934,0.7575,0.5837
+Qwen3-Emb-4B,mrl,reuters21578,384,0.0748,0.6999,0.2164,0.7575,0.5901
+Qwen3-Emb-4B,mrl,reuters21578,512,0.0812,0.7055,0.2098,0.7625,0.6175
+Qwen3-Emb-4B,mrl,reuters21578,768,0.0775,0.6916,0.2003,0.7475,0.6192
+Qwen3-Emb-4B,mrl,reuters21578,1024,0.0764,0.6844,0.1913,0.75,0.6213
+Qwen3-Emb-4B,mrl,reuters21578,1536,0.0766,0.6767,0.1836,0.77,0.6296
+Qwen3-Emb-4B,mrl,reuters21578,2048,0.0743,0.7013,0.2127,0.7775,0.6243
+Qwen3-Emb-4B,mrl,reuters21578,2560,0.0694,0.6957,0.2113,0.75,0.6108
+bge-large-en-v1.5,baseline,multieurlex_pt,16,0.154,0.5544,0.0804,0.805,0.2803
+bge-large-en-v1.5,baseline,multieurlex_pt,32,0.1231,0.5502,0.0691,0.7675,0.3114
+bge-large-en-v1.5,baseline,multieurlex_pt,48,0.1074,0.5986,0.119,0.7175,0.3235
+bge-large-en-v1.5,baseline,multieurlex_pt,64,0.1178,0.626,0.1583,0.755,0.3159
+bge-large-en-v1.5,baseline,multieurlex_pt,96,0.1154,0.6168,0.1517,0.7625,0.3382
+bge-large-en-v1.5,baseline,multieurlex_pt,128,0.111,0.6188,0.1526,0.75,0.3229
+bge-large-en-v1.5,baseline,multieurlex_pt,192,0.1231,0.6375,0.1717,0.76,0.3401
+bge-large-en-v1.5,baseline,multieurlex_pt,256,0.1368,0.6794,0.2202,0.7575,0.3435
+bge-large-en-v1.5,baseline,multieurlex_pt,384,0.133,0.6716,0.209,0.755,0.3299
+bge-large-en-v1.5,baseline,multieurlex_pt,512,0.1339,0.6819,0.2186,0.7725,0.3287
+bge-large-en-v1.5,baseline,multieurlex_pt,768,0.1318,0.6557,0.1908,0.765,0.3341
+bge-large-en-v1.5,baseline,multieurlex_pt,1024,0.1364,0.7145,0.2567,0.76,0.3331
+bge-large-en-v1.5,baseline,reuters21578,16,0.1054,0.5311,0.0274,0.6875,0.3368
+bge-large-en-v1.5,baseline,reuters21578,32,0.0745,0.6027,0.109,0.7475,0.4022
+bge-large-en-v1.5,baseline,reuters21578,48,0.0592,0.5994,0.1076,0.6975,0.4373
+bge-large-en-v1.5,baseline,reuters21578,64,0.057,0.616,0.1318,0.7175,0.4927
+bge-large-en-v1.5,baseline,reuters21578,96,0.0664,0.6598,0.1728,0.7275,0.5347
+bge-large-en-v1.5,baseline,reuters21578,128,0.0571,0.6431,0.1554,0.7375,0.5501
+bge-large-en-v1.5,baseline,reuters21578,192,0.0623,0.6755,0.1815,0.735,0.5831
+bge-large-en-v1.5,baseline,reuters21578,256,0.0676,0.6752,0.1867,0.6925,0.5705
+bge-large-en-v1.5,baseline,reuters21578,384,0.064,0.6585,0.1685,0.715,0.5807
+bge-large-en-v1.5,baseline,reuters21578,512,0.0746,0.6834,0.1936,0.735,0.5843
+bge-large-en-v1.5,baseline,reuters21578,768,0.0753,0.6766,0.184,0.755,0.5968
+bge-large-en-v1.5,baseline,reuters21578,1024,0.0649,0.6819,0.1927,0.72,0.6012
+bge-m3,baseline,multieurlex_pt,16,0.1624,0.563,0.0713,0.8675,0.2538
+bge-m3,baseline,multieurlex_pt,32,0.1415,0.6219,0.165,0.87,0.3033
+bge-m3,baseline,multieurlex_pt,48,0.1279,0.6161,0.1503,0.7825,0.3165
+bge-m3,baseline,multieurlex_pt,64,0.1149,0.6692,0.2103,0.7725,0.3147
+bge-m3,baseline,multieurlex_pt,96,0.1396,0.6903,0.2385,0.7775,0.3505
+bge-m3,baseline,multieurlex_pt,128,0.1574,0.6844,0.2251,0.745,0.3658
+bge-m3,baseline,multieurlex_pt,192,0.1561,0.6971,0.2425,0.77,0.3646
+bge-m3,baseline,multieurlex_pt,256,0.1547,0.6807,0.2245,0.7725,0.3624
+bge-m3,baseline,multieurlex_pt,384,0.1556,0.6957,0.2323,0.74,0.3749
+bge-m3,baseline,multieurlex_pt,512,0.1658,0.7292,0.2729,0.785,0.3526
+bge-m3,baseline,multieurlex_pt,768,0.1617,0.7211,0.2608,0.775,0.3641
+bge-m3,baseline,multieurlex_pt,1024,0.1636,0.7006,0.2472,0.7825,0.3709
+bge-m3,baseline,reuters21578,16,0.099,0.5466,0.0451,0.705,0.3261
+bge-m3,baseline,reuters21578,32,0.049,0.5945,0.1075,0.715,0.3907
+bge-m3,baseline,reuters21578,48,0.0502,0.6277,0.1507,0.725,0.4448
+bge-m3,baseline,reuters21578,64,0.0432,0.6591,0.183,0.7325,0.4565
+bge-m3,baseline,reuters21578,96,0.0551,0.6634,0.1792,0.7275,0.504
+bge-m3,baseline,reuters21578,128,0.0528,0.6677,0.1897,0.7325,0.5238
+bge-m3,baseline,reuters21578,192,0.0568,0.6735,0.1876,0.735,0.5408
+bge-m3,baseline,reuters21578,256,0.0671,0.649,0.1601,0.7325,0.5469
+bge-m3,baseline,reuters21578,384,0.0625,0.6685,0.1757,0.69,0.5715
+bge-m3,baseline,reuters21578,512,0.0628,0.6732,0.1829,0.655,0.5909
+bge-m3,baseline,reuters21578,768,0.0766,0.6707,0.1767,0.735,0.5839
+bge-m3,baseline,reuters21578,1024,0.0692,0.6952,0.2022,0.73,0.5841
+granite-311m,mrl,multieurlex_pt,16,0.2206,0.6088,0.1506,0.7925,0.3117
+granite-311m,mrl,multieurlex_pt,32,0.1861,0.6792,0.2198,0.79,0.3392
+granite-311m,mrl,multieurlex_pt,48,0.1741,0.6734,0.2115,0.8225,0.3557
+granite-311m,mrl,multieurlex_pt,64,0.1588,0.645,0.1971,0.7975,0.3581
+granite-311m,mrl,multieurlex_pt,96,0.1763,0.6763,0.224,0.7725,0.3695
+granite-311m,mrl,multieurlex_pt,128,0.1795,0.6963,0.2445,0.7875,0.3766
+granite-311m,mrl,multieurlex_pt,192,0.1798,0.6863,0.2259,0.8025,0.3779
+granite-311m,mrl,multieurlex_pt,256,0.182,0.7099,0.2597,0.7825,0.3846
+granite-311m,mrl,multieurlex_pt,384,0.1855,0.6881,0.2274,0.8,0.3874
+granite-311m,mrl,multieurlex_pt,512,0.1846,0.7146,0.2578,0.7875,0.3859
+granite-311m,mrl,multieurlex_pt,768,0.183,0.6765,0.2164,0.7775,0.396
+granite-311m,mrl,reuters21578,16,0.1274,0.5398,0.0261,0.71,0.3758
+granite-311m,mrl,reuters21578,32,0.0879,0.5938,0.0918,0.735,0.4312
+granite-311m,mrl,reuters21578,48,0.0885,0.6259,0.143,0.7475,0.5059
+granite-311m,mrl,reuters21578,64,0.0833,0.6354,0.1442,0.765,0.5333
+granite-311m,mrl,reuters21578,96,0.0864,0.6504,0.1636,0.7625,0.5781
+granite-311m,mrl,reuters21578,128,0.0902,0.6867,0.1904,0.765,0.6049
+granite-311m,mrl,reuters21578,192,0.0952,0.6629,0.1676,0.7925,0.6181
+granite-311m,mrl,reuters21578,256,0.0913,0.6853,0.191,0.7675,0.6115
+granite-311m,mrl,reuters21578,384,0.091,0.6694,0.175,0.77,0.6297
+granite-311m,mrl,reuters21578,512,0.0917,0.6781,0.1795,0.74,0.6134
+granite-311m,mrl,reuters21578,768,0.0868,0.6682,0.1708,0.7625,0.6143
+jina-v3,mrl,multieurlex_pt,16,0.1412,0.522,0.0222,0.7275,0.289
+jina-v3,mrl,multieurlex_pt,32,0.1184,0.5603,0.0715,0.77,0.3331
+jina-v3,mrl,multieurlex_pt,48,0.1039,0.573,0.0909,0.7575,0.3367
+jina-v3,mrl,multieurlex_pt,64,0.0903,0.591,0.1122,0.7725,0.3357
+jina-v3,mrl,multieurlex_pt,96,0.0867,0.5886,0.1192,0.765,0.3184
+jina-v3,mrl,multieurlex_pt,128,0.0859,0.5908,0.1146,0.715,0.3157
+jina-v3,mrl,multieurlex_pt,192,0.0846,0.5985,0.1277,0.6975,0.3262
+jina-v3,mrl,multieurlex_pt,256,0.0757,0.5531,0.0752,0.7175,0.3136
+jina-v3,mrl,multieurlex_pt,384,0.0757,0.5992,0.1287,0.7125,0.3253
+jina-v3,mrl,multieurlex_pt,512,0.0762,0.6015,0.1371,0.6925,0.3202
+jina-v3,mrl,multieurlex_pt,768,0.0771,0.6094,0.145,0.7125,0.3304
+jina-v3,mrl,multieurlex_pt,1024,0.0762,0.5839,0.1165,0.6875,0.3342
+jina-v3,mrl,reuters21578,16,0.1488,0.6029,0.1251,0.68,0.4345
+jina-v3,mrl,reuters21578,32,0.1165,0.6573,0.1742,0.6975,0.5017
+jina-v3,mrl,reuters21578,48,0.0936,0.6782,0.1967,0.7075,0.5133
+jina-v3,mrl,reuters21578,64,0.0835,0.6849,0.206,0.6825,0.5149
+jina-v3,mrl,reuters21578,96,0.0754,0.6321,0.1438,0.685,0.5185
+jina-v3,mrl,reuters21578,128,0.0713,0.6492,0.1595,0.705,0.528
+jina-v3,mrl,reuters21578,192,0.0734,0.6635,0.1776,0.69,0.5769
+jina-v3,mrl,reuters21578,256,0.0727,0.6604,0.1702,0.6875,0.5674
+jina-v3,mrl,reuters21578,384,0.0693,0.6866,0.1962,0.7175,0.585
+jina-v3,mrl,reuters21578,512,0.0719,0.6879,0.1987,0.6975,0.5759
+jina-v3,mrl,reuters21578,768,0.0736,0.6813,0.1954,0.73,0.572
+jina-v3,mrl,reuters21578,1024,0.0711,0.655,0.1683,0.7275,0.5786
+multilingual-e5-base,baseline,multieurlex_pt,16,0.2135,0.6112,0.142,0.7525,0.2485
+multilingual-e5-base,baseline,multieurlex_pt,32,0.1604,0.6417,0.1852,0.78,0.2889
+multilingual-e5-base,baseline,multieurlex_pt,48,0.1717,0.6706,0.2159,0.7825,0.3149
+multilingual-e5-base,baseline,multieurlex_pt,64,0.1626,0.6848,0.2296,0.77,0.3232
+multilingual-e5-base,baseline,multieurlex_pt,96,0.1605,0.7033,0.2495,0.77,0.3446
+multilingual-e5-base,baseline,multieurlex_pt,128,0.1536,0.6989,0.24,0.775,0.3494
+multilingual-e5-base,baseline,multieurlex_pt,192,0.1611,0.7114,0.2573,0.7725,0.356
+multilingual-e5-base,baseline,multieurlex_pt,256,0.1596,0.711,0.2551,0.76,0.3697
+multilingual-e5-base,baseline,multieurlex_pt,384,0.1601,0.6934,0.2259,0.735,0.3757
+multilingual-e5-base,baseline,multieurlex_pt,512,0.1694,0.7121,0.2496,0.7675,0.369
+multilingual-e5-base,baseline,multieurlex_pt,768,0.1618,0.7116,0.2574,0.765,0.3776
+multilingual-e5-base,baseline,reuters21578,16,0.113,0.5044,-0.0115,0.72,0.3155
+multilingual-e5-base,baseline,reuters21578,32,0.0864,0.5709,0.088,0.735,0.3743
+multilingual-e5-base,baseline,reuters21578,48,0.0799,0.639,0.153,0.7225,0.4318
+multilingual-e5-base,baseline,reuters21578,64,0.0757,0.6294,0.1466,0.72,0.4585
+multilingual-e5-base,baseline,reuters21578,96,0.0793,0.6402,0.1543,0.75,0.4938
+multilingual-e5-base,baseline,reuters21578,128,0.0813,0.6289,0.1365,0.6725,0.4901
+multilingual-e5-base,baseline,reuters21578,192,0.081,0.6222,0.1238,0.6975,0.5085
+multilingual-e5-base,baseline,reuters21578,256,0.0869,0.6377,0.1421,0.68,0.5191
+multilingual-e5-base,baseline,reuters21578,384,0.0732,0.6412,0.1481,0.675,0.5097
+multilingual-e5-base,baseline,reuters21578,512,0.067,0.6523,0.1516,0.685,0.5084
+multilingual-e5-base,baseline,reuters21578,768,0.0777,0.6429,0.146,0.7,0.5202
+multilingual-e5-large,baseline,multieurlex_pt,16,0.164,0.5893,0.1069,0.87,0.2637
+multilingual-e5-large,baseline,multieurlex_pt,32,0.131,0.6213,0.1551,0.775,0.3128
+multilingual-e5-large,baseline,multieurlex_pt,48,0.12,0.6509,0.1928,0.77,0.345
+multilingual-e5-large,baseline,multieurlex_pt,64,0.1099,0.652,0.1894,0.755,0.3465
+multilingual-e5-large,baseline,multieurlex_pt,96,0.104,0.6906,0.2305,0.74,0.3592
+multilingual-e5-large,baseline,multieurlex_pt,128,0.1146,0.7021,0.2433,0.76,0.3606
+multilingual-e5-large,baseline,multieurlex_pt,192,0.1382,0.6883,0.217,0.7025,0.3698
+multilingual-e5-large,baseline,multieurlex_pt,256,0.1385,0.6931,0.2269,0.71,0.3898
+multilingual-e5-large,baseline,multieurlex_pt,384,0.141,0.7057,0.2461,0.7375,0.3892
+multilingual-e5-large,baseline,multieurlex_pt,512,0.1519,0.716,0.2581,0.7625,0.3749
+multilingual-e5-large,baseline,multieurlex_pt,768,0.1685,0.722,0.2625,0.755,0.3749
+multilingual-e5-large,baseline,multieurlex_pt,1024,0.1645,0.7046,0.2393,0.76,0.3875
+multilingual-e5-large,baseline,reuters21578,16,0.0918,0.5428,0.0075,0.7275,0.3318
+multilingual-e5-large,baseline,reuters21578,32,0.0813,0.6106,0.1189,0.7225,0.3897
+multilingual-e5-large,baseline,reuters21578,48,0.0738,0.6109,0.1152,0.7225,0.4313
+multilingual-e5-large,baseline,reuters21578,64,0.0667,0.6346,0.1493,0.7225,0.4668
+multilingual-e5-large,baseline,reuters21578,96,0.0555,0.6415,0.1663,0.68,0.4758
+multilingual-e5-large,baseline,reuters21578,128,0.0614,0.6502,0.1667,0.7325,0.5006
+multilingual-e5-large,baseline,reuters21578,192,0.0558,0.669,0.1836,0.6975,0.5277
+multilingual-e5-large,baseline,reuters21578,256,0.0637,0.6488,0.1595,0.6625,0.5425
+multilingual-e5-large,baseline,reuters21578,384,0.0602,0.6683,0.1813,0.67,0.5669
+multilingual-e5-large,baseline,reuters21578,512,0.0671,0.6623,0.1657,0.68,0.5736
+multilingual-e5-large,baseline,reuters21578,768,0.0623,0.658,0.1674,0.68,0.5658
+multilingual-e5-large,baseline,reuters21578,1024,0.0696,0.6773,0.1854,0.6975,0.5678
+mxbai-large,mrl,multieurlex_pt,16,0.1506,0.5459,0.0668,0.825,0.2977
+mxbai-large,mrl,multieurlex_pt,32,0.1362,0.6042,0.1425,0.8075,0.3432
+mxbai-large,mrl,multieurlex_pt,48,0.137,0.5896,0.1205,0.79,0.3467
+mxbai-large,mrl,multieurlex_pt,64,0.1382,0.6151,0.1522,0.7825,0.3506
+mxbai-large,mrl,multieurlex_pt,96,0.1397,0.6149,0.1442,0.805,0.3336
+mxbai-large,mrl,multieurlex_pt,128,0.1365,0.6324,0.1785,0.7925,0.3365
+mxbai-large,mrl,multieurlex_pt,192,0.1562,0.6679,0.2014,0.795,0.3427
+mxbai-large,mrl,multieurlex_pt,256,0.1445,0.6237,0.161,0.775,0.3404
+mxbai-large,mrl,multieurlex_pt,384,0.1397,0.6337,0.1714,0.79,0.345
+mxbai-large,mrl,multieurlex_pt,512,0.1513,0.6637,0.2029,0.7925,0.3494
+mxbai-large,mrl,multieurlex_pt,768,0.1542,0.6819,0.2186,0.785,0.3491
+mxbai-large,mrl,multieurlex_pt,1024,0.1422,0.6549,0.1989,0.7925,0.3428
+mxbai-large,mrl,reuters21578,16,0.1131,0.5235,0.0182,0.6675,0.3428
+mxbai-large,mrl,reuters21578,32,0.0829,0.5711,0.0717,0.705,0.4039
+mxbai-large,mrl,reuters21578,48,0.0678,0.637,0.1586,0.685,0.4706
+mxbai-large,mrl,reuters21578,64,0.0674,0.6419,0.1541,0.7275,0.5134
+mxbai-large,mrl,reuters21578,96,0.0711,0.6589,0.1768,0.7375,0.5484
+mxbai-large,mrl,reuters21578,128,0.0668,0.6711,0.1766,0.7125,0.5719
+mxbai-large,mrl,reuters21578,192,0.0724,0.6872,0.183,0.7475,0.6063
+mxbai-large,mrl,reuters21578,256,0.0799,0.6878,0.1994,0.7475,0.6126
+mxbai-large,mrl,reuters21578,384,0.0725,0.6798,0.1887,0.7375,0.6151
+mxbai-large,mrl,reuters21578,512,0.0765,0.6916,0.2015,0.7475,0.6177
+mxbai-large,mrl,reuters21578,768,0.078,0.6588,0.1626,0.7425,0.6262
+mxbai-large,mrl,reuters21578,1024,0.0794,0.6793,0.1861,0.7675,0.6304
+nomic-v1,baseline,multieurlex_pt,16,0.1951,0.608,0.1378,0.8825,0.262
+nomic-v1,baseline,multieurlex_pt,32,0.1785,0.6119,0.1513,0.825,0.2971
+nomic-v1,baseline,multieurlex_pt,48,0.1723,0.6394,0.1822,0.805,0.3221
+nomic-v1,baseline,multieurlex_pt,64,0.1915,0.6731,0.2163,0.8275,0.3172
+nomic-v1,baseline,multieurlex_pt,96,0.158,0.6583,0.2037,0.785,0.3281
+nomic-v1,baseline,multieurlex_pt,128,0.15,0.6819,0.234,0.795,0.3229
+nomic-v1,baseline,multieurlex_pt,192,0.1692,0.7004,0.2514,0.7975,0.3209
+nomic-v1,baseline,multieurlex_pt,256,0.1751,0.6924,0.2377,0.78,0.3251
+nomic-v1,baseline,multieurlex_pt,384,0.1529,0.6742,0.2257,0.7575,0.3304
+nomic-v1,baseline,multieurlex_pt,512,0.183,0.6919,0.2381,0.77,0.3219
+nomic-v1,baseline,multieurlex_pt,768,0.1754,0.6843,0.2252,0.745,0.326
+nomic-v1,baseline,reuters21578,16,0.1088,0.5531,0.0744,0.6775,0.3629
+nomic-v1,baseline,reuters21578,32,0.0825,0.5866,0.1053,0.7175,0.4179
+nomic-v1,baseline,reuters21578,48,0.0831,0.6235,0.132,0.755,0.4955
+nomic-v1,baseline,reuters21578,64,0.0787,0.6307,0.1508,0.7475,0.5066
+nomic-v1,baseline,reuters21578,96,0.0941,0.6349,0.1364,0.73,0.5319
+nomic-v1,baseline,reuters21578,128,0.0939,0.6472,0.1564,0.725,0.5737
+nomic-v1,baseline,reuters21578,192,0.0852,0.6722,0.1829,0.77,0.5843
+nomic-v1,baseline,reuters21578,256,0.0921,0.6706,0.1783,0.77,0.5856
+nomic-v1,baseline,reuters21578,384,0.1024,0.6425,0.1477,0.7825,0.5971
+nomic-v1,baseline,reuters21578,512,0.0952,0.6597,0.1639,0.725,0.6137
+nomic-v1,baseline,reuters21578,768,0.1013,0.6479,0.156,0.6925,0.5983
+nomic-v1.5,mrl,multieurlex_pt,16,0.2193,0.5777,0.1137,0.87,0.2716
+nomic-v1.5,mrl,multieurlex_pt,32,0.2089,0.6246,0.1576,0.8,0.3069
+nomic-v1.5,mrl,multieurlex_pt,48,0.1926,0.6582,0.197,0.8075,0.3088
+nomic-v1.5,mrl,multieurlex_pt,64,0.2244,0.6239,0.1608,0.86,0.3191
+nomic-v1.5,mrl,multieurlex_pt,96,0.1901,0.6371,0.1835,0.8175,0.3225
+nomic-v1.5,mrl,multieurlex_pt,128,0.1801,0.637,0.1774,0.7625,0.3268
+nomic-v1.5,mrl,multieurlex_pt,192,0.1751,0.7009,0.2469,0.7625,0.3225
+nomic-v1.5,mrl,multieurlex_pt,256,0.1892,0.6736,0.2175,0.755,0.3072
+nomic-v1.5,mrl,multieurlex_pt,384,0.1895,0.6816,0.2251,0.7875,0.3276
+nomic-v1.5,mrl,multieurlex_pt,512,0.1905,0.697,0.2401,0.7825,0.3151
+nomic-v1.5,mrl,multieurlex_pt,768,0.1838,0.6746,0.2175,0.7725,0.3129
+nomic-v1.5,mrl,reuters21578,16,0.1442,0.5692,0.0777,0.7275,0.4019
+nomic-v1.5,mrl,reuters21578,32,0.1044,0.628,0.1483,0.7525,0.501
+nomic-v1.5,mrl,reuters21578,48,0.0988,0.649,0.1643,0.7425,0.5483
+nomic-v1.5,mrl,reuters21578,64,0.1095,0.6518,0.1653,0.7875,0.5704
+nomic-v1.5,mrl,reuters21578,96,0.1038,0.6614,0.1693,0.7325,0.5831
+nomic-v1.5,mrl,reuters21578,128,0.1193,0.6536,0.154,0.7725,0.5963
+nomic-v1.5,mrl,reuters21578,192,0.1079,0.6661,0.1659,0.78,0.5967
+nomic-v1.5,mrl,reuters21578,256,0.1175,0.6501,0.1523,0.79,0.615
+nomic-v1.5,mrl,reuters21578,384,0.1116,0.6738,0.1748,0.7525,0.6016
+nomic-v1.5,mrl,reuters21578,512,0.1163,0.6545,0.1534,0.75,0.6019
+nomic-v1.5,mrl,reuters21578,768,0.1163,0.6474,0.1503,0.7375,0.6273
+snowflake-m-v1,baseline,multieurlex_pt,16,0.1563,0.656,0.1958,0.8525,0.2964
+snowflake-m-v1,baseline,multieurlex_pt,32,0.1117,0.6564,0.2069,0.8225,0.3095
+snowflake-m-v1,baseline,multieurlex_pt,48,0.1042,0.6474,0.1994,0.8125,0.3223
+snowflake-m-v1,baseline,multieurlex_pt,64,0.124,0.6523,0.201,0.775,0.3255
+snowflake-m-v1,baseline,multieurlex_pt,96,0.1323,0.6646,0.1988,0.7825,0.3247
+snowflake-m-v1,baseline,multieurlex_pt,128,0.108,0.6736,0.2038,0.7375,0.3285
+snowflake-m-v1,baseline,multieurlex_pt,192,0.1182,0.6973,0.2341,0.745,0.332
+snowflake-m-v1,baseline,multieurlex_pt,256,0.1088,0.7063,0.2485,0.78,0.3439
+snowflake-m-v1,baseline,multieurlex_pt,384,0.1092,0.7115,0.2453,0.7525,0.3446
+snowflake-m-v1,baseline,multieurlex_pt,512,0.1249,0.7099,0.2453,0.7725,0.331
+snowflake-m-v1,baseline,multieurlex_pt,768,0.1206,0.7133,0.2497,0.7625,0.3313
+snowflake-m-v1,baseline,reuters21578,16,0.1123,0.5418,0.0188,0.745,0.2858
+snowflake-m-v1,baseline,reuters21578,32,0.0775,0.5752,0.0757,0.7225,0.3728
+snowflake-m-v1,baseline,reuters21578,48,0.0671,0.583,0.0877,0.71,0.3868
+snowflake-m-v1,baseline,reuters21578,64,0.0545,0.6107,0.1147,0.725,0.4338
+snowflake-m-v1,baseline,reuters21578,96,0.076,0.6052,0.1066,0.7275,0.4622
+snowflake-m-v1,baseline,reuters21578,128,0.0639,0.6173,0.1344,0.7225,0.4872
+snowflake-m-v1,baseline,reuters21578,192,0.0789,0.6264,0.13,0.75,0.5015
+snowflake-m-v1,baseline,reuters21578,256,0.0749,0.6445,0.1497,0.76,0.5305
+snowflake-m-v1,baseline,reuters21578,384,0.0724,0.6445,0.1452,0.7125,0.5351
+snowflake-m-v1,baseline,reuters21578,512,0.0662,0.662,0.1704,0.775,0.5337
+snowflake-m-v1,baseline,reuters21578,768,0.0899,0.6508,0.1546,0.785,0.5535
+snowflake-m-v1.5,mrl,multieurlex_pt,16,0.1921,0.551,0.067,0.8475,0.267
+snowflake-m-v1.5,mrl,multieurlex_pt,32,0.1628,0.5686,0.1017,0.8025,0.2912
+snowflake-m-v1.5,mrl,multieurlex_pt,48,0.1324,0.6235,0.164,0.74,0.3099
+snowflake-m-v1.5,mrl,multieurlex_pt,64,0.1282,0.6381,0.1799,0.73,0.316
+snowflake-m-v1.5,mrl,multieurlex_pt,96,0.1244,0.6404,0.1771,0.74,0.3277
+snowflake-m-v1.5,mrl,multieurlex_pt,128,0.1258,0.6387,0.1784,0.75,0.3216
+snowflake-m-v1.5,mrl,multieurlex_pt,192,0.1251,0.6843,0.2244,0.7425,0.3229
+snowflake-m-v1.5,mrl,multieurlex_pt,256,0.1339,0.6646,0.2115,0.7425,0.3253
+snowflake-m-v1.5,mrl,multieurlex_pt,384,0.1355,0.6946,0.238,0.76,0.3399
+snowflake-m-v1.5,mrl,multieurlex_pt,512,0.1413,0.6791,0.2225,0.7525,0.3316
+snowflake-m-v1.5,mrl,multieurlex_pt,768,0.1393,0.6783,0.2075,0.7375,0.3126
+snowflake-m-v1.5,mrl,reuters21578,16,0.127,0.5293,0.0358,0.7475,0.349
+snowflake-m-v1.5,mrl,reuters21578,32,0.0589,0.6041,0.1219,0.7025,0.3901
+snowflake-m-v1.5,mrl,reuters21578,48,0.0691,0.5931,0.1202,0.72,0.4126
+snowflake-m-v1.5,mrl,reuters21578,64,0.0669,0.6347,0.1447,0.705,0.4531
+snowflake-m-v1.5,mrl,reuters21578,96,0.0736,0.6451,0.1614,0.66,0.4894
+snowflake-m-v1.5,mrl,reuters21578,128,0.075,0.6483,0.1631,0.7075,0.5221
+snowflake-m-v1.5,mrl,reuters21578,192,0.0766,0.6494,0.1579,0.72,0.5485
+snowflake-m-v1.5,mrl,reuters21578,256,0.0929,0.6615,0.1512,0.7625,0.5692
+snowflake-m-v1.5,mrl,reuters21578,384,0.0787,0.6518,0.1593,0.72,0.5482
+snowflake-m-v1.5,mrl,reuters21578,512,0.0849,0.6463,0.1492,0.7025,0.5648
+snowflake-m-v1.5,mrl,reuters21578,768,0.0891,0.6693,0.1746,0.7425,0.5584

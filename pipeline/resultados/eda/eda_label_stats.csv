@@ -1,0 +1,9 @@
+dataset,key,label_field,n_classes,majority_class,majority_share,imbalance_ratio_max_min,norm_entropy,multi_label,n_distinct_labels,labels_per_doc_mean,labels_per_doc_median,pct_multilabel_docs
+RecognaSumm (Sumario),recognasumm_train,Categoria,24,Política,0.21466678166159456,335.0576923076923,0.6825949653819351,,,,,
+HateBR,hatebr,label_final,2,ódio,0.5,1.0,1.0,,,,,
+Reddit-BR,reddit_toxicity,is_toxic,3,ok,0.8524,21.525252525252526,0.4590888243474252,,,,,
+OffComBR-2,offcombr2,class,2,no,0.6648,1.9832935560859188,0.9201512005045017,,,,,
+OffComBR-3,offcombr3,class,2,no,0.8044530493707648,4.1138613861386135,0.7129320920092814,,,,,
+MultiEURLEX-pt,multieurlex_pt,primary_label,17,20 TRADE,0.538,2690.0,0.491660790223045,True,21.0,3.6626,4.0,98.92
+Reuters-21578,reuters21578,primary_label,66,earn,0.3674453096032629,3964.0,0.5569202722041771,True,90.0,1.235446792732666,1.0,15.090841675936225
+RecognaSumm (Noticia),recognasumm_train,Categoria,24,Política,0.21466678166159456,335.0576923076923,0.6825949653819351,,,,,

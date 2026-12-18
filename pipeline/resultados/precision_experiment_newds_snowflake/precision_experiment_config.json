@@ -1,0 +1,47 @@
+{
+  "datasets": [
+    "multieurlex_pt",
+    "reuters21578"
+  ],
+  "precisions": [
+    16,
+    32,
+    48,
+    64,
+    96,
+    128,
+    192,
+    256,
+    384,
+    512,
+    768
+  ],
+  "seeds": [
+    11,
+    23,
+    42,
+    77,
+    101,
+    7,
+    13,
+    29,
+    55,
+    88
+  ],
+  "max_docs": 300,
+  "sampling": "stratified",
+  "model_name": "Snowflake/snowflake-arctic-embed-m-v1.5",
+  "max_embedding_dim": 768,
+  "k_min": 2,
+  "k_max": 30,
+  "k_by_dataset": {
+    "multieurlex_pt": 21,
+    "reuters21578": 3
+  },
+  "kmeans_random_state": 42,
+  "kmeans_n_init": 10,
+  "k_search_seed": 999,
+  "analysis_max_chars": 3000,
+  "started_at": "2026-10-05T06:16:37.764973",
+  "duration_seconds": 1610.5069532960042
+}

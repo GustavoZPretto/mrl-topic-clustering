@@ -1,0 +1,31 @@
+\begin{tabular}{rr>{\raggedright\arraybackslash}p{6.6cm}>{\raggedright\arraybackslash}p{3.6cm}}
+\toprule
+Dim. & Tam. & Palavras-chave & Categoria predominante \\
+\midrule
+\multicolumn{4}{l}{\textbf{(a) RecognaSumm, $k = 5$}} \\
+16D & 91 & \textit{bolsonaro, ministro, contra, polícia, segundo, stf, ação, câmara} & Política (45\%) \\
+16D & 65 & \textit{covid, casos, 19, mortes, coronavírus, contra, segundo, número} & Saúde (46\%) \\
+16D & 59 & \textit{ucrânia, grupo, contra, mundo, rússia, guerra, bolsonaro, quase} & Internacional (29\%) \\
+16D & 51 & \textit{setor, segundo, risco, caso, pede, dados, feira, unido} & Internacional (37\%) \\
+16D & 34 & \textit{rio, abril, dia, semana, ano, espera, 10, nível} & Economia (29\%) \\
+1024D & 111 & \textit{presidente, bolsonaro, lula, ministro, ex, disse, stf, segundo} & Política (47\%) \\
+1024D & 75 & \textit{brasil, pode, milhões, economia, inflação, dados, tecnologia, 2022} & Ciência e Tecnologia (27\%) \\
+1024D & 54 & \textit{covid, casos, brasil, 19, país, vacina, mortes, coronavírus} & Saúde (57\%) \\
+1024D & 35 & \textit{homem, polícia, segundo, mulher, local, chefs, restaurantes, dias} & Internacional (46\%) \\
+1024D & 25 & \textit{ucrânia, grupo, guerra, rússia, mundo, presidente, putin, mísseis} & Internacional (88\%) \\
+\midrule
+\multicolumn{4}{l}{\textbf{(b) HateBR, $k = 2$}} \\
+1024D & 180 & \textit{vamos, todos, sabe, ver, contra, governo, pt, mundo} & ódio (52\%) \\
+1024D & 120 & \textit{nojento, professor, vídeo, amo, vermes, doido, socorro, imbecil} & não-ódio (53\%) \\
+\midrule
+\multicolumn{4}{l}{\textbf{(c) Reuters-21578, $k = 10$ (grupos selecionados)}} \\
+32D & 53 & \textit{vs, cts, net, shr, revs, qtr, 31, shrs} & \texttt{earn} (98\%) \\
+32D & 33 & \textit{vs, net, cts, profit, sales, shr, qtr, group} & \texttt{earn} (88\%) \\
+32D & 21 & \textit{oil, bpd, opec, february, prices, crude, output, california} & \texttt{crude} (43\%) \\
+32D & 33 & \textit{vs, cts, net, sgl, offer, dart, shr, stock} & \texttt{acq} (64\%) \\
+1024D & 48 & \textit{vs, cts, net, shr, revs, lt, qtr, avg} & \texttt{earn} (100\%) \\
+1024D & 28 & \textit{vs, loss, profit, net, cts, shr, sales, lt} & \texttt{earn} (100\%) \\
+1024D & 22 & \textit{oil, bpd, prices, production, opec, crude, field, output} & \texttt{crude} (68\%) \\
+1024D & 72 & \textit{lt, shares, group, unit, would, stock, offer, also} & \texttt{acq} (83\%) \\
+\bottomrule
+\end{tabular}

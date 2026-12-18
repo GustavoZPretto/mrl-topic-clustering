@@ -1,0 +1,12 @@
+\begin{tabular}{lcccc}
+\toprule
+ & \multicolumn{2}{c}{$k$ por silhueta} & \multicolumn{2}{c}{$k = 10$} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Par & 300 doc. & 1000 doc. & 300 doc. & 1000 doc. \\
+\midrule
+Qwen3-Emb-0.6B $\times$ Qwen3-0.6B (cru) & +0,023 & +0,010 & +0,033 & +0,027 \\
+Qwen3-Emb-4B $\times$ Qwen3-4B (cru) & +0,043 & +0,031 & +0,060 & +0,045 \\
+nomic-v1.5 $\times$ nomic-v1 & +0,023 & +0,023 & +0,024 & +0,025 \\
+snowflake-m-v1.5 $\times$ snowflake-m-v1 & \textit{$-$0,029} & \textit{$-$0,036} & +0,008 & +0,007 \\
+\bottomrule
+\end{tabular}
